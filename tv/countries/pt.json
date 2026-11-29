@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aMfHfOa13YZ4ZC",
-    "name": "ARTV",
-    "sources": {
-      "streams": [
-        "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xoEKmYJhUCh2jH",
     "name": "Famatv",
     "sources": {
@@ -426,6 +412,20 @@
     "sources": {
       "streams": [
         "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cN3NlbsB40rgyy",
+    "name": "Way TV",
+    "sources": {
+      "streams": [
+        "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
       ]
     },
     "languages": [

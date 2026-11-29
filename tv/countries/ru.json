@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "8RfZ4RajNstT0l",
-    "name": ".sci-fi",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/Sci-Fi/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kN6c4SihXsoCuA",
     "name": "1HD Music Television",
     "sources": {
@@ -691,7 +677,8 @@
     "name": "Enisey",
     "sources": {
       "streams": [
-        "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8"
+        "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
+        "https://tshift-1.telecoma.tv/enisei/index.m3u8"
       ]
     },
     "languages": [
@@ -854,7 +841,6 @@
     "name": "Glazami Turista",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/glazamituristahd/index.m3u8",
         "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -1110,6 +1096,7 @@
     "name": "Kinopremyera",
     "sources": {
       "streams": [
+        "https://s7.merlive.am/Kinopremera/index.m3u8",
         "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -1608,20 +1595,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "jDb8tgaBS3dpwH",
-    "name": "National Geographic",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/NationalGeographic/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "nWF8Imk61O9FuP",
     "name": "Nauka",
     "sources": {
@@ -1778,20 +1751,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "iatJyByryONNI0",
-    "name": "NTV Law",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/ntvpravo/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "dEANspwI90Hs8o",
     "name": "NTV Mir",
     "sources": {
@@ -1812,20 +1771,6 @@
     "sources": {
       "streams": [
         "https://s7.merlive.am/NTVSerial/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "k85VGllE0WA8qR",
-    "name": "NTV Stil zhizn",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/ntvstil/index.m3u8"
       ]
     },
     "languages": [
@@ -3240,6 +3185,20 @@
     "sources": {
       "streams": [
         "https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AwDjgA33x0ytcV",
+    "name": "TLC",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/tlc/index.m3u8"
       ]
     },
     "languages": [
