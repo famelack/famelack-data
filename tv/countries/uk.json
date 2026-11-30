@@ -277,8 +277,8 @@
     "sources": {
       "streams": [
         "https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-        "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
-        "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
+        "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
       ]
     },
     "languages": [
@@ -746,20 +746,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Hs2eyjSSpBwbJV",
-    "name": "Curiosity Now",
-    "sources": {
-      "streams": [
-        "https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0rdsN692AZWVnA",
     "name": "Deadly Women UK",
     "sources": {
@@ -935,8 +921,8 @@
     "name": "English Club TV",
     "sources": {
       "streams": [
-        "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
-        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8",
+        "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1168,7 +1154,6 @@
     "sources": {
       "streams": [
         "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
-        "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
       ]
     },
@@ -1217,6 +1202,21 @@
       ]
     },
     "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8VTGeN5gQOkuFc",
+    "name": "Hala London",
+    "sources": {
+      "streams": [
+        "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
       "eng"
     ],
     "country": "uk",
@@ -1330,7 +1330,8 @@
     "sources": {
       "streams": [
         "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8",
-        "https://hncfree-samsung-uk.amagi.tv/playlist.m3u8"
+        "https://hncfree-samsung-uk.amagi.tv/playlist.m3u8",
+        "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1420,6 +1421,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WNYH3Yw8Ugl7X8",
+    "name": "Iqra Bangla",
+    "sources": {
+      "streams": [
+        "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ben"
     ],
     "country": "uk",
     "isGeoBlocked": false
@@ -1593,6 +1608,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PX5qzbiZTbft2y",
+    "name": "Magnavision TV",
+    "sources": {
+      "streams": [
+        "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "mal"
     ],
     "country": "uk",
     "isGeoBlocked": false
@@ -3186,6 +3215,7 @@
     "sources": {
       "streams": [
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },

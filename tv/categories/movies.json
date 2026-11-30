@@ -170,6 +170,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "GyD5jgzfEEiUYG",
+    "name": "Asia Flix TV",
+    "sources": {
+      "streams": [
+        "https://asiaflixtvph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0Bptv7gXH41ycp",
     "name": "Asianet Cinema",
     "sources": {
@@ -230,6 +244,18 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XP5bT3gL9RGIRP",
+    "name": "Bigscreen TV",
+    "sources": {
+      "streams": [
+        "https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "FWhDbCLuy2F57c",
     "name": "BIZ Cinema",
     "sources": {
@@ -256,21 +282,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RkE4eVl7ofwaod",
-    "name": "Bollywood HD Russia",
-    "sources": {
-      "streams": [
-        "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
-      ]
-    },
-    "languages": [
-      "hin",
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -364,7 +375,8 @@
     "name": "Cine Friki",
     "sources": {
       "streams": [
-        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
+        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+        "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -543,6 +555,104 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Wc02nSZr6VuoIF",
+    "name": "City Eden KinoAsia",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34393/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8Ucx5FG7ngDLh5",
+    "name": "City Eden KinoDetektiv",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41327/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FQwfx6NTcjE41o",
+    "name": "City Eden KinoDrama",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/45269/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zzxh5uo44jq1FL",
+    "name": "City Eden KinoFantastika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/45268/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xjnk7dNYRv7edj",
+    "name": "City Eden KinoKlassika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34185/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "N0XF0zTYtjf6Vc",
+    "name": "City Eden KinoKomediya",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41331/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hYJqIp24qMnNqd",
+    "name": "City Eden KinoMistika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/40783/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hkyMh1FkUqryxv",
     "name": "Classic Cinema",
     "sources": {
@@ -590,9 +700,9 @@
     "name": "Dom kino",
     "sources": {
       "streams": [
+        "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
         "https://streaming.thestream.cyou/live/44.m3u8",
-        "https://s7.merlive.am/Domkino/index.m3u8",
-        "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8"
+        "https://s7.merlive.am/Domkino/index.m3u8"
       ]
     },
     "languages": [
@@ -606,8 +716,8 @@
     "name": "Dorama",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv",
-        "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
+        "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
       ]
     },
     "languages": [
@@ -1281,8 +1391,8 @@
     "name": "KinoHit",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/Kinoxit/index.m3u8",
-        "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
+        "https://s7.merlive.am/Kinoxit/index.m3u8"
       ]
     },
     "languages": [
@@ -1579,6 +1689,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "r3pcMeCTNiXCm8",
+    "name": "Meta Film TV",
+    "sources": {
+      "streams": [
+        "https://metafilmhls.wns.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3oZt6WW4bpgdn6",
     "name": "MH One Movies",
     "sources": {
@@ -1634,20 +1758,6 @@
       "pan"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4JeYX90lm5Sxdq",
-    "name": "Movie Star",
-    "sources": {
-      "streams": [
-        "https://shift03.isp.bg/MovieStar/index.m3u8"
-      ]
-    },
-    "languages": [
-      "bul"
-    ],
-    "country": "bg",
     "isGeoBlocked": false
   },
   {
@@ -1763,20 +1873,6 @@
       "spa"
     ],
     "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KrxHSrLkP7q4Xt",
-    "name": "Nashe Lubimoe Kino",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/lubimoekino/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -2014,6 +2110,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "QmvgLyo0N1bfDV",
+    "name": "Primired",
+    "sources": {
+      "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WcVSwnwXJXy7AW",
     "name": "Public Movies",
     "sources": {
@@ -2200,6 +2310,20 @@
     ],
     "country": "kz",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "U4qFQGhb2lylGn",
+    "name": "Sine Plus",
+    "sources": {
+      "streams": [
+        "https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "8ASIayZG97M5CC",
@@ -2705,6 +2829,20 @@
     ],
     "country": "us",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gELbUwheaDhRt3",
+    "name": "wedo movies",
+    "sources": {
+      "streams": [
+        "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dfqMGJsXUTK2qA",

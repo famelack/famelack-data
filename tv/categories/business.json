@@ -74,20 +74,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Tl12ojqlqKkMqp",
-    "name": "Asharq Radio",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "D2NSPfcewUnhFP",
     "name": "BFM Business",
     "sources": {
@@ -135,8 +121,8 @@
     "name": "Bloomberg HT",
     "sources": {
       "streams": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
-        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ]
     },
     "languages": [
@@ -463,6 +449,20 @@
     "sources": {
       "streams": [
         "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eNOYZvW4v10TNt",
+    "name": "Fox Business Network",
+    "sources": {
+      "streams": [
+        "https://tvsen6.aynaott.com/foxbusiness/index.m3u8"
       ]
     },
     "languages": [

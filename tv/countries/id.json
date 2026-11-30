@@ -14,6 +14,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vNzaBFNwp2L4XM",
+    "name": "AKTV",
+    "sources": {
+      "streams": [
+        "https://akativi.siar.us/live/akativi.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aGem6cqP5Ol9m7",
     "name": "Al Wafa Tarim",
     "sources": {
@@ -59,11 +73,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TKjF9Dh5jBDraW",
-    "name": "Ashiil TV",
+    "nanoid": "YJjt1kMM9xV6J0",
+    "name": "Astro Blitar TV",
     "sources": {
       "streams": [
-        "https://5bf7b725107e5.streamlock.net/ashiiltv/ashiiltv/playlist.m3u8"
+        "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -496,20 +510,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VYzPIJkb2iBgYd",
-    "name": "MGSTV",
-    "sources": {
-      "streams": [
-        "https://mgstv.siar.us/live/mgstv.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "tbxK2dQgHC237S",
     "name": "Moji",
     "sources": {
@@ -572,20 +572,6 @@
     "sources": {
       "streams": [
         "https://streaming.id18.tunnel.my.id/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ggkBalQqNc86oy",
-    "name": "Puja TV Aceh",
-    "sources": {
-      "streams": [
-        "https://pujatv.siar.us/live/pujatv.m3u8"
       ]
     },
     "languages": [
@@ -665,6 +651,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "FbrCzMwlpQjYEF",
+    "name": "Rodja TV",
+    "sources": {
+      "streams": [
+        "https://rodjatv.com/rodjatv/live.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "SM5dGWTEmeAMrT",
     "name": "Salam TV",
     "sources": {
@@ -685,76 +685,6 @@
       "streams": [
         "https://live.salira.tv:3870/stream/play.m3u8",
         "https://live.salira.tv/p/3870/hybrid/play.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Cx1Butu3HjYB81",
-    "name": "Sampit TV",
-    "sources": {
-      "streams": [
-        "https://sampit-tv.siar.us/live/sampit-tv.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4WttbEI2P66IMh",
-    "name": "Sangaji TV",
-    "sources": {
-      "streams": [
-        "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2XkFMpRoLYu9Ma",
-    "name": "Selaparang TV",
-    "sources": {
-      "streams": [
-        "https://selaparangtv.siar.us/live/selaparangtv.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "pJu6TwMXSbyJfF",
-    "name": "SMTV",
-    "sources": {
-      "streams": [
-        "https://e.siar.us/live/smtv.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0cfFq7pSzUjjN2",
-    "name": "Sriwijaya TV",
-    "sources": {
-      "streams": [
-        "https://sriwijayatv.siar.us/live/sriwijayatv.m3u8"
       ]
     },
     "languages": [
@@ -924,25 +854,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MldkU5TeMLyeQs",
-    "name": "TV 9 Nusantara",
+    "nanoid": "x4lyf4pNwLJhfT",
+    "name": "The Indonesia Channel",
     "sources": {
       "streams": [
-        "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8"
+        "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
       ]
     },
     "languages": [
-      "ind"
+      "eng"
     ],
     "country": "id",
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Pu17TwY3OoDiLo",
-    "name": "TV Mu",
+    "nanoid": "MldkU5TeMLyeQs",
+    "name": "TV 9 Nusantara",
     "sources": {
       "streams": [
-        "https://e.siar.us/live/tvmu.m3u8"
+        "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8"
       ]
     },
     "languages": [
