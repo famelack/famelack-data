@@ -56,11 +56,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "q2WVJLyDSF7ycS",
+    "name": "Live 7 TV",
+    "sources": {
+      "streams": [
+        "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "rq3OJITyKdZXB9",
     "name": "Magic TV",
     "sources": {
       "streams": [
         "https://bss1.neterra.tv/magictv/magictv.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4JeYX90lm5Sxdq",
+    "name": "Movie Star",
+    "sources": {
+      "streams": [
+        "https://shift03.isp.bg/MovieStar/index.m3u8"
       ]
     },
     "languages": [
@@ -152,6 +180,20 @@
     ],
     "country": "bg",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qfm8acSdFRXwsN",
+    "name": "TV 1",
+    "sources": {
+      "streams": [
+        "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "NKuKjDs9z9rYim",

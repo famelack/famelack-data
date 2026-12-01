@@ -159,20 +159,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RgFinuNs2T1Qix",
-    "name": "Alwesam TV",
-    "sources": {
-      "streams": [
-        "https://stream.addresses-sat.com/Alwesam/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5ZGnLxWOqASmvp",
     "name": "Asharq Discovery",
     "sources": {
@@ -207,6 +193,20 @@
       "streams": [
         "https://live-news.asharq.com/asharq.m3u8",
         "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Tl12ojqlqKkMqp",
+    "name": "Asharq Radio",
+    "sources": {
+      "streams": [
+        "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
       ]
     },
     "languages": [

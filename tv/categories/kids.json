@@ -47,7 +47,7 @@
   },
   {
     "nanoid": "v83xg8X6mcPJfC",
-    "name": "ABC Entertains Sydney",
+    "name": "ABC Entertains",
     "sources": {
       "streams": [
         "https://c.mjh.nz/abc-me.m3u8"
@@ -61,7 +61,7 @@
   },
   {
     "nanoid": "pBX0n0NNoCv2oI",
-    "name": "ABC Kids Sydney",
+    "name": "ABC Kids",
     "sources": {
       "streams": [
         "https://c.mjh.nz/abc-kids.m3u8"
@@ -531,27 +531,13 @@
     "name": "Cartoon Network Africa",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kpsn8vhqZEI"
+        "https://www.youtube-nocookie.com/embed/dqSYxI9Hkkk"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4E09xz1EeHsYD2",
-    "name": "Cartoon Network CEE Russia",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/CartoonNetwork/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -668,6 +654,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ioAW5Hy7e9f7fU",
+    "name": "Chithiram",
+    "sources": {
+      "streams": [
+        "https://cdn.pishow.tv/ott/live/1243/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZGN8qIsLaa0z0Z",
     "name": "Cine+ Kids",
     "sources": {
@@ -735,20 +735,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "youGULN1WVn0Hi",
-    "name": "Detski mir",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/DetskiMir/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -1052,8 +1038,7 @@
     "name": "Duronto TV",
     "sources": {
       "streams": [
-        "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8",
-        "https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8"
+        "https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8"
       ]
     },
     "languages": [
@@ -1177,7 +1162,7 @@
   },
   {
     "nanoid": "U6ez280MC6L3Is",
-    "name": "Green Gold TV India",
+    "name": "Green Gold TV",
     "sources": {
       "streams": [
         "https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8"
@@ -1551,8 +1536,7 @@
     "name": "Mama",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8",
-        "https://s7.merlive.am/mama/index.m3u8"
+        "https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -1779,7 +1763,7 @@
   },
   {
     "nanoid": "SyFiJ11h4Olpco",
-    "name": "Nick Jr Club AU",
+    "name": "Nick Jr Club",
     "sources": {
       "streams": [
         "https://i.mjh.nz/.r/10-nick-jr.m3u8"
@@ -1807,7 +1791,7 @@
   },
   {
     "nanoid": "LhLrzvZ35u0Jdu",
-    "name": "Nick Jr. Latin America Panregional",
+    "name": "Nick Jr. Latin America",
     "sources": {
       "streams": [
         "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
@@ -1863,21 +1847,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rXHwmhULYyEgNr",
-    "name": "Nickelodeon",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/Nickelodeon/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "SD0NAzWeVoCwdJ",
     "name": "Nickelodeon CIS",
     "sources": {
@@ -1920,11 +1889,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dlSxOcHpkY3viD",
+    "name": "NickOnline Bob Esponja",
+    "sources": {
+      "streams": [
+        "https://bob.x1colegal.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "704pRLMY62Vl2d",
+    "name": "NickToons",
+    "sources": {
+      "streams": [
+        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "eyL4xvR1sE1phq",
     "name": "Nicktoons",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_GLTkoYOMn0"
+        "https://www.youtube-nocookie.com/embed/opeDwPQdqDg"
       ]
     },
     "languages": [
@@ -1949,24 +1946,10 @@
   },
   {
     "nanoid": "Py1aaP2aWkSDdU",
-    "name": "NickToons 90s AU",
+    "name": "NickToons 90s",
     "sources": {
       "streams": [
         "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "704pRLMY62Vl2d",
-    "name": "NickToons AU",
-    "sources": {
-      "streams": [
-        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
       ]
     },
     "languages": [
@@ -2190,7 +2173,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/GvRG-lRyLts"
+        "https://www.youtube-nocookie.com/embed/K40HeI2CKz8"
       ]
     },
     "languages": [
@@ -2331,7 +2314,6 @@
     "sources": {
       "streams": [
         "https://radm.mediacdn.ru/cdn/radost/playlist.m3u8",
-        "https://s7.merlive.am/Radostmoya/index.m3u8",
         "https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8"
       ]
     },
@@ -2562,7 +2544,7 @@
     "name": "SpongeBob SquarePants Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PU4emHQmC2o"
+        "https://www.youtube-nocookie.com/embed/Y9QIkcXyT6k"
       ]
     },
     "languages": [
@@ -2590,7 +2572,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/WShNs2BFkFg"
+        "https://www.youtube-nocookie.com/embed/Zd87T4wdo4Y"
       ]
     },
     "languages": [
@@ -2604,7 +2586,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dzX7JQGOPNQ"
+        "https://www.youtube-nocookie.com/embed/9dA-18MzuC8"
       ]
     },
     "languages": [
@@ -2843,20 +2825,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wnXZGbTAyHEypM",
-    "name": "TraLaLa DSN",
-    "sources": {
-      "streams": [
-        "https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
     "isGeoBlocked": false
   },
   {
@@ -3124,20 +3092,6 @@
       "spa"
     ],
     "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5tnyJyKLhuRZfm",
-    "name": "ZB Cartoon",
-    "sources": {
-      "streams": [
-        "https://server.zillarbarta.com/zbcatun/video.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {

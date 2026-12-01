@@ -188,6 +188,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "jx16M3Ax3MMQIW",
+    "name": "AFSOC 360",
+    "sources": {
+      "streams": [
+        "https://stream-hls.castr.net/66a8e23ab0c0cb0dea59faf0/live_2a83b670835111f0b3527dc3e528545a/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "roeCDcGE1uwKQ6",
     "name": "Al Iraqia Sport",
     "sources": {
@@ -346,20 +360,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "jRkBANo97reQeO",
-    "name": "Boks TV",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/BoxTV/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "gIVpxumuFFQfY2",
@@ -526,62 +526,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "W28Jd3TqNwX9HO",
-    "name": "ESPN 3 Latin America South",
-    "sources": {
-      "streams": [
-        "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Ki9COGLAwDPKRW",
-    "name": "ESPN 4 Latin America South",
-    "sources": {
-      "streams": [
-        "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "v2qKNxAvkzM3Zo",
-    "name": "ESPN 6 Latin America",
-    "sources": {
-      "streams": [
-        "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Uw5R84bpvu86BH",
-    "name": "ESPN 7 Latin America",
-    "sources": {
-      "streams": [
-        "https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "G7PrVny1yyiQQU",
     "name": "ESPN8 The Ocho",
     "sources": {
@@ -724,7 +668,7 @@
   },
   {
     "nanoid": "o43oJ2WkvihUHr",
-    "name": "Eurovision Sport Europe",
+    "name": "Eurovision Sport",
     "sources": {
       "streams": [
         "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
@@ -738,7 +682,7 @@
   },
   {
     "nanoid": "Ps5SHG9loIy0eR",
-    "name": "F1 Channel US",
+    "name": "F1 Channel",
     "sources": {
       "streams": [
         "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
@@ -871,8 +815,8 @@
     "name": "FON TV",
     "sources": {
       "streams": [
-        "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8",
-        "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
+        "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
+        "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1543,7 +1487,6 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
-        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1696,7 +1639,7 @@
   },
   {
     "nanoid": "PgSQJkjlJAZPaq",
-    "name": "RACER International FAST",
+    "name": "RACER International",
     "sources": {
       "streams": [
         "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
@@ -2074,7 +2017,6 @@
     "name": "SportsGrid",
     "sources": {
       "streams": [
-        "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
         "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8",
         "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8"
       ]
@@ -2128,20 +2070,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "J7BmdiABqVkDMa",
-    "name": "T Sports",
-    "sources": {
-      "streams": [
-        "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "bd",
     "isGeoBlocked": false
   },
   {
@@ -2223,6 +2151,9 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/cvBfDmo5lQk"
       ]
     },
     "languages": [
@@ -2493,7 +2424,7 @@
     "name": "WCW",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/w6FT1c6P7hQ"
+        "https://www.youtube-nocookie.com/embed/27jKyxEDr1k"
       ]
     },
     "languages": [

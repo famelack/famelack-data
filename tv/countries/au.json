@@ -15,7 +15,7 @@
   },
   {
     "nanoid": "v83xg8X6mcPJfC",
-    "name": "ABC Entertains Sydney",
+    "name": "ABC Entertains",
     "sources": {
       "streams": [
         "https://c.mjh.nz/abc-me.m3u8"
@@ -29,10 +29,25 @@
   },
   {
     "nanoid": "pBX0n0NNoCv2oI",
-    "name": "ABC Kids Sydney",
+    "name": "ABC Kids",
     "sources": {
       "streams": [
         "https://c.mjh.nz/abc-kids.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l3j5k47cRFPEax",
+    "name": "ABC News",
+    "sources": {
+      "streams": [
+        "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+        "https://c.mjh.nz/abc-news.m3u8"
       ]
     },
     "languages": [
@@ -47,21 +62,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/vOTiJkg1voo"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "l3j5k47cRFPEax",
-    "name": "ABC News Sydney",
-    "sources": {
-      "streams": [
-        "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
-        "https://c.mjh.nz/abc-news.m3u8"
       ]
     },
     "languages": [
@@ -114,7 +114,7 @@
   },
   {
     "nanoid": "6MLr69PO7oA2rq",
-    "name": "ABC TV Plus Sydney",
+    "name": "ABC TV Plus",
     "sources": {
       "streams": [
         "https://c.mjh.nz/abc-tv-plus.m3u8"
@@ -537,7 +537,7 @@
   },
   {
     "nanoid": "SyFiJ11h4Olpco",
-    "name": "Nick Jr Club AU",
+    "name": "Nick Jr Club",
     "sources": {
       "streams": [
         "https://i.mjh.nz/.r/10-nick-jr.m3u8"
@@ -550,11 +550,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "Py1aaP2aWkSDdU",
-    "name": "NickToons 90s AU",
+    "nanoid": "704pRLMY62Vl2d",
+    "name": "NickToons",
     "sources": {
       "streams": [
-        "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
+        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
       ]
     },
     "languages": [
@@ -564,11 +564,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "704pRLMY62Vl2d",
-    "name": "NickToons AU",
+    "nanoid": "Py1aaP2aWkSDdU",
+    "name": "NickToons 90s",
     "sources": {
       "streams": [
-        "https://i.mjh.nz/.r/10-nicktoons.m3u8"
+        "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
       ]
     },
     "languages": [

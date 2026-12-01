@@ -241,7 +241,6 @@
     "sources": {
       "streams": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
       ],
       "youtube": [
@@ -318,8 +317,8 @@
     "name": "Bloomberg HT",
     "sources": {
       "streams": [
-        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
+        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
       ]
     },
     "languages": [
@@ -455,6 +454,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "nqxj96I7x3VyQ2",
+    "name": "Cine 1",
+    "sources": {
+      "streams": [
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+        "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OSKKDWCAHjH9Fa",
     "name": "CNBC-e",
     "sources": {
@@ -533,20 +547,6 @@
     "sources": {
       "streams": [
         "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WhJMVtLO9qlGWk",
-    "name": "Dost TV",
-    "sources": {
-      "streams": [
-        "https://dost.stream.emsal.im/tv/live.m3u8"
       ]
     },
     "languages": [
@@ -744,20 +744,6 @@
     "sources": {
       "streams": [
         "https://yayin30.haber100.com/live/finansturk/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "M7iic35BRSxsTh",
-    "name": "Flash Haber TV",
-    "sources": {
-      "streams": [
-        "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -965,20 +951,6 @@
       "kur",
       "tur",
       "zza"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fLm0qdcJhJPt7r",
-    "name": "Kanal 3",
-    "sources": {
-      "streams": [
-        "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
     ],
     "country": "tr",
     "isGeoBlocked": false
@@ -1791,6 +1763,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZdIRSKAffdWiUt",
+    "name": "Show Turk",
+    "sources": {
+      "streams": [
+        "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "415mzJdt7wNzLf",
     "name": "Show TV",
     "sources": {
@@ -1967,6 +1954,9 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/cvBfDmo5lQk"
       ]
     },
     "languages": [
