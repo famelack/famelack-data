@@ -141,6 +141,35 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sdiObwInEYoWku",
+    "name": "Balchi TV",
+    "sources": {
+      "streams": [
+        "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "nld",
+      "pap"
+    ],
+    "country": "aw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Pkjc3NERB4CaPa",
+    "name": "BAM-TV",
+    "sources": {
+      "streams": [
+        "https://bamlive.tv/hls/bamtv.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "il2nOFg4MhHcyB",
     "name": "BBC Four HD",
     "sources": {
@@ -189,7 +218,8 @@
     "name": "Bonaire.tv",
     "sources": {
       "streams": [
-        "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8"
+        "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
+        "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
       ]
     },
     "languages": [
@@ -288,7 +318,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/12itudJXKK8"
+        "https://www.youtube-nocookie.com/embed/1X4vYUIkygs"
       ]
     },
     "languages": [
@@ -310,6 +340,21 @@
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uXMcPHTew9graP",
+    "name": "Channel S",
+    "sources": {
+      "streams": [
+        "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ben",
+      "eng"
+    ],
+    "country": "bd",
     "isGeoBlocked": false
   },
   {
@@ -443,6 +488,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "0QTowwNml7pc3D",
+    "name": "Costa Rica Channel",
+    "sources": {
+      "streams": [
+        "https://video0.rogohosting.com:19360/8006/8006.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "msqk8hFvDiwdDB",
     "name": "Cultura 24",
     "sources": {
@@ -462,8 +521,8 @@
     "sources": {
       "streams": [
         "https://cdn.pishow.tv/ott/live/10/master.m3u8",
-        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8",
-        "https://fta.ektv.in/live/335/master.m3u8"
+        "https://fta.ektv.in/live/335/master.m3u8",
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/mHn0m9pSWkk"
@@ -1076,6 +1135,34 @@
       "eng"
     ],
     "country": "mt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AQoLBvOjxVCg4W",
+    "name": "Midpen Media Center Channel 30",
+    "sources": {
+      "streams": [
+        "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "V5gXDCRg4f3pWb",
+    "name": "Midpen Media Center Channel 75",
+    "sources": {
+      "streams": [
+        "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

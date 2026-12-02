@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JCokef05ozWI8Y",
-    "name": "Balapan International",
-    "sources": {
-      "streams": [
-        "https://live-3.otcnet.ru/Balapan/index.m3u8"
-      ]
-    },
-    "languages": [
-      "kaz"
-    ],
-    "country": "kz",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "CvHwESTij7IhtA",
     "name": "Jibek Joly",
     "sources": {
@@ -51,6 +37,21 @@
     },
     "languages": [
       "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3AVsF9F3MmLx0i",
+    "name": "KTK",
+    "sources": {
+      "streams": [
+        "https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
       "kaz",
       "rus"
     ],
@@ -143,21 +144,6 @@
     ],
     "country": "kz",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "UQ2tnaYuDB5seW",
-    "name": "Rika TV",
-    "sources": {
-      "streams": [
-        "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "kaz",
-      "rus"
-    ],
-    "country": "kz",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "TomqBXbWstBWEq",

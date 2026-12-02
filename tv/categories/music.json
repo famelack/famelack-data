@@ -1284,21 +1284,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "kxfwLfpFpzHMm2",
-    "name": "Deluxe Rap",
-    "sources": {
-      "streams": [
-        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8"
-      ]
-    },
-    "languages": [
-      "deu",
-      "eng"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "w3NemZbA0KFeXD",
     "name": "DG:Radio",
     "sources": {
@@ -1851,20 +1836,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QoGBfp2S5Hqmo0",
-    "name": "Happy Radio TV",
-    "sources": {
-      "streams": [
-        "https://tv.mediacp.eu:8081/happyradio/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "v9ChFbJC3Aczqu",
     "name": "Hare Krsna Music",
     "sources": {
@@ -2336,6 +2307,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "MIcJy2C1jnLtEJ",
+    "name": "KandelaTV",
+    "sources": {
+      "streams": [
+        "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4MzSBBmB0C1tiF",
     "name": "Karibena",
     "sources": {
@@ -2659,6 +2644,21 @@
       "deu"
     ],
     "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0KL7HXYYAtsJlk",
+    "name": "Lingkar TV",
+    "sources": {
+      "streams": [
+        "https://lingkartv.my.id/hls/lingkartv.m3u8"
+      ]
+    },
+    "languages": [
+      "ind",
+      "jav"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -3307,8 +3307,8 @@
     "name": "Music India",
     "sources": {
       "streams": [
-        "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
         "https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8",
+        "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
         "https://cdn.pishow.tv/ott/live/226/master.m3u8"
       ]
     },
@@ -3959,20 +3959,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gOHRYjgt1TQNJc",
-    "name": "Patagonia Radio TV",
-    "sources": {
-      "streams": [
-        "https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "oe511dRtH6yOHR",
     "name": "Pauta",
     "sources": {
@@ -4294,7 +4280,7 @@
     "name": "Punjabi Hits",
     "sources": {
       "streams": [
-        "https://livingindia.ottlive.co.in/punjabihits/index.m3u8",
+        "https://stream.ottlive.co.in/punjabihits/index.m3u8",
         "https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8",
         "https://legitpro.co.in/punjabihits/punjabihits/index.m3u8"
       ]
@@ -4366,7 +4352,7 @@
     "name": "Quang Lập Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Hmnyjb0IxWU"
+        "https://www.youtube-nocookie.com/embed/snbQjxKiBvM"
       ]
     },
     "languages": [
@@ -4459,6 +4445,20 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BnzbysvLZ1mHZ2",
+    "name": "Radio Clasica TV",
+    "sources": {
+      "streams": [
+        "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
     "isGeoBlocked": false
   },
   {
@@ -4786,48 +4786,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BEYVH24fbdnqEV",
-    "name": "Radio Romania Antena Satelor",
-    "sources": {
-      "streams": [
-        "https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "okDHJ83ZlAyFOY",
-    "name": "Radio Romania Oltenia-Craiova",
-    "sources": {
-      "streams": [
-        "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lu21lJ2ydo0AAT",
-    "name": "Radio Romania Targu Mures",
-    "sources": {
-      "streams": [
-        "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lyKMcAtKzoxbWQ",
     "name": "Radio Rumba TV",
     "sources": {
@@ -5120,6 +5078,7 @@
     "name": "Ritoque TV",
     "sources": {
       "streams": [
+        "https://streaming.purum.cl/ritoquetv/index.m3u8",
         "https://v2.tustreaming.cl/unetev/index.m3u8"
       ]
     },
@@ -5360,8 +5319,7 @@
     "sources": {
       "streams": [
         "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
-        "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
+        "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
       ]
     },
     "languages": [
@@ -6289,8 +6247,8 @@
     "sources": {
       "streams": [
         "https://server.thelegitpro.in/tabbarhits/tabbarhits/index.m3u8",
-        "https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8",
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8",
+        "https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8"
       ]
     },
     "languages": [
@@ -6720,8 +6678,7 @@
     "name": "TRT Muzik",
     "sources": {
       "streams": [
-        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-        "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
       ]
     },
     "languages": [
@@ -6905,7 +6862,7 @@
     "name": "Urbana Play 104.3 FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/L05RbwKWS0E"
+        "https://www.youtube-nocookie.com/embed/aznB2_4rQvI"
       ]
     },
     "languages": [
@@ -6933,7 +6890,8 @@
     "name": "Vaanavil TV",
     "sources": {
       "streams": [
-        "https://mumt01.tangotv.in/O5aw8Zn3VAANAVILTV/index.m3u8"
+        "https://mumt01.tangotv.in/O5aw8Zn3VAANAVILTV/index.m3u8",
+        "https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -7027,6 +6985,20 @@
     ],
     "country": "ee",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "kxkQjQ2Y3If75q",
+    "name": "Vantage Xmas",
+    "sources": {
+      "streams": [
+        "https://hls.lulzy.eu/vxmas_1080/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "9KkStjSrl7VxIY",

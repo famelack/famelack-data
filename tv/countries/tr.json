@@ -241,7 +241,7 @@
     "sources": {
       "streams": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ykRVR5Vc2WU"
@@ -317,8 +317,7 @@
     "name": "Bloomberg HT",
     "sources": {
       "streams": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
-        "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ]
     },
     "languages": [
@@ -556,6 +555,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WhJMVtLO9qlGWk",
+    "name": "Dost TV",
+    "sources": {
+      "streams": [
+        "https://dost.stream.emsal.im/tv/live.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xUhiIIzFzr2BeH",
     "name": "Edessa TV",
     "sources": {
@@ -616,7 +629,7 @@
     "name": "EKOTÜRK TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XmhObUkuNWk"
+        "https://www.youtube-nocookie.com/embed/pts3RIl9flE"
       ]
     },
     "languages": [
@@ -744,6 +757,20 @@
     "sources": {
       "streams": [
         "https://yayin30.haber100.com/live/finansturk/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "M7iic35BRSxsTh",
+    "name": "Flash Haber TV",
+    "sources": {
+      "streams": [
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1478,6 +1505,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "rXzETOXt9hjdyU",
+    "name": "NOW",
+    "sources": {
+      "streams": [
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9sOGMCEeuzj6PV",
     "name": "NTV",
     "sources": {
@@ -1954,9 +1995,6 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/cvBfDmo5lQk"
       ]
     },
     "languages": [
@@ -2129,8 +2167,7 @@
     "name": "TRT Muzik",
     "sources": {
       "streams": [
-        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-        "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
+        "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
       ]
     },
     "languages": [
