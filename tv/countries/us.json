@@ -640,6 +640,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "jq8jKImYi9PZ5I",
+    "name": "ABC News Live 2",
+    "sources": {
+      "streams": [
+        "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IcRpeXZHRTjFMO",
     "name": "ABC News Live 3",
     "sources": {
@@ -868,9 +882,9 @@
     "name": "ACC Digital Network",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8",
         "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
-        "https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8"
+        "https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8",
+        "https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8"
       ]
     },
     "languages": [
@@ -4122,7 +4136,7 @@
         "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/nOGXnVL1Y_w"
+        "https://www.youtube-nocookie.com/embed/Q4rw5HT71nQ"
       ]
     },
     "languages": [
@@ -4403,7 +4417,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1X4vYUIkygs"
+        "https://www.youtube-nocookie.com/embed/vDOj43U4Vqw"
       ]
     },
     "languages": [
@@ -4525,20 +4539,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "RdDdMwlrEalor4",
-    "name": "Cine Estrella",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "QA8VRTwMfb14R3",
@@ -5832,20 +5832,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DwF7SkXFuhyXa4",
-    "name": "DAZN Ringside",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uFGOTQx0dq9aok",
     "name": "DC Council Hearing Room 120",
     "sources": {
@@ -6592,8 +6578,8 @@
     "name": "Ebony TV by Lionsgate",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
         "https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8",
+        "https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.tv/playlist.m3u8",
         "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
       ]
     },
@@ -6819,9 +6805,9 @@
     "name": "Estrella Games",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8",
         "https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8",
-        "https://d3jx4o3w9313un.cloudfront.net/Estrella_Games.m3u8"
+        "https://d3jx4o3w9313un.cloudfront.net/Estrella_Games.m3u8",
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -6853,7 +6839,7 @@
       "streams": [
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8",
         "https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8",
-        "https://estrellatv-glewed.amagi.tv/playlist.m3u8"
+        "https://estrellatv-oando.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -8300,8 +8286,8 @@
     "name": "Giggle Mug",
     "sources": {
       "streams": [
-        "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
-        "https://tvsen6.aynaott.com/ytv/index.m3u8"
+        "https://tvsen6.aynaott.com/ytv/index.m3u8",
+        "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8"
       ]
     },
     "languages": [
@@ -9446,39 +9432,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "As1a59LBPcbNCx",
-    "name": "In Touch+",
-    "sources": {
-      "streams": [
-        "https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "SQHR0TQTqzcVjS",
     "name": "Intervention by A&E",
     "sources": {
       "streams": [
         "https://pb-5kduxc2en4kdz.akamaized.net/Intervention_by_AE.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "JsEDLn39TTIoIZ",
-    "name": "InTouch+",
-    "sources": {
-      "streams": [
-        "https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -9888,7 +9846,7 @@
       "streams": [
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8",
         "https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3u8",
-        "https://aegis-cloudfront-1.tubi.video/ba23a03c-22ff-4a48-ae7e-dd8bf4ee4e29/kc_co.m3u8"
+        "https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8"
       ]
     },
     "languages": [
@@ -11778,20 +11736,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "K9NktdljijxsEw",
-    "name": "Mission TV",
-    "sources": {
-      "streams": [
-        "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "trjvtLbixg6iUs",
     "name": "MLB",
     "sources": {
@@ -11961,20 +11905,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "aJydGxLpusj8KQ",
-    "name": "Mr. Beast",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/cf8b86e9-932a-4454-99c5-32169b6a330f/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "pBoGD1pTQXtRXZ",
@@ -12750,7 +12680,7 @@
         "https://pb-o6czxr182vtiv.akamaized.net/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/nIiGBg8iYog"
+        "https://www.youtube-nocookie.com/embed/AThsrfhRVJg"
       ]
     },
     "languages": [
@@ -12894,8 +12824,8 @@
     "name": "NEW K.MOVIES",
     "sources": {
       "streams": [
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ30000122O&channel_id=newid_342&tp=samsung_tvplus",
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus"
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus",
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ30000122O&channel_id=newid_342&tp=samsung_tvplus"
       ]
     },
     "languages": [
@@ -13110,34 +13040,6 @@
     "sources": {
       "streams": [
         "https://tvsen6.aynaott.com/nfl/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jfKOQiiLREewGY",
-    "name": "NHL",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dZNlCzQICHPeq8",
-    "name": "NHL Network",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8"
       ]
     },
     "languages": [
@@ -13562,6 +13464,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sC2pzBj54XPgoY",
+    "name": "Omid e Iran TV",
+    "sources": {
+      "streams": [
+        "https://oitnhls.wns.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fas"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "iMHOte0HrBBiqM",
     "name": "Omstars",
     "sources": {
@@ -13695,8 +13612,8 @@
     "name": "OuterSphere",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8",
         "https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8",
+        "https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8",
         "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
       ]
     },
@@ -13735,20 +13652,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "65eh9swPR37KYj",
-    "name": "Overtime",
-    "sources": {
-      "streams": [
-        "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "waNiTP0zBhMtU6",
@@ -15387,20 +15290,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "KjF2Vl25g6IXPG",
-    "name": "Rubble & Crew",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/t3viQA_6ax8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "18JmrTzb6X8HlM",
     "name": "Runtime Espanol",
     "sources": {
@@ -16134,11 +16023,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZUiCxfI2YHTlLz",
+    "name": "Shout! Studios: Elvira's Movie Macabre",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/GNHDAzBSPR0"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2gR04ExHT9Yw4o",
     "name": "Shout! Studios: MST3K",
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/2jf4y5ixowE"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7DpQICMHFWq9zR",
+    "name": "Shout! Studios: Pee-wee's Playhouse",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/3GQ89jYQEkk"
       ]
     },
     "languages": [
@@ -16754,20 +16671,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "YpJP1lJg00OdSW",
-    "name": "Stryk TV",
-    "sources": {
-      "streams": [
-        "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2O1acJNgRW2m3n",
     "name": "SUMtv English",
     "sources": {
@@ -17061,20 +16964,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uTlNi9tScdnC88",
-    "name": "TBN Ukraine",
-    "sources": {
-      "streams": [
-        "https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vdUXlwu4m13Dv4",
     "name": "TBN+",
     "sources": {
@@ -17195,20 +17084,6 @@
     "sources": {
       "streams": [
         "https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Ul1MxG7pzChnBN",
-    "name": "Teenage Mutant Ninja Turtles: TMNT",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Xeye9s3uxbs"
       ]
     },
     "languages": [
@@ -19593,6 +19468,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "cqr8QqeILPP0is",
+    "name": "Vice: Dark Side Of",
+    "sources": {
+      "streams": [
+        "https://amg00654-amg00654c37-amgplt0022.playout.now3.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "9CGZYa7fyxzsmq",
     "name": "Vida Mejor TV",
     "sources": {
@@ -19809,8 +19698,8 @@
     "name": "Waypoint TV",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/5f3c2b46-3b02-48e8-8e7b-3ce1d89395ce/playlist.m3u8",
         "https://amg00381-waypointcommuni-waypointtv-vizious-v9qqa.amagi.tv/playlist/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8",
+        "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8",
         "https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8"
       ]
     },
@@ -20663,20 +20552,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "kpjvqmDQnkWn7e",
-    "name": "WFMZ Traffic",
-    "sources": {
-      "streams": [
-        "https://cdn.jaybirdtv.com/wfmz/channel/7/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qOPmgRFdLSP5js",
     "name": "WFTS-TV 32.1",
     "sources": {
@@ -20886,20 +20761,6 @@
     ],
     "country": "us",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tPfKuH6MuWvATT",
-    "name": "Wicked Tuna",
-    "sources": {
-      "streams": [
-        "https://amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "kNn8QKGmWQW9iZ",
@@ -21548,6 +21409,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "8Ndns6qOA3E0TP",
+    "name": "WWE",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/NYpIROw3UKA"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "uFqkFNfXWbEbg2",
     "name": "WWE NXT",
     "sources": {
@@ -21743,8 +21618,7 @@
     "sources": {
       "streams": [
         "https://amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv/playlist/amg00143-younghollywoodfast-younghollywood-cineverseus/playlist.m3u8",
-        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8",
-        "https://younghollywood-vizio.amagi.tv/playlist.m3u8"
+        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
