@@ -623,34 +623,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6jC5qKEL0sXmCZ",
-    "name": "Eurosport 1 Italy",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "49lptpeQS0pr15",
-    "name": "Eurosport 2 Italy",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "3PQ0eIc5ACKlQF",
     "name": "FM ITALIA",
     "sources": {
@@ -841,6 +813,9 @@
     "sources": {
       "streams": [
         "https://fms.premio.link/fishingtv/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xPdIcwlp694"
       ]
     },
     "languages": [
@@ -2645,6 +2620,20 @@
     "sources": {
       "streams": [
         "https://eu1.servers10.com:8081/8032/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZRUGfZkdI2SKM1",
+    "name": "TV Prato",
+    "sources": {
+      "streams": [
+        "https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8"
       ]
     },
     "languages": [

@@ -98,6 +98,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sNGquSlhGVtZlj",
+    "name": "CCTV-4 America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "1ygWi2hNNf9GHE",
     "name": "CCTV-4 Europe",
     "sources": {
@@ -275,8 +290,11 @@
     "sources": {
       "streams": [
         "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
-        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
-        "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
+        "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/c-r2jkvdRy4"
       ]
     },
     "languages": [
@@ -541,6 +559,20 @@
     },
     "languages": [
       "mon",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IV9oDGVXC1kS4J",
+    "name": "Qinghai TV",
+    "sources": {
+      "streams": [
+        "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8"
+      ]
+    },
+    "languages": [
       "zho"
     ],
     "country": "cn",

@@ -48,8 +48,8 @@
     "name": "Az TV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8",
-        "https://operativmm.az/tvs/az/stream9/index.m3u8"
+        "https://operativmm.az/tvs/az/stream9/index.m3u8",
+        "https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -124,7 +124,7 @@
         "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qLhZIQlFQzs"
+        "https://www.youtube-nocookie.com/embed/opkU1kGB5RM"
       ]
     },
     "languages": [
@@ -151,8 +151,25 @@
     "nanoid": "KsjaxPP1L7V1lh",
     "name": "Biznes TV",
     "sources": {
+      "streams": [
+        "https://biznestv.az/hls/live.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ynnbIsyx5hw"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B5yE0mrBECzUCL",
+    "name": "EL TV",
+    "sources": {
+      "streams": [
+        "https://live.eltv.az/live/eltv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -195,21 +212,6 @@
     "sources": {
       "streams": [
         "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8"
-      ]
-    },
-    "languages": [
-      "aze"
-    ],
-    "country": "az",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BBI8YUriXrMPZH",
-    "name": "KN Music TV",
-    "sources": {
-      "streams": [
-        "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
-        "https://cdn4.yayin.com.tr/kntv/video.m3u8"
       ]
     },
     "languages": [

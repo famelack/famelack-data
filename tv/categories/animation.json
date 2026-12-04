@@ -159,7 +159,7 @@
   },
   {
     "nanoid": "Z2RG0xDeG0qYnE",
-    "name": "Cartoon Network [Not 24/7;Geo-blocked]",
+    "name": "Cartoon Network East",
     "sources": {
       "streams": [
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
@@ -170,7 +170,7 @@
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "n1fwFhAYUAT4DX",
@@ -186,6 +186,20 @@
     ],
     "country": "br",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "s81UpW8pa4SFiF",
+    "name": "Cartoon Network Latin America South Pacific",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "tIGqdwnTT3ZqJq",
@@ -227,6 +241,20 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6u2dhcYYzIYgyu",
+    "name": "Cartoonito Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -638,6 +666,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dlSxOcHpkY3viD",
+    "name": "NickOnline Bob Esponja",
+    "sources": {
+      "streams": [
+        "https://bob.x1colegal.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "B7oUuXqbWsfBhP",
     "name": "OGGY",
     "sources": {
@@ -656,7 +698,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/b48n06DuL9s"
+        "https://www.youtube-nocookie.com/embed/cKfBnPzqbVY"
       ]
     },
     "languages": [
@@ -728,7 +770,7 @@
     "name": "Shaun the Sheep Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/K47K4HP7NjA"
+        "https://www.youtube-nocookie.com/embed/GQEwfiHngzg"
       ]
     },
     "languages": [
@@ -771,6 +813,7 @@
     "name": "Sonic TV",
     "sources": {
       "streams": [
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16764",
         "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
       ]
     },
@@ -852,6 +895,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Ul1MxG7pzChnBN",
+    "name": "Teenage Mutant Ninja Turtles: TMNT",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/oZteInGQ4co"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7ou9OY1nQUGsSq",
     "name": "Tiguerito TV",
     "sources": {
@@ -871,6 +928,20 @@
     "sources": {
       "streams": [
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IrMzcSGasKRPEn",
+    "name": "TL+ Santa Ana",
+    "sources": {
+      "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ]
     },
     "languages": [
@@ -926,6 +997,7 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
+        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
         "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
       ]
     },

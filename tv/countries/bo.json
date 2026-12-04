@@ -84,20 +84,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "a4t8RnzrRQKmak",
-    "name": "Canal 14 Valle Alto Television",
-    "sources": {
-      "streams": [
-        "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qAN5sBGpkuc0D2",
     "name": "CEACOM TV",
     "sources": {
@@ -239,20 +225,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3qll92K68H7fAm",
-    "name": "GO TV",
-    "sources": {
-      "streams": [
-        "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "sECD5PVftZGIOt",
     "name": "GoGoPlayTV",
     "sources": {
@@ -342,6 +314,34 @@
     "sources": {
       "streams": [
         "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4frDgMPDz0NOom",
+    "name": "PTV",
+    "sources": {
+      "streams": [
+        "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dDn4lSZg9HGccz",
+    "name": "RA Television",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8"
       ]
     },
     "languages": [
@@ -449,6 +449,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hzi4nlNP3J2X8P",
+    "name": "Red CCTV",
+    "sources": {
+      "streams": [
+        "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "yLB43ge13jrHoP",
     "name": "Red TV Shop",
     "sources": {
@@ -539,7 +553,22 @@
     "name": "SPC Canal 15",
     "sources": {
       "streams": [
-        "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+        "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jo5rZWZDxVWDCK",
+    "name": "Sucremanta TV",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8"
       ]
     },
     "languages": [
