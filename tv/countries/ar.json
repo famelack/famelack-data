@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OuXJk2O3QtFOgh",
-    "name": "24/7 Canal de Noticias",
-    "sources": {
-      "streams": [
-        "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "85ztx3BoONTxVD",
     "name": "A24",
     "sources": {
@@ -1115,7 +1101,8 @@
     "name": "Disney Jr. Latin America South",
     "sources": {
       "streams": [
-        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+        "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8"
       ]
     },
     "languages": [
@@ -1153,11 +1140,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Y8AFU7NIgn2ZOP",
-    "name": "El Gourmet South",
+    "nanoid": "wntm45mKoFnf41",
+    "name": "El Gourmet Panregional",
     "sources": {
       "streams": [
-        "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8"
       ]
     },
     "languages": [
@@ -1167,11 +1154,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uvdbgKYfuDPGUL",
-    "name": "El Observador 107.9",
+    "nanoid": "Y8AFU7NIgn2ZOP",
+    "name": "El Gourmet South",
     "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Q4fW-e5uaf8"
+      "streams": [
+        "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8"
       ]
     },
     "languages": [
@@ -1251,20 +1238,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rvSLmYJvnwZ691",
-    "name": "El Tres TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/fbUPjIQK1QY"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "VX5kVJoRiCmbKU",
     "name": "Europa Europa",
     "sources": {
@@ -1274,6 +1247,20 @@
     },
     "languages": [
       "eng",
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MktnxFIU1yN5RA",
+    "name": "Film & Arts",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8"
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "ar",
@@ -1745,6 +1732,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tYDv8J7NY0ZCLo",
+    "name": "Sion TV",
+    "sources": {
+      "streams": [
+        "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xizVh4f6gDU2kH",
     "name": "Solive TV",
     "sources": {
@@ -1778,20 +1779,6 @@
     "sources": {
       "streams": [
         "https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lwUs8vce39cW6q",
-    "name": "Tele Posadas",
-    "sources": {
-      "streams": [
-        "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2030,7 +2017,7 @@
     "name": "Urbana Play 104.3 FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1SdKB_BuPvs"
+        "https://www.youtube-nocookie.com/embed/2BRSuX-aUNQ"
       ]
     },
     "languages": [

@@ -199,6 +199,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "T86sivJVzb8aL7",
+    "name": "A&E Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/aye/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gcUHG1o7kwbTa0",
     "name": "A&E: Chaos on Cam",
     "sources": {
@@ -1064,6 +1078,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "s4bxho2GWiNpze",
+    "name": "Adult Swim East",
+    "sources": {
+      "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "dK8PVX2owrcCxQ",
     "name": "Adult Swim West",
     "sources": {
@@ -1503,20 +1532,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "98eWq0MPbJaBZ4",
-    "name": "Aliento Vision",
-    "sources": {
-      "streams": [
-        "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "7Pe4yDjmiaBu9L",
     "name": "Alkarma TV Australia",
     "sources": {
@@ -1748,11 +1763,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "P42ZZXgguOWeVe",
+    "name": "AMC Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/amc/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xcUkg7UZiNSkId",
     "name": "AMC Series Latin America",
     "sources": {
       "streams": [
-        "https://streaming.onnethn.com/AMC/playlist.m3u8"
+        "https://streaming.onnethn.com/AMC/playlist.m3u8",
+        "https://cdnbarinas.tvzamora.com/amcseries/index.m3u8"
       ]
     },
     "languages": [
@@ -2282,20 +2312,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tlbQUPJ9djM9AV",
-    "name": "AXN Latin America Central America",
-    "sources": {
-      "streams": [
-        "https://streaming.onnethn.com/AXN_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "oq8Jp518iUm4tz",
     "name": "AXS TV",
     "sources": {
@@ -2347,20 +2363,6 @@
       "spa",
       "tur",
       "zho"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "sHhwCQ0IKHJpCf",
-    "name": "BabyTV Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/babytv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -4483,20 +4485,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RMJta2uB0RhiFk",
-    "name": "Channel One",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/BUnD_SopjZw"
-      ]
-    },
-    "languages": [
-      "fas"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "CZQIAk4EUWp6Ag",
     "name": "Charge!",
     "sources": {
@@ -4620,6 +4608,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L4R1E8wNZOzIjT",
+    "name": "Cinecanal Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -5340,7 +5342,7 @@
     "name": "Cops",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RECGWMwF_aQ"
+        "https://www.youtube-nocookie.com/embed/-gb5R2FNXdc"
       ]
     },
     "languages": [
@@ -5394,9 +5396,9 @@
     "name": "Court TV",
     "sources": {
       "streams": [
-        "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8",
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
-        "https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8"
+        "https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8",
+        "https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8"
       ]
     },
     "languages": [
@@ -6200,20 +6202,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4Uw0uPv7bWSfb1",
-    "name": "Discovery Science Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/dscience/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rNABsZIcrUwxjh",
     "name": "Discovery Turbo",
     "sources": {
@@ -6246,7 +6234,7 @@
     "name": "Disney Channel: Big City Greens",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/B_5RPAixkG4"
+        "https://www.youtube-nocookie.com/embed/vU6dNVmXjAg"
       ]
     },
     "languages": [
@@ -7022,8 +7010,8 @@
     "sources": {
       "streams": [
         "https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8",
-        "https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8",
-        "https://mumt05.tangotv.in/87NeALx2EWTN/index.m3u8"
+        "https://mumt05.tangotv.in/87NeALx2EWTN/index.m3u8",
+        "https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -8211,6 +8199,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sbX4iCfeMrSRxM",
+    "name": "FX Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/fx/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "sBA6OMnkBnXqWQ",
     "name": "Galanes",
     "sources": {
@@ -8721,7 +8723,6 @@
     "name": "Hagerty",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/1d7878db-0fc9-45fc-afb4-1355e66738ac/playlist.m3u8",
         "https://dqw6u0upa8l21.cloudfront.net/Hagerty.m3u8"
       ]
     },
@@ -9258,6 +9259,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "mlcGRJO5HKODge",
+    "name": "History Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/history/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "qxePZA6EsUq3Nx",
@@ -10456,8 +10471,8 @@
     "name": "KSAZ-DT1",
     "sources": {
       "streams": [
-        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8",
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8"
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
+        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8"
       ]
     },
     "languages": [
@@ -11002,6 +11017,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hyDHrvwmvOMuC5",
+    "name": "Lifetime Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/lifetime/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -12180,6 +12209,7 @@
     "name": "MTV Latin America",
     "sources": {
       "streams": [
+        "https://cdnbarinas.tvzamora.com/mtv/index.m3u8",
         "https://streaming.onnethn.com/MTV/playlist.m3u8"
       ]
     },
@@ -12415,20 +12445,6 @@
     ],
     "country": "us",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zsYBZPEwGXciBr",
-    "name": "Nascar",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "aml1OEV4otjL9H",
@@ -12878,7 +12894,7 @@
         "https://pb-o6czxr182vtiv.akamaized.net/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JwHITG2ovhQ"
+        "https://www.youtube-nocookie.com/embed/E48uso20cKU"
       ]
     },
     "languages": [
@@ -13007,8 +13023,8 @@
     "name": "NEW K-POP",
     "sources": {
       "streams": [
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ3000013FJ&channel_id=newid_338&tp=samsung_tvplus",
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus"
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus",
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ3000013FJ&channel_id=newid_338&tp=samsung_tvplus"
       ]
     },
     "languages": [
@@ -13871,7 +13887,6 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
-        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -13938,6 +13953,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ifgoiVKQmlH45I",
+    "name": "Pasiones Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "DwXz9p5aswScVu",
     "name": "PAW Patrol (English)",
     "sources": {
@@ -13978,20 +14007,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "VFD90UpkQ7f9Ss",
-    "name": "Payam Javan TV",
-    "sources": {
-      "streams": [
-        "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fas"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "troXVuExuiRqrq",
@@ -14965,6 +14980,20 @@
     },
     "languages": [
       "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pmIlakn3082Rrf",
+    "name": "Rahe Nejat TV",
+    "sources": {
+      "streams": [
+        "https://hls.rahenejat.live/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "fas"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -16534,6 +16563,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "GXrshok1956xex",
+    "name": "Sony Channel Andes",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ScunIFLLAIjEeI",
     "name": "Sony KAL Hindi",
     "sources": {
@@ -16721,7 +16764,6 @@
     "name": "SportsGrid",
     "sources": {
       "streams": [
-        "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
         "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8",
         "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8"
       ]
@@ -18554,8 +18596,8 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
-        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
+        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
+        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8"
       ]
     },
     "languages": [
@@ -19633,6 +19675,9 @@
         "https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8",
         "https://amg00731-gannettcoinc-usatodaynews-vizious-vfqc9.amagi.tv/playlist/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8",
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/MzJ8vIMdkOU"
       ]
     },
     "languages": [
@@ -21563,20 +21608,6 @@
     },
     "languages": [
       "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ruu5iGUi82TkIe",
-    "name": "WPLG Local 10",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/4ttPNncK6T0"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "us",
     "isGeoBlocked": false
