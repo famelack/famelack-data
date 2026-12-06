@@ -440,7 +440,7 @@
     "name": "ChileVision",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PXO3jrQOe5w"
+        "https://www.youtube-nocookie.com/embed/kNpyZvUZRSc"
       ]
     },
     "languages": [
@@ -511,20 +511,6 @@
     "sources": {
       "streams": [
         "https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "T4JDABjUy1IxuI",
-    "name": "Concepcion TV",
-    "sources": {
-      "streams": [
-        "https://stream.blserver.cl/hls/ctv/index.m3u8"
       ]
     },
     "languages": [
@@ -955,20 +941,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tjoXlhaA3QUOnH",
-    "name": "Juntos TV",
-    "sources": {
-      "streams": [
-        "https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ho8Vr9RWEm8tw1",
     "name": "La Chilena TV",
     "sources": {
@@ -1109,20 +1081,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "h3HPkQF4LR8v0k",
-    "name": "Maray TV",
-    "sources": {
-      "streams": [
-        "https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "6zSMJVVZeWHmWN",
     "name": "Marga Marga TV",
     "sources": {
@@ -1170,7 +1128,7 @@
     "name": "Meganoticias",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/3BuTp_VISsA"
+        "https://www.youtube-nocookie.com/embed/FZloo2-GAZY"
       ]
     },
     "languages": [
@@ -1324,6 +1282,7 @@
     "name": "PalMundo FM",
     "sources": {
       "streams": [
+        "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8",
         "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8"
       ]
     },
@@ -1484,6 +1443,20 @@
     "sources": {
       "streams": [
         "https://portalstream.cl:8080/bohemia1.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7IC0cvXaDlKDt4",
+    "name": "Radio Chiloe",
+    "sources": {
+      "streams": [
+        "https://videostream.chileservidores.com:8081/chiloe1/index.m3u8"
       ]
     },
     "languages": [
@@ -1831,20 +1804,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JpwbyeUjUcBKfJ",
-    "name": "RTV Nuble",
-    "sources": {
-      "streams": [
-        "https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ktEDI2D3vAFfqP",
     "name": "Sabor TV",
     "sources": {
@@ -2170,6 +2129,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BxUFWVeIJ8Rr1U",
+    "name": "Turno",
+    "sources": {
+      "streams": [
+        "https://redirector.dps.live/hls/turno/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "02mSYROTHggEYi",
     "name": "TV Chile",
     "sources": {
@@ -2282,20 +2255,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "xTf3bbxqRJQgMl",
-    "name": "TVO San Vicente",
-    "sources": {
-      "streams": [
-        "https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "HeeVS1iRWuDC3B",
     "name": "TVR",
     "sources": {
@@ -2342,8 +2301,8 @@
     "name": "UATV",
     "sources": {
       "streams": [
-        "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
-        "https://unlimited6-cl.dps.live/uatv/uatv.smil/playlist.m3u8"
+        "https://unlimited6-cl.dps.live/uatv/uatv.smil/playlist.m3u8",
+        "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8"
       ]
     },
     "languages": [

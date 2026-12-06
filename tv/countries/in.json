@@ -253,8 +253,7 @@
     "name": "Aakaash Aath",
     "sources": {
       "streams": [
-        "https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/969/master.m3u8"
+        "https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -358,6 +357,7 @@
     "name": "Aastha Kannada",
     "sources": {
       "streams": [
+        "https://cdn.pishow.tv/ott/live/234/master.m3u8",
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8",
         "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8"
       ]
@@ -401,9 +401,9 @@
     "name": "Aastha Telugu",
     "sources": {
       "streams": [
+        "https://cdn.pishow.tv/ott/live/262/master.m3u8",
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8",
-        "https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8",
-        "https://mumbai-edge.smartplaytv.in/AasthaTelugu/index.m3u8"
+        "https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -497,7 +497,7 @@
         "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/yWaekdmkDbw"
+        "https://www.youtube-nocookie.com/embed/gRwJ2Me-cLo"
       ]
     },
     "languages": [
@@ -884,7 +884,7 @@
     "name": "ANI News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RsNtiwrQwSk"
+        "https://www.youtube-nocookie.com/embed/2zCYPZ9e1n4"
       ]
     },
     "languages": [
@@ -1160,7 +1160,7 @@
         "https://d2gvyg6lvauoko.cloudfront.net/230226/awakeningtv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/LThWN9X4KRs"
+        "https://www.youtube-nocookie.com/embed/wgYopA9weRQ"
       ]
     },
     "languages": [
@@ -1204,9 +1204,9 @@
     "name": "Balle Balle",
     "sources": {
       "streams": [
+        "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8",
         "https://mcncdndigital.com/balleballetv/index.m3u8",
-        "https://mcncdndigital.com/worldpunjabitv/index.m3u8",
-        "https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8"
+        "https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1374,8 +1374,8 @@
     "sources": {
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8",
-        "https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8",
-        "https://cdn.ottlive.co.in/bharat24/index.m3u8"
+        "https://cdn.ottlive.co.in/bharat24/index.m3u8",
+        "https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8"
       ]
     },
     "languages": [
@@ -1403,9 +1403,9 @@
     "name": "Bhojpuri Cinema",
     "sources": {
       "streams": [
+        "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
         "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
-        "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8",
-        "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8"
+        "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8"
       ]
     },
     "languages": [
@@ -1821,6 +1821,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "7nH2cC32bzL5DQ",
+    "name": "CTV",
+    "sources": {
+      "streams": [
+        "https://stream.ottlive.co.in/ctv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "hin"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "BqtQo6lIhCezAd",
     "name": "CTVN AKD Plus",
     "sources": {
@@ -2042,9 +2056,8 @@
     "name": "DD Bharati",
     "sources": {
       "streams": [
-        "https://cdn.pishow.tv/ott/live/10/master.m3u8",
-        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8",
-        "https://fta.ektv.in/live/335/master.m3u8"
+        "https://fta.ektv.in/live/335/master.m3u8",
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/mHn0m9pSWkk"
@@ -2150,8 +2163,8 @@
     "name": "DD Himachal Pradesh",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/575/master.m3u8",
-        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8"
+        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8",
+        "https://fta.ektv.in/live/575/master.m3u8"
       ]
     },
     "languages": [
@@ -2167,7 +2180,7 @@
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8",
         "https://mumt05.tangotv.in/87NeALx2DDINDIA/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/23/master.m3u8"
+        "https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/9X37FfIrKio"
@@ -2217,7 +2230,7 @@
     "name": "DD Kisan",
     "sources": {
       "streams": [
-        "https://cdn.pishow.tv/ott/live/223/master.m3u8",
+        "https://cdn.pishow.tv/ott/live/9/master.m3u8",
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8",
         "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8"
       ]
@@ -2321,8 +2334,8 @@
     "sources": {
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8",
-        "https://fta.ektv.in/live/15/master.m3u8",
-        "https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8",
+        "https://fta.ektv.in/live/15/master.m3u8"
       ]
     },
     "languages": [
@@ -2603,8 +2616,8 @@
     "sources": {
       "streams": [
         "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1456/master.m3u8",
-        "https://fta.ektv.in/live/378/master.m3u8"
+        "https://fta.ektv.in/live/378/master.m3u8",
+        "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2792,8 +2805,8 @@
     "name": "Epic Bharat",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/471/master.m3u8",
-        "https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8"
+        "https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8",
+        "https://fta.ektv.in/live/471/master.m3u8"
       ]
     },
     "languages": [
@@ -2971,7 +2984,7 @@
         "https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/OU8oQOK9pK0"
+        "https://www.youtube-nocookie.com/embed/xhclA_o3pgY"
       ]
     },
     "languages": [
@@ -3161,8 +3174,8 @@
     "sources": {
       "streams": [
         "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
-        "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1461/master.m3u8"
       ]
     },
     "languages": [
@@ -3341,8 +3354,8 @@
     "name": "Gulistan News",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/427/master.m3u8",
-        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8"
+        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8",
+        "https://fta.ektv.in/live/427/master.m3u8"
       ]
     },
     "languages": [
@@ -3414,8 +3427,8 @@
     "sources": {
       "streams": [
         "https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
-        "https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
-        "https://mumt05.tangotv.in/87NeALx2HAREKRSNA/index.m3u8"
+        "https://zenga.hk.harekrsnatv.com/harekrsna/tv/playlist.m3u8",
+        "https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/Y1SrWeVhQJ0"
@@ -3452,20 +3465,6 @@
     },
     "languages": [
       "mal"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nw0EUVWxNRLRmA",
-    "name": "Harvest USA",
-    "sources": {
-      "streams": [
-        "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "in",
     "isGeoBlocked": false
@@ -3782,7 +3781,7 @@
       "streams": [
         "https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8",
         "https://vglivessai.akamaized.net/ptnr-lg/title-India_Daily_24*7/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/594fc7fe-7762-4362-aba6-f3958757b8c5/index.m3u8",
-        "https://cdn.ottlive.co.in/indiadailylive/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/60d22520-d44d-48a5-b1f1-75d2742ad209/index.m3u8"
       ]
     },
     "languages": [
@@ -3874,7 +3873,7 @@
         "https://fta.ektv.in/live/601/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/U-kQ0yp-aLA"
+        "https://www.youtube-nocookie.com/embed/hu4n27zph74"
       ]
     },
     "languages": [
@@ -3981,7 +3980,7 @@
     "name": "Indian Market Prices",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8mY51qEBa48"
+        "https://www.youtube-nocookie.com/embed/kJU-SWff8TY"
       ]
     },
     "languages": [
@@ -4133,7 +4132,7 @@
         "https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/C64WHP_SpbM"
+        "https://www.youtube-nocookie.com/embed/Ot4CWghpH-o"
       ]
     },
     "languages": [
@@ -4464,8 +4463,8 @@
     "name": "Kalinga TV",
     "sources": {
       "streams": [
-        "https://mumt01.tangotv.in/O5aw8Zn3KALINGATV/index.m3u8",
         "https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8",
+        "https://mumt01.tangotv.in/O5aw8Zn3KALINGATV/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1470/master.m3u8"
       ],
       "youtube": [
@@ -4799,7 +4798,7 @@
     "name": "KumudamNews",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oD2F5pN5hyI"
+        "https://www.youtube-nocookie.com/embed/tW1GM594RQ0"
       ]
     },
     "languages": [
@@ -5155,7 +5154,7 @@
       "streams": [
         "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
         "https://streams.tangotv.in/MANORAMANEWSNORTH/ORIGIN/index.m3u8",
-        "https://mmtvnews1.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvNewsCampaign1/index.m3u8"
+        "https://cdn.pishow.tv/ott/live/463/master.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/tgBTspqA5nY"
@@ -5203,6 +5202,7 @@
     "name": "Manoranjan Prime",
     "sources": {
       "streams": [
+        "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1474/master.m3u8",
         "https://fta.ektv.in/live/345/master.m3u8"
       ]
@@ -5304,6 +5304,20 @@
     },
     "languages": [
       "ori"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wFzAAHiQJv9mme",
+    "name": "ME24 Tamil",
+    "sources": {
+      "streams": [
+        "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
     ],
     "country": "in",
     "isGeoBlocked": false
@@ -5417,8 +5431,8 @@
     "name": "Mh 1 News",
     "sources": {
       "streams": [
-        "https://mumt04.tangotv.in/m18aqlK4MHONENEWS/index.m3u8",
         "https://livestream.jswk.online/mhonenews/live/index.m3u8",
+        "https://mumt04.tangotv.in/m18aqlK4MHONENEWS/index.m3u8",
         "https://fta.ektv.in/live/643/master.m3u8"
       ]
     },
@@ -5494,8 +5508,8 @@
     "name": "MH One Shraddha",
     "sources": {
       "streams": [
-        "https://livestream.jswk.online/mhoneshraddha/live/index.m3u8",
         "https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8",
+        "https://livestream.jswk.online/mhoneshraddha/live/index.m3u8",
         "https://fta.ektv.in/live/344/master.m3u8"
       ]
     },
@@ -5514,7 +5528,7 @@
         "https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/KgBXtR9LnqY"
+        "https://www.youtube-nocookie.com/embed/6fh4Jl_Sg68"
       ]
     },
     "languages": [
@@ -5604,8 +5618,8 @@
     "name": "Music India",
     "sources": {
       "streams": [
-        "https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8",
         "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
+        "https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8",
         "https://cdn.pishow.tv/ott/live/226/master.m3u8"
       ]
     },
@@ -5982,7 +5996,8 @@
     "sources": {
       "streams": [
         "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
-        "https://d1msejlow1t3l4.cloudfront.net/fta/news1india/playlist.m3u8"
+        "https://d1msejlow1t3l4.cloudfront.net/fta/news1india/playlist.m3u8",
+        "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
       ]
     },
     "languages": [
@@ -6112,8 +6127,7 @@
     "sources": {
       "streams": [
         "https://samitaorigin.tangotv.in/NEWSINDIA24X7/SAMITAORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/273/master.m3u8",
-        "https://fta.ektv.in/live/453/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/273/master.m3u8"
       ]
     },
     "languages": [
@@ -6630,20 +6644,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "cAX6LB8hmp27kW",
-    "name": "NewStar",
-    "sources": {
-      "streams": [
-        "https://live.skystream.in/live/newsstar2924/index.m3u8"
-      ]
-    },
-    "languages": [
-      "und"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AOqDeVuqsRRTKP",
     "name": "NewsX",
     "sources": {
@@ -6722,6 +6722,7 @@
     "name": "Nireekshana TV",
     "sources": {
       "streams": [
+        "https://samitaorigin.tangotv.in/NIREEKSHANATV/SAMITAORIGIN/index.m3u8",
         "https://cdn.pishow.tv/ott/live/965/master.m3u8",
         "https://fta.ektv.in/live/706/master.m3u8"
       ]
@@ -6813,8 +6814,7 @@
     "sources": {
       "streams": [
         "https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8",
-        "https://mumt01.tangotv.in/O5aw8Zn3NORTHEASTLIVE/index.m3u8",
-        "https://fta.ektv.in/live/674/master.m3u8"
+        "https://mumt01.tangotv.in/O5aw8Zn3NORTHEASTLIVE/index.m3u8"
       ]
     },
     "languages": [
@@ -6965,7 +6965,6 @@
     "sources": {
       "streams": [
         "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/233/master.m3u8",
         "https://fta.ektv.in/live/348/master.m3u8"
       ]
     },
@@ -7421,9 +7420,9 @@
     "name": "Prime9 News",
     "sources": {
       "streams": [
-        "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
         "https://stream.ottlive.co.in/prime9news/index.m3u8",
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
+        "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/4PpS_RGUzfQ"
@@ -7492,7 +7491,7 @@
         "https://fta.ektv.in/live/182/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4l7kgO8VoZU"
+        "https://www.youtube-nocookie.com/embed/U1QzlBexA_k"
       ]
     },
     "languages": [
@@ -7507,7 +7506,7 @@
     "sources": {
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8",
-        "https://streams.tangotv.in/PTCPUNJABI/ORIGIN/index.m3u8",
+        "https://mumt04.tangotv.in/m18aqlK4PTCPUNJABI/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1604/master.m3u8"
       ]
     },
@@ -7795,8 +7794,8 @@
     "name": "R Plus Gold",
     "sources": {
       "streams": [
-        "https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8",
         "https://stream.ottlive.co.in/rplusgold/index.m3u8",
+        "https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8",
         "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
       ]
     },
@@ -7981,20 +7980,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aSLzEAyZGaUl0E",
-    "name": "Rajasthan Patrika",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/aVCY_Q0ds0w"
-      ]
-    },
-    "languages": [
-      "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jq73SMmtq7ip2n",
     "name": "Ramdhenu",
     "sources": {
@@ -8014,8 +7999,8 @@
     "sources": {
       "streams": [
         "https://streams.tangotv.in/RANG/ORIGIN/index.m3u8",
-        "https://mumt01.tangotv.in/O5aw8Zn3RANG/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/10017/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/10017/master.m3u8",
+        "https://fta.ektv.in/live/673/master.m3u8"
       ]
     },
     "languages": [
@@ -8101,7 +8086,7 @@
       "streams": [
         "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8",
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8",
-        "https://mumt05.tangotv.in/87NeALx2REPUBLICTV/index.m3u8"
+        "https://streams.tangotv.in/REPUBLICTV/ORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -8145,9 +8130,9 @@
     "name": "Rozana Spokesman",
     "sources": {
       "streams": [
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8",
+        "https://livingindiaottlive.akamaized.net/spokesman/index.m3u8",
         "https://stream.ottlive.co.in/spokesman/index.m3u8",
-        "https://livingindiaottlive.akamaized.net/spokesman/index.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8"
       ]
     },
     "languages": [
@@ -8177,8 +8162,7 @@
     "sources": {
       "streams": [
         "https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1039/master.m3u8",
-        "https://fta.ektv.in/live/664/master.m3u8"
+        "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -8198,20 +8182,6 @@
     },
     "languages": [
       "hin",
-      "mar"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nRw722HDE7h9Dy",
-    "name": "Saam TV News",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/FPB-kIcyZr8"
-      ]
-    },
-    "languages": [
       "mar"
     ],
     "country": "in",
@@ -8450,7 +8420,7 @@
         "https://mumt01.tangotv.in/O5aw8Zn3SANDESHNEWS/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/fL7gb0XDSM8"
+        "https://www.youtube-nocookie.com/embed/YgODrURWJFI"
       ]
     },
     "languages": [
@@ -8465,7 +8435,8 @@
     "sources": {
       "streams": [
         "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
+        "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
       ]
     },
     "languages": [
@@ -9016,8 +8987,8 @@
     "sources": {
       "streams": [
         "https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8",
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8",
-        "https://stream.ottlive.co.in/spondon/index.m3u8"
+        "https://stream.ottlive.co.in/spondon/index.m3u8",
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8"
       ]
     },
     "languages": [
@@ -9031,7 +9002,7 @@
     "name": "Srisaila Tv",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/l1FbYLoRv3I"
+        "https://www.youtube-nocookie.com/embed/Ubhvg5A7F5A"
       ]
     },
     "languages": [
@@ -9059,7 +9030,8 @@
     "name": "SRK TV",
     "sources": {
       "streams": [
-        "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+        "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+        "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
       ]
     },
     "languages": [
@@ -9312,7 +9284,7 @@
     "name": "SVBC TTD: SVBC2",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/tSz7ISBQ92s"
+        "https://www.youtube-nocookie.com/embed/RTVIMZk_4D8"
       ]
     },
     "languages": [
@@ -9369,7 +9341,7 @@
     "name": "Swatantra TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4paWchSPPg4"
+        "https://www.youtube-nocookie.com/embed/T8fkWuyBRIc"
       ]
     },
     "languages": [
@@ -9593,8 +9565,8 @@
     "name": "The Unmute",
     "sources": {
       "streams": [
-        "https://stream.ottlive.co.in/unmute/index.m3u8",
-        "https://unmute.akamaized.net/unmute/index.m3u8"
+        "https://unmute.akamaized.net/unmute/index.m3u8",
+        "https://stream.ottlive.co.in/unmute/index.m3u8"
       ]
     },
     "languages": [
@@ -9608,7 +9580,7 @@
     "name": "Times Now Marathi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YDibKy8D7SQ"
+        "https://www.youtube-nocookie.com/embed/d1A_KH2Bpok"
       ]
     },
     "languages": [
@@ -9641,8 +9613,8 @@
     "name": "TNP News",
     "sources": {
       "streams": [
-        "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
-        "https://stream.ottlive.co.in/tnpnews/index.m3u8"
+        "https://stream.ottlive.co.in/tnpnews/index.m3u8",
+        "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8"
       ]
     },
     "languages": [
@@ -9888,7 +9860,7 @@
       "streams": [
         "https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8",
         "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanmo6oiq/liveabr/playlist.m3u8",
-        "https://mumbai-edge.smartplaytv.in/tv9kannada/index.m3u8"
+        "https://streams.tangotv.in/TV9KANNADA/ORIGIN/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/jdJoOhqCipA"
@@ -9969,20 +9941,6 @@
       "streams": [
         "https://stream.ottlive.co.in/tv27/index.m3u8",
         "https://mumt04.tangotv.in/m18aqlK4TV27/index.m3u8"
-      ]
-    },
-    "languages": [
-      "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "T8xyVMDAIcwrN6",
-    "name": "TV30 India",
-    "sources": {
-      "streams": [
-        "https://stream.tv30bharat.com/hls/shree/bhattji.m3u8"
       ]
     },
     "languages": [
@@ -10275,7 +10233,7 @@
     "name": "Vistara News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/02_6bDRYlDA"
+        "https://www.youtube-nocookie.com/embed/Nf3fyQjajC8"
       ]
     },
     "languages": [
@@ -10394,9 +10352,9 @@
     "name": "World Punjabi TV",
     "sources": {
       "streams": [
-        "https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8",
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8",
         "https://stream.ottlive.co.in/worldpunjabitv/index.m3u8",
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8"
+        "https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8"
       ]
     },
     "languages": [

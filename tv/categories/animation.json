@@ -5,9 +5,6 @@
     "sources": {
       "streams": [
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/8AisZ5MGwlU"
       ]
     },
     "languages": [
@@ -29,6 +26,62 @@
     ],
     "country": "fr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sjE2tCfgrjziM3",
+    "name": "Adult Swim Primal",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dRgjZbfo8uQDfK",
+    "name": "Adult Swim Rick and Morty",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "v5r94Q2ajghB4n",
+    "name": "Adult Swim Samurai Jack",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "MI2hHg0KPr6Aic",
+    "name": "Adult Swim The Venture Bros",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "BDVUYXaNXNi52q",
@@ -163,6 +216,21 @@
     "sources": {
       "streams": [
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "S22cKhXbKTFWj2",
+    "name": "Cartoon Network HD East",
+    "sources": {
+      "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
       ]
     },
     "languages": [
@@ -376,6 +444,20 @@
     "sources": {
       "streams": [
         "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bQ3IpiwNke6Vqu",
+    "name": "Free Stuff",
+    "sources": {
+      "streams": [
+        "https://31u.duckdns.org/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -984,8 +1066,8 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
-        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
-        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
+        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
       ]
     },
     "languages": [

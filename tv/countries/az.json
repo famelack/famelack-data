@@ -124,7 +124,7 @@
         "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NDDU6V8zpjw"
+        "https://www.youtube-nocookie.com/embed/iE8T56Pm9YU"
       ]
     },
     "languages": [
@@ -139,20 +139,6 @@
     "sources": {
       "streams": [
         "https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8"
-      ]
-    },
-    "languages": [
-      "aze"
-    ],
-    "country": "az",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KsjaxPP1L7V1lh",
-    "name": "Biznes TV",
-    "sources": {
-      "streams": [
-        "https://biznestv.az/hls/live.m3u8"
       ]
     },
     "languages": [
@@ -209,6 +195,21 @@
     "sources": {
       "streams": [
         "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BBI8YUriXrMPZH",
+    "name": "KN Music TV",
+    "sources": {
+      "streams": [
+        "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
+        "https://cdn4.yayin.com.tr/kntv/video.m3u8"
       ]
     },
     "languages": [

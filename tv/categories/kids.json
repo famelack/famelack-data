@@ -5,9 +5,6 @@
     "sources": {
       "streams": [
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/8AisZ5MGwlU"
       ]
     },
     "languages": [
@@ -541,6 +538,21 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "S22cKhXbKTFWj2",
+    "name": "Cartoon Network HD East",
+    "sources": {
+      "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "n1fwFhAYUAT4DX",
     "name": "Cartoon Network Latin America Brazil",
     "sources": {
@@ -777,20 +789,6 @@
       "spa"
     ],
     "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RnSo801tSLVbto",
-    "name": "Discovery Kids Latin America Panregional",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1519,20 +1517,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e5EXvO8ucfhlsQ",
-    "name": "Leo Si Penjaga Alam",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Goei2Jla1kI"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "aWUdvngHDj9fCb",
     "name": "Logos TV Kids",
     "sources": {
@@ -1817,21 +1801,6 @@
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5gD9e7Md0IU8FQ",
-    "name": "Nickelodeon",
-    "sources": {
-      "streams": [
-        "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b"
-      ]
-    },
-    "languages": [
-      "pol",
-      "ukr"
-    ],
-    "country": "pl",
     "isGeoBlocked": false
   },
   {
@@ -2189,7 +2158,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HFZxIn7Gkzw"
+        "https://www.youtube-nocookie.com/embed/ZxcPfDLGmFA"
       ]
     },
     "languages": [
@@ -2573,7 +2542,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/j1rlELNv4Vs"
+        "https://www.youtube-nocookie.com/embed/9Z45x9CvY88"
       ]
     },
     "languages": [
@@ -2587,7 +2556,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qvHJXSXM5E4"
+        "https://www.youtube-nocookie.com/embed/fad_HOcZa_k"
       ]
     },
     "languages": [
@@ -2773,8 +2742,8 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
-        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
-        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
+        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
       ]
     },
     "languages": [
