@@ -141,6 +141,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sdiObwInEYoWku",
+    "name": "Balchi TV",
+    "sources": {
+      "streams": [
+        "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "nld",
+      "pap"
+    ],
+    "country": "aw",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Pkjc3NERB4CaPa",
     "name": "BAM-TV",
     "sources": {
@@ -289,7 +304,7 @@
     "name": "Channel One",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hRMTu7Yed38"
+        "https://www.youtube-nocookie.com/embed/Z9ckrcVHXjU"
       ]
     },
     "languages": [
@@ -393,9 +408,6 @@
     "sources": {
       "streams": [
         "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/GjoM7QP_APM"
       ]
     },
     "languages": [
@@ -494,8 +506,9 @@
     "name": "DD Bharati",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/335/master.m3u8",
-        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
+        "https://cdn.pishow.tv/ott/live/10/master.m3u8",
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8",
+        "https://fta.ektv.in/live/335/master.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/mHn0m9pSWkk"
@@ -723,6 +736,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "y9tmDdGOMUn9pB",
+    "name": "Garshom TV",
+    "sources": {
+      "streams": [
+        "https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "mal"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "duSXiulPj9T5qC",
@@ -1739,6 +1766,20 @@
       "ron"
     ],
     "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BCqlMDAwIJgW3B",
+    "name": "UAA TV",
+    "sources": {
+      "streams": [
+        "https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {

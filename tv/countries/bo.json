@@ -242,7 +242,8 @@
     "name": "Gigavision",
     "sources": {
       "streams": [
-        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8"
+        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
+        "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8"
       ]
     },
     "languages": [
@@ -370,6 +371,20 @@
     "sources": {
       "streams": [
         "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dDn4lSZg9HGccz",
+    "name": "RA Television",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8"
       ]
     },
     "languages": [
@@ -578,11 +593,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "jo5rZWZDxVWDCK",
-    "name": "Sucremanta TV",
+    "nanoid": "87xKAUIruoYGZK",
+    "name": "TDT Multimedia",
     "sources": {
       "streams": [
-        "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8"
+        "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8"
       ]
     },
     "languages": [
@@ -719,11 +734,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8XmRascOPMJDcT",
-    "name": "Unitel Santa Cruz",
+    "nanoid": "580N8G9as2TK8o",
+    "name": "Unitel Cochabamba",
     "sources": {
       "streams": [
-        "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8"
+        "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8"
       ]
     },
     "languages": [
@@ -733,11 +748,25 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "S7Fex9xnCzaimZ",
-    "name": "Unitel Tarija",
+    "nanoid": "N0kSUvzkeZXdmq",
+    "name": "Unitel La Paz",
     "sources": {
       "streams": [
-        "https://edge.enhdtv.com/global/index.m3u8"
+        "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8XmRascOPMJDcT",
+    "name": "Unitel Santa Cruz",
+    "sources": {
+      "streams": [
+        "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8"
       ]
     },
     "languages": [

@@ -290,7 +290,7 @@
     "name": "Disney TV",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/disneyX/index.m3u8"
+        "https://wer.hopslan.com/disneyX/index.m3u8"
       ]
     },
     "languages": [
@@ -304,7 +304,7 @@
     "name": "DMAX",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/dmaxX/index.m3u8"
+        "https://wer.hopslan.com/dmaxX/index.m3u8"
       ]
     },
     "languages": [
@@ -494,6 +494,20 @@
     "languages": [
       "deu",
       "tur"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6ftPsR4C1PTDrI",
+    "name": "Fluss Monster",
+    "sources": {
+      "streams": [
+        "https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
     ],
     "country": "de",
     "isGeoBlocked": false
@@ -703,7 +717,7 @@
     "name": "kabel eins Doku",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/dokuX/index.m3u8"
+        "https://wer.hopslan.com/dokuX/index.m3u8"
       ]
     },
     "languages": [
@@ -926,6 +940,20 @@
     ],
     "country": "de",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "4YOpv1CYox1W50",
+    "name": "Naruto Germany",
+    "sources": {
+      "streams": [
+        "https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "ZUrwxBDVVmyicG",
@@ -1284,7 +1312,7 @@
     "name": "ProSieben Maxx",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/pro7maxxX/index.m3u8"
+        "https://wer.hopslan.com/pro7maxxX/index.m3u8"
       ]
     },
     "languages": [
@@ -1482,7 +1510,7 @@
     "name": "RTL Super",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/superX/index.m3u8",
+        "https://wer.hopslan.com/superX/index.m3u8",
         "https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8"
       ]
     },
@@ -1497,7 +1525,7 @@
     "name": "RTL Zwei",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/rtl2q/index.m3u8",
+        "https://wer.hopslan.com/3/index.m3u8",
         "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8"
       ]
     },
@@ -1512,7 +1540,7 @@
     "name": "RTLup",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/rtltupz/index.m3u8"
+        "https://wer.hopslan.com/2/index.m3u8"
       ]
     },
     "languages": [
@@ -1820,7 +1848,7 @@
     "name": "TELE 5",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/tele5X/index.m3u8"
+        "https://wer.hopslan.com/tele5X/index.m3u8"
       ]
     },
     "languages": [
@@ -1845,11 +1873,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Dh2uUg08yXJN7u",
+    "name": "Tennis Channel Germany",
+    "sources": {
+      "streams": [
+        "https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OfmMpkKE1FtNkl",
     "name": "TLC",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/tlcX/index.m3u8"
+        "https://wer.hopslan.com/tlcX/index.m3u8"
       ]
     },
     "languages": [
@@ -2033,7 +2075,7 @@
     "name": "Voxup",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/voxupz/index.m3u8"
+        "https://wer.hopslan.com/5/index.m3u8"
       ]
     },
     "languages": [
