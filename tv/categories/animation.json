@@ -5,6 +5,9 @@
     "sources": {
       "streams": [
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/dKmlCyqP3zs"
       ]
     },
     "languages": [
@@ -75,6 +78,34 @@
     "sources": {
       "streams": [
         "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "g98jGE3x8BLOwt",
+    "name": "Adult Swim: Aqua Teen Hunger Force",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "OxwNQQsXdIxwrS",
+    "name": "Adult Swim: Robot Chicken",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8"
       ]
     },
     "languages": [
@@ -806,6 +837,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dlSxOcHpkY3viD",
+    "name": "NickOnline Bob Esponja",
+    "sources": {
+      "streams": [
+        "https://bob.x1colegal.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "B7oUuXqbWsfBhP",
     "name": "OGGY",
     "sources": {
@@ -824,7 +869,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/wjr8awGxdnE"
+        "https://www.youtube-nocookie.com/embed/-D7Yaybk4mo"
       ]
     },
     "languages": [
@@ -917,6 +962,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e2QKMdwgfK4Vxo",
+    "name": "Simon Super Lapin",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/RvcVgl8xZf8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
     "isGeoBlocked": false
   },
   {
@@ -1123,8 +1182,8 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
-        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
-        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
+        "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
       ]
     },
     "languages": [

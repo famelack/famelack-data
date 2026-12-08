@@ -66,6 +66,9 @@
     "nanoid": "e2Sh87nZdgrfog",
     "name": "A Para",
     "sources": {
+      "streams": [
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/e4aknqwzqPw"
       ]
@@ -100,6 +103,20 @@
     "sources": {
       "streams": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rWtKJSewbglBpX",
+    "name": "Agro TV",
+    "sources": {
+      "streams": [
+        "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
       ]
     },
     "languages": [
@@ -225,7 +242,9 @@
     "name": "ATV",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/ykRVR5Vc2WU"
@@ -927,7 +946,7 @@
     "name": "ibrahimlive",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ef5R56pdM_M"
+        "https://www.youtube-nocookie.com/embed/FOkyv4yIJw8"
       ]
     },
     "languages": [
@@ -1281,7 +1300,7 @@
     "name": "KRT TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/yRBufi6xue8"
+        "https://www.youtube-nocookie.com/embed/JPtAM-KCNck"
       ]
     },
     "languages": [
@@ -1979,6 +1998,9 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/dCF3bEu9BQs"
       ]
     },
     "languages": [
@@ -2014,6 +2036,20 @@
     ],
     "country": "tr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bzh3LBtnY69p4n",
+    "name": "TRT 2",
+    "sources": {
+      "streams": [
+        "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "Tsl1TXkC1cdSTl",

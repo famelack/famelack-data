@@ -88,7 +88,8 @@
     "name": "Canal C del Zulia",
     "sources": {
       "streams": [
-        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+        "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+        "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
       ]
     },
     "languages": [
@@ -103,6 +104,20 @@
     "sources": {
       "streams": [
         "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1GpRDoekUac7eR",
+    "name": "Canal I",
+    "sources": {
+      "streams": [
+        "https://streaming.canal-i.com/canal-i/live/master.m3u8"
       ]
     },
     "languages": [
@@ -493,20 +508,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1M4Le4GYVDf5Ni",
-    "name": "Televisora de Oriente",
-    "sources": {
-      "streams": [
-        "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rO6eV79GxNqt7n",
     "name": "TRT",
     "sources": {
@@ -610,6 +611,20 @@
     "sources": {
       "streams": [
         "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aPoebbGsPHojms",
+    "name": "UniTV",
+    "sources": {
+      "streams": [
+        "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8"
       ]
     },
     "languages": [
