@@ -567,7 +567,6 @@
     "name": "ABC 23 Bakersfield CA (KERO)",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8",
         "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8",
         "https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8"
       ]
@@ -3306,7 +3305,7 @@
     "name": "Bob Ross",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/q7qQC0Ea76M"
+        "https://www.youtube-nocookie.com/embed/YlRzcSkmn2c"
       ]
     },
     "languages": [
@@ -4488,7 +4487,7 @@
         "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/ep_R2F9KSvg"
+        "https://www.youtube-nocookie.com/embed/52AopC7KVIM"
       ]
     },
     "languages": [
@@ -4760,6 +4759,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RMJta2uB0RhiFk",
+    "name": "Channel One",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/0BAtdIIVDJU"
+      ]
+    },
+    "languages": [
+      "fas"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -6901,7 +6914,7 @@
     "name": "Dr. Seuss",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UTyUoSrZxq8"
+        "https://www.youtube-nocookie.com/embed/4-FKI0ea2_4"
       ]
     },
     "languages": [
@@ -7411,20 +7424,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ly0UuGdx4Dj9zR",
-    "name": "Family Feud",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/e1638fe1-8df0-470a-9fa9-b515ca7ca18e/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "w7KlCzKABbLCs3",
     "name": "Family Feud Classic",
     "sources": {
@@ -7443,7 +7442,7 @@
     "name": "Farscape",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Nh_I-J2x3ow"
+        "https://www.youtube-nocookie.com/embed/tzPYV721elA"
       ]
     },
     "languages": [
@@ -8775,20 +8774,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iVtfQksWyo6zdY",
-    "name": "GOD TV",
-    "sources": {
-      "streams": [
-        "https://ott.god.tv/live/us/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "p0OC62pOCObU8Y",
     "name": "God's Learning Channel KPCB-DT",
     "sources": {
@@ -9515,9 +9500,9 @@
     "name": "History Hit",
     "sources": {
       "streams": [
+        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8",
-        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
-        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
+        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
       ]
     },
     "languages": [
@@ -9953,11 +9938,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "As1a59LBPcbNCx",
+    "name": "In Touch+",
+    "sources": {
+      "streams": [
+        "https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "SQHR0TQTqzcVjS",
     "name": "Intervention by A&E",
     "sources": {
       "streams": [
         "https://pb-5kduxc2en4kdz.akamaized.net/Intervention_by_AE.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "JsEDLn39TTIoIZ",
+    "name": "InTouch+",
+    "sources": {
+      "streams": [
+        "https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -10709,8 +10722,8 @@
     "name": "KSAZ-DT1",
     "sources": {
       "streams": [
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8",
-        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8"
+        "https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8",
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8"
       ]
     },
     "languages": [
@@ -11405,20 +11418,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "u4FqLczH01hgpB",
-    "name": "LLBN His Light",
-    "sources": {
-      "streams": [
-        "https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Vj9fmJIN4hHtCA",
     "name": "LLBN His Word",
     "sources": {
@@ -11428,90 +11427,6 @@
     },
     "languages": [
       "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ORHWjARRNiRdA3",
-    "name": "LLBN TV Arabic",
-    "sources": {
-      "streams": [
-        "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6avgn7u8vGEWkJ",
-    "name": "LLBN TV Chinese",
-    "sources": {
-      "streams": [
-        "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zNoOyAXUKEW5pX",
-    "name": "LLBN TV Korean",
-    "sources": {
-      "streams": [
-        "https://brightstar-korean-pull-secure.akamaized.net/brightstarkorean/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "kor"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "NKur6yjBltOFjM",
-    "name": "LLBN TV Latino",
-    "sources": {
-      "streams": [
-        "https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EppbuDzkVot78s",
-    "name": "LLBN TV Romanian",
-    "sources": {
-      "streams": [
-        "https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PA0zR1RxSJis4p",
-    "name": "LLBN TV South Asia",
-    "sources": {
-      "streams": [
-        "https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "hin"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -11593,20 +11508,6 @@
     "sources": {
       "streams": [
         "https://lonestar-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "oVkJiGLS7GvclB",
-    "name": "Lone Star",
-    "sources": {
-      "streams": [
-        "https://cineverse.g-mana.live/media/901011e7-9149-48cb-aabc-9218760e54fe/master.m3u8"
       ]
     },
     "languages": [
@@ -11712,6 +11613,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "msUpooAGS2ak4W",
+    "name": "MaEzer Semay TV",
+    "sources": {
+      "streams": [
+        "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
+      ]
+    },
+    "languages": [
+      "amh"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -13174,7 +13089,7 @@
         "https://pb-o6czxr182vtiv.akamaized.net/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Ptyp1zBPPWk"
+        "https://www.youtube-nocookie.com/embed/D2Dur_SJJfE"
       ]
     },
     "languages": [
@@ -13303,8 +13218,8 @@
     "name": "NEW K-POP",
     "sources": {
       "streams": [
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus",
-        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ3000013FJ&channel_id=newid_338&tp=samsung_tvplus"
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=USAJ3000013FJ&channel_id=newid_338&tp=samsung_tvplus",
+        "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus"
       ]
     },
     "languages": [
@@ -13445,7 +13360,7 @@
     "name": "Newsmax",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YecuAH1RcFA"
+        "https://www.youtube-nocookie.com/embed/nHHZxkhB8gA"
       ]
     },
     "languages": [
@@ -13760,8 +13675,8 @@
     "name": "NRBTV",
     "sources": {
       "streams": [
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811",
-        "https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8"
+        "https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8",
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811"
       ]
     },
     "languages": [
@@ -14139,6 +14054,7 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
+        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -15520,6 +15436,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mFFUoffryCMwcN",
+    "name": "Reelz",
+    "sources": {
+      "streams": [
+        "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GW0gwGPjDJCVmB",
     "name": "Reelz Famous & Infamous",
     "sources": {
@@ -15819,8 +15749,8 @@
     "sources": {
       "streams": [
         "https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8",
-        "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8",
-        "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8"
+        "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8",
+        "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8"
       ]
     },
     "languages": [
@@ -18591,7 +18521,7 @@
     "name": "Times Now World",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/sXcaH4U_FKs"
+        "https://www.youtube-nocookie.com/embed/-rwFQBtOgig"
       ]
     },
     "languages": [
@@ -19754,7 +19684,7 @@
     "name": "Universal Jr: Curious George",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kphPlEkYy1c"
+        "https://www.youtube-nocookie.com/embed/ZRmUPgY5neA"
       ]
     },
     "languages": [
@@ -19930,20 +19860,6 @@
     },
     "languages": [
       "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TJSrDwkBKMXx01",
-    "name": "VBS TV",
-    "sources": {
-      "streams": [
-        "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "vie"
     ],
     "country": "us",
     "isGeoBlocked": false
@@ -20278,7 +20194,8 @@
     "name": "WATC-DT 57.1",
     "sources": {
       "streams": [
-        "https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8"
+        "https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8",
+        "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8"
       ]
     },
     "languages": [
@@ -21413,6 +21330,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tPfKuH6MuWvATT",
+    "name": "Wicked Tuna",
+    "sources": {
+      "streams": [
+        "https://amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "kNn8QKGmWQW9iZ",
     "name": "Wild Nature",
     "sources": {
@@ -22049,7 +21980,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NYpIROw3UKA"
+        "https://www.youtube-nocookie.com/embed/qpP8ssCkQ3Q"
       ]
     },
     "languages": [

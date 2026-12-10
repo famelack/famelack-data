@@ -1,19 +1,5 @@
 [
   {
-    "nanoid": "kN6c4SihXsoCuA",
-    "name": "1HD Music Television",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Ok0YOGbjjwXfMY",
     "name": "2x2",
     "sources": {
@@ -79,20 +65,6 @@
       "streams": [
         "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
         "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AIqYrCIPBEiM2N",
-    "name": "365 days TV",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -592,20 +564,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3sxG7fzO8BuxxG",
-    "name": "Arsenal",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pylCnIUgUIOSQ7",
     "name": "Astrahan 24",
     "sources": {
@@ -639,20 +597,6 @@
     "sources": {
       "streams": [
         "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kNhCBQ568qE2sj",
-    "name": "Auto Plus",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -751,6 +695,7 @@
     "name": "Channel 8",
     "sources": {
       "streams": [
+        "https://tshift-1.telecoma.tv/8channel/index.m3u8",
         "https://v4.proofix.ru/8tv-russia/index.m3u8"
       ]
     },
@@ -808,7 +753,6 @@
     "name": "Channel One",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8"
       ]
     },
@@ -848,11 +792,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "HHYr8wd1E9ioQk",
-    "name": "Cinema",
+    "nanoid": "Gq4mY3pzS19BJ0",
+    "name": "City Eden AutoGid",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8"
+        "https://cityeden.catcast.tv/content/47515/index.m3u8"
       ]
     },
     "languages": [
@@ -862,11 +806,235 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9L2pscQHcBOxS5",
-    "name": "Da Vinci",
+    "nanoid": "BN8UK0JlgAMrEm",
+    "name": "City Eden Birma Play",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
+        "https://cityeden.catcast.tv/content/34364/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gUswhqxHZdKrP1",
+    "name": "City Eden KinoAction",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41333/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n4R8lzuArvLNkC",
+    "name": "City Eden KinoArt",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/38398/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wc02nSZr6VuoIF",
+    "name": "City Eden KinoAsia",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34393/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8Ucx5FG7ngDLh5",
+    "name": "City Eden KinoDetektiv",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41327/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UYW2WtzuwJvxrr",
+    "name": "City Eden KinoDok",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/38354/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FQwfx6NTcjE41o",
+    "name": "City Eden KinoDrama",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/45269/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zzxh5uo44jq1FL",
+    "name": "City Eden KinoFantastika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/45268/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xjnk7dNYRv7edj",
+    "name": "City Eden KinoKlassika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34185/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "N0XF0zTYtjf6Vc",
+    "name": "City Eden KinoKomediya",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/41331/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hYJqIp24qMnNqd",
+    "name": "City Eden KinoMistika",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/40783/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rPl77qAXLXht7K",
+    "name": "City Eden MedZdrav",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/47519/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9QIFKg7aQ0UqIc",
+    "name": "City Eden Play",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34100/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rt3pDKAk1yMoRc",
+    "name": "City Eden Recepty Gurmana",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/47516/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eLHDrGKZWgbc15",
+    "name": "City Eden Sirtaki TV",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/46421/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CZ0c6ZasjBnZ4w",
+    "name": "City Eden TeleNovella",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/46209/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JIOxlnAu1GPh23",
+    "name": "City Eden TV",
+    "sources": {
+      "streams": [
+        "https://cityeden.catcast.tv/content/34246/index.m3u8"
       ]
     },
     "languages": [
@@ -890,68 +1058,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ixmcg0qBwezEhM",
-    "name": "Detskiy",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xUgG4Xe5635smX",
-    "name": "Dikij",
-    "sources": {
-      "streams": [
-        "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lMbPpHBoCjzoLt",
-    "name": "Doctor",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "TzIN60aLMDMQAJ",
     "name": "Dom kino",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8",
         "https://streaming.thestream.cyou/live/44.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vDqcQAqeGhXHYm",
-    "name": "Domashnie Zhivotnye",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -979,22 +1090,7 @@
     "name": "Dorama",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
         "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tVKEKu2ttkc0Bj",
-    "name": "Drive",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -1022,7 +1118,8 @@
     "name": "Enisey",
     "sources": {
       "streams": [
-        "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8"
+        "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
+        "https://tshift-1.telecoma.tv/enisei/index.m3u8"
       ]
     },
     "languages": [
@@ -1050,7 +1147,6 @@
     "name": "Euronews Russian",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
         "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
       ],
       "youtube": [
@@ -1120,20 +1216,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Qa7OPq5nNktcSd",
-    "name": "FON Music",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZKHqGALOOVmCc6",
     "name": "FON TV",
     "sources": {
@@ -1164,39 +1246,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "qR0alRDphlQYmL",
-    "name": "Glazami Turista",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rNEpxMUPGPpYkB",
     "name": "Groznyj",
     "sources": {
       "streams": [
         "https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KFnZBS7uvG9E90",
-    "name": "Gulli Girl",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -1250,20 +1304,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iq4LfiXtlMe7B1",
-    "name": "Indiyskoye Kino",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "etbkA5a5Tjztc5",
     "name": "Ingushetia",
     "sources": {
@@ -1273,20 +1313,6 @@
     },
     "languages": [
       "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nXaeivkDQS2yX6",
-    "name": "Insayt TV",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "ru",
     "isGeoBlocked": false
@@ -1334,20 +1360,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "SO5UU0dDwSV4en",
-    "name": "Kapitan Fantastika",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0OJdQZBzc95Tqr",
     "name": "Kavkaz 24",
     "sources": {
@@ -1376,67 +1388,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "hqymLYqkbayatP",
-    "name": "KinoHit",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4CPujDIaOFYuUc",
-    "name": "Kinopokaz",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Fw6W67VJmOC9sC",
-    "name": "Kinopremyera",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "MmRYTko1DhaoGY",
     "name": "Kinoseriya",
     "sources": {
       "streams": [
         "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zMHUe24T0eMU11",
-    "name": "Kinosvidanie",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -1464,7 +1420,22 @@
     "name": "Kongress TV",
     "sources": {
       "streams": [
-        "https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8"
+        "https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8",
+        "https://live-3.otcnet.ru/congresstv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0fhHaRwDLyHBDP",
+    "name": "Krik-TV",
+    "sources": {
+      "streams": [
+        "https://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1486,20 +1457,6 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "1egBeflBxWtgjC",
-    "name": "Kuhnya",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "hJ1WjFjWrTiHfY",
@@ -1600,20 +1557,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "I2sJdUJ6NK838p",
-    "name": "Mama",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "erxOsx3g2a8Kk4",
     "name": "Millet",
     "sources": {
@@ -1646,7 +1589,6 @@
     "name": "Mir",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8",
         "https://tvcdn01.oktv.kz/tv/mir/index.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8"
       ]
@@ -1656,20 +1598,6 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "RBcipQTyHVOX0t",
-    "name": "Mir 24",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "P3LDP54vU2oJPU",
@@ -1716,35 +1644,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5Cpqfa8fRPaG1N",
-    "name": "Mult",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "kaz",
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Pl9PpHSjGV5iKN",
-    "name": "Multilandia",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "CD6tJOVgDMcaFw",
     "name": "Muz Soyuz",
     "sources": {
@@ -1763,7 +1662,6 @@
     "name": "Muz-TV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8"
       ]
     },
@@ -1783,21 +1681,6 @@
     },
     "languages": [
       "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lUc7bxFOE90p3O",
-    "name": "Muzyka Pervogo",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus",
-      "ukr"
     ],
     "country": "ru",
     "isGeoBlocked": false
@@ -1831,53 +1714,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QAej6WE8pi9D6A",
-    "name": "Nashe Novoe Kino",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "nWF8Imk61O9FuP",
     "name": "Nauka",
     "sources": {
       "streams": [
         "https://vod.tuva.ru/nauka2/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RdBj6vEFVhj28o",
-    "name": "Nick Jr.",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1501/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "09uQ7FKPOtwjwc",
-    "name": "Nicktoons CIS",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1502/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1990,7 +1831,6 @@
     "name": "NTV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8"
       ]
     },
@@ -2026,35 +1866,6 @@
       "eng",
       "rus",
       "sah"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "skmeLVfBwTzGbY",
-    "name": "Ohotnik i rybolov",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GjOEGazOqwfLoM",
-    "name": "Okhota i rybalka",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "rus"
     ],
     "country": "ru",
     "isGeoBlocked": false
@@ -2144,20 +1955,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gqi7J65ZnTt7ig",
-    "name": "Priklyucheniya",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GiUZg4rfUCBFAk",
     "name": "Prima",
     "sources": {
@@ -2206,7 +2003,8 @@
     "name": "Prosveshchenie",
     "sources": {
       "streams": [
-        "https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+        "https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
+        "https://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2301,34 +2099,6 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "AG1c9dyu0hTbFo",
-    "name": "Retro",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "NbMXz6pGZwmQWb",
-    "name": "Rodnoe Kino",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "kJxhW4T0WgcTGG",
@@ -2463,20 +2233,6 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "lGfSQeiJJiMPWt",
-    "name": "RU.TV",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "X0UpythUDXPOp6",
@@ -2660,8 +2416,8 @@
     "sources": {
       "streams": [
         "https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8",
-        "https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8",
-        "https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8"
+        "https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
+        "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8"
       ]
     },
     "languages": [
@@ -2675,7 +2431,6 @@
     "name": "Russia-K",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8",
         "https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8"
       ]
@@ -2737,20 +2492,6 @@
     "sources": {
       "streams": [
         "https://vod.tuva.ru/rusroman/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "b3MNVX3z2oxA71",
-    "name": "Ryzhiy",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -2849,8 +2590,8 @@
     "name": "Shanson TV",
     "sources": {
       "streams": [
-        "https://streaming.thestream.cyou/live/7009.m3u8",
-        "https://catchup.videoline.ru/shanson/index.m3u8"
+        "https://catchup.videoline.ru/shanson/index.m3u8",
+        "https://streaming.thestream.cyou/live/7009.m3u8"
       ]
     },
     "languages": [
@@ -2892,7 +2633,6 @@
     "name": "Smile TV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8",
         "https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8"
       ]
     },
@@ -3064,20 +2804,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "uuwdAM4ggDTLQ4",
-    "name": "SONGTV Russia",
-    "sources": {
-      "streams": [
-        "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gG2sCG4QdpdTl7",
     "name": "Soyuz",
     "sources": {
@@ -3234,20 +2960,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RNUBpldOGsNXSB",
-    "name": "T24",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "99DtWOF0uOZLNA",
     "name": "Tamyr",
     "sources": {
@@ -3257,20 +2969,6 @@
     },
     "languages": [
       "bak"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "n24WKhfbAy2vvs",
-    "name": "Telecafe",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
     ],
     "country": "ru",
     "isGeoBlocked": false
@@ -3332,20 +3030,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uNWpwawKxaERb1",
-    "name": "TiJi",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ifTYV3LUxWMK3L",
     "name": "TNT",
     "sources": {
@@ -3379,7 +3063,6 @@
     "name": "TNV-Planet",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1062/tracks-v1a1/mono.m3u8",
         "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8"
       ]
     },
@@ -3395,20 +3078,6 @@
     "sources": {
       "streams": [
         "https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "pqBozXuISvfef2",
-    "name": "Tochka otryva",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -3446,20 +3115,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "CliuBv6wjZdpBP",
-    "name": "Trace Sport Stars Russia",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0hiQdgKd6nMh6h",
     "name": "TV BRICS Russian",
     "sources": {
@@ -3478,9 +3133,9 @@
     "name": "TV Centr",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8",
         "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8",
-        "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8"
+        "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
+        "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv"
       ]
     },
     "languages": [
@@ -3488,20 +3143,6 @@
     ],
     "country": "ru",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "BMmPYSSruZhIpK",
-    "name": "TV Centr International",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "jtxJjjvaYlzacH",
@@ -3603,96 +3244,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9ria4ZfYku6lmO",
-    "name": "Usadba",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QCJumJIeWNNAUV",
-    "name": "V gostyakh u skazki",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Tk0mG4VFLQVdIQ",
     "name": "Vesti FM",
     "sources": {
       "streams": [
         "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lHhrFobodop0gc",
-    "name": "viju Nature",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Q5p4g67XWwNDIs",
-    "name": "viju TV1000 action",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5XYkspu1AifM0w",
-    "name": "viju TV1000 russkoe",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
-        "https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mfB2S9RXuCzEE1",
-    "name": "viju+ Sport",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -3817,67 +3373,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lE8FGDKaDJpLSG",
-    "name": "Zagorodnaya Zhizn",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "j0RqOgL18RE99W",
     "name": "Zapad 24",
     "sources": {
       "streams": [
         "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TNudB3BSBl4YOP",
-    "name": "Zdorovoe TV",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jPRSsH8WhbxEFJ",
-    "name": "Zhivaya Planeta",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1tGmbGgzdva6hK",
-    "name": "Zoopark",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -3893,7 +3393,7 @@
       "streams": [
         "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8",
         "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
-        "https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8"
+        "https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8"
       ]
     },
     "languages": [
@@ -4007,7 +3507,7 @@
     "name": "Орел и Решка",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/BIwUPgDfGSI"
+        "https://www.youtube-nocookie.com/embed/GR6dLY0p3xA"
       ]
     },
     "languages": [

@@ -362,20 +362,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "gIVpxumuFFQfY2",
-    "name": "Canal Showsport",
-    "sources": {
-      "streams": [
-        "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Mut1mafEBDelBc",
     "name": "CBS Sports Golazo Network",
     "sources": {
@@ -453,7 +439,7 @@
       "streams": [
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8"
       ]
     },
     "languages": [
@@ -1303,6 +1289,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "19bVQttgqOEZ2W",
+    "name": "NHL AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "iqW7NImquoQlAB",
     "name": "NHRA TV",
     "sources": {
@@ -1350,6 +1350,7 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
+        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1587,22 +1588,6 @@
     ],
     "country": "es",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "znLSEaZWfm2KZE",
-    "name": "Red Bull TV",
-    "sources": {
-      "streams": [
-        "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
-        "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8"
-      ]
-    },
-    "languages": [
-      "deu",
-      "eng"
-    ],
-    "country": "at",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "jHe1OEHTcksowX",
@@ -1936,20 +1921,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "J7BmdiABqVkDMa",
-    "name": "T Sports",
-    "sources": {
-      "streams": [
-        "https://rangdhonulive.samiulislamabhi.workers.dev/TSportsSD/tracks-v1a1/mono.ts.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "bd",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8y46OzXMIQWutZ",
     "name": "T Sports 7",
     "sources": {
@@ -2028,9 +1999,6 @@
     "sources": {
       "streams": [
         "https://tjktv-live.tjk.org/tjktv.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/dCF3bEu9BQs"
       ]
     },
     "languages": [
@@ -2071,20 +2039,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "CliuBv6wjZdpBP",
-    "name": "Trace Sport Stars Russia",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "P1nM4FBKgqLCGY",
     "name": "TSN The Ocho",
     "sources": {
@@ -2117,7 +2071,8 @@
     "name": "TVR Sport",
     "sources": {
       "streams": [
-        "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8"
+        "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+        "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8"
       ]
     },
     "languages": [
@@ -2254,20 +2209,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "mfB2S9RXuCzEE1",
-    "name": "viju+ Sport",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "soL3KkiQkZCz10",
     "name": "Vinx TV",
     "sources": {
@@ -2402,7 +2343,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/NYpIROw3UKA"
+        "https://www.youtube-nocookie.com/embed/qpP8ssCkQ3Q"
       ]
     },
     "languages": [
