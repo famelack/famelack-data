@@ -21,9 +21,9 @@
     "name": "Al Jazeera English",
     "sources": {
       "streams": [
+        "https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8",
         "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
-        "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8",
-        "https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8"
+        "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/gCNeDWCI0vo"
@@ -55,11 +55,11 @@
     "name": "CBS News 24/7",
     "sources": {
       "streams": [
-        "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8",
-        "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
+        "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
+        "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/52AopC7KVIM"
+        "https://www.youtube-nocookie.com/embed/MzCMYABHGss"
       ]
     },
     "languages": [
@@ -111,8 +111,8 @@
     "name": "DW English",
     "sources": {
       "streams": [
-        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://freem3u.xyz/api/live/play.m3u8?vid=109"
       ],
       "youtube": [
@@ -130,9 +130,9 @@
     "name": "France 24 English",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=96",
         "https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8",
-        "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
+        "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+        "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/HvZt-nh9sGg"
@@ -198,9 +198,9 @@
     "name": "TRT World",
     "sources": {
       "streams": [
+        "https://cdn.pishow.tv/ott/live/266/master.m3u8",
         "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/266/master.m3u8"
+        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/inJSphFFhaw"

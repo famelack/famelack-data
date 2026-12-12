@@ -42,6 +42,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "zLbErKeLWlYtjV",
+    "name": "Agro TV",
+    "sources": {
+      "streams": [
+        "https://play.agenciastreaming.com:8081/agrotv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "baI44A3rZswWd9",
     "name": "Agrotendencia TV",
     "sources": {
@@ -60,8 +74,8 @@
     "name": "AKC TV",
     "sources": {
       "streams": [
-        "https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8",
-        "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8"
+        "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8",
+        "https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8"
       ]
     },
     "languages": [
@@ -218,20 +232,6 @@
     ],
     "country": "nl",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "R8E994mqmmDshs",
-    "name": "Italian Fishing TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/32vdm4IxiOY"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "lQWrqWxPSBgWUI",
@@ -564,8 +564,8 @@
     "sources": {
       "streams": [
         "https://amg00381-waypointcommuni-waypointtv-vizious-v9qqa.amagi.tv/playlist/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8",
-        "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8",
-        "https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8"
+        "https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8",
+        "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -579,9 +579,9 @@
     "name": "WildEarth",
     "sources": {
       "streams": [
-        "https://wildearth-xumo.amagi.tv/master.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
         "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
-        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8"
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8"
       ]
     },
     "languages": [

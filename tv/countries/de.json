@@ -335,8 +335,8 @@
     "name": "DW English",
     "sources": {
       "streams": [
-        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://freem3u.xyz/api/live/play.m3u8?vid=109"
       ],
       "youtube": [
@@ -471,6 +471,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6ftPsR4C1PTDrI",
+    "name": "Fluss Monster",
+    "sources": {
+      "streams": [
+        "https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "cmt0eNnG0G5SGu",
     "name": "Franken Fernsehen",
     "sources": {
@@ -490,6 +504,20 @@
     "sources": {
       "streams": [
         "https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xceNg3zrNinnuh",
+    "name": "Glück Auf TV - Mittel Erzgebirgs Fernsehen",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/YbjQCd2IPok"
       ]
     },
     "languages": [
@@ -1168,20 +1196,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "hKXziqHmvJRVZi",
-    "name": "Parlamentsfernsehen 1",
-    "sources": {
-      "streams": [
-        "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "HiMqxCwB3tPMLP",
     "name": "Pearl TV",
     "sources": {
@@ -1744,6 +1758,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Dh2uUg08yXJN7u",
+    "name": "Tennis Channel Germany",
+    "sources": {
+      "streams": [
+        "https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zSAQDtp3HsePwB",
     "name": "Top Sci-Fi",
     "sources": {
@@ -2175,8 +2203,8 @@
     "name": "ZDFinfo",
     "sources": {
       "streams": [
-        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8",
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8",
+        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
       ]
     },
     "languages": [
@@ -2190,8 +2218,8 @@
     "name": "ZDFneo",
     "sources": {
       "streams": [
-        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8",
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8",
+        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
       ]
     },
     "languages": [

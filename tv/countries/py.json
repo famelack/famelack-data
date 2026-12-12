@@ -1,10 +1,10 @@
 [
   {
-    "nanoid": "QBRXrLX8BpJY3f",
-    "name": "A24 Paraguay",
+    "nanoid": "f4J3TEsOIcCxKd",
+    "name": "4Dmas Noticias TV",
     "sources": {
       "streams": [
-        "https://a24-live.argosworkspace.com/a24/index.m3u8"
+        "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -14,11 +14,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zhUhSGilKc6sOP",
-    "name": "AGR FM TV",
+    "nanoid": "QBRXrLX8BpJY3f",
+    "name": "A24 Paraguay",
     "sources": {
       "streams": [
-        "https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8"
+        "https://a24-live.argosworkspace.com/a24/index.m3u8"
       ]
     },
     "languages": [
@@ -126,20 +126,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zqy5hOySvczhKR",
-    "name": "Caritas TV",
-    "sources": {
-      "streams": [
-        "https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BZ9ohjnwvpwyuR",
     "name": "Cosmos TV",
     "sources": {
@@ -182,11 +168,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FuiSRD0mYmX331",
-    "name": "Farra Play",
+    "nanoid": "OETM24DdxaHZfM",
+    "name": "Invasiva TV",
     "sources": {
       "streams": [
-        "https://stream.farra.com.py/live/farra_low.m3u8"
+        "https://tv-omega-nine.vercel.app/hls/live.m3u8"
       ]
     },
     "languages": [
@@ -215,6 +201,20 @@
     "sources": {
       "streams": [
         "https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vCORrvB9khbwBn",
+    "name": "Mega TV",
+    "sources": {
+      "streams": [
+        "https://www.desde-paraguay.com/mega.m3u8"
       ]
     },
     "languages": [
@@ -271,6 +271,20 @@
     "sources": {
       "streams": [
         "https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HxsHxTV92v3WvN",
+    "name": "Oviedo TV",
+    "sources": {
+      "streams": [
+        "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8"
       ]
     },
     "languages": [
@@ -351,6 +365,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "TeqRUHz0t6Kdc6",
+    "name": "Radio TV El Arca del Pacto",
+    "sources": {
+      "streams": [
+        "https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dLi3714dJiy1F0",
     "name": "RCC TV",
     "sources": {
@@ -365,11 +393,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ERBtwPcBChyLTj",
+    "name": "Red Digital",
+    "sources": {
+      "streams": [
+        "https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3UsrfCo6SJ3Ltz",
     "name": "Red Interior TV",
     "sources": {
       "streams": [
         "https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XcPehwc2847FMp",
+    "name": "Regional TV Yaguaron",
+    "sources": {
+      "streams": [
+        "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8"
       ]
     },
     "languages": [

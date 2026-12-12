@@ -89,6 +89,7 @@
     "sources": {
       "streams": [
         "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
+        "https://fuse-backstage-xumo.amagi.tv/playlist.m3u8",
         "https://fusexl-vizio.amagi.tv/playlist.m3u8"
       ]
     },
@@ -142,22 +143,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "vifXiIDfcyAksy",
-    "name": "BTB Info",
-    "sources": {
-      "streams": [
-        "https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8",
-        "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "u673t64oVwJcTF",
@@ -283,9 +268,9 @@
     "name": "Court TV",
     "sources": {
       "streams": [
-        "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8",
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
-        "https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8"
+        "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8",
+        "https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8"
       ]
     },
     "languages": [
@@ -486,9 +471,9 @@
     "name": "History Hit",
     "sources": {
       "streams": [
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8",
-        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
+        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
+        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -606,9 +591,9 @@
     "name": "Love Pets",
     "sources": {
       "streams": [
-        "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8",
+        "https://amg01515-amg01515c20-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00090-blueantllc-lovepetsusa-vizious/playlist.m3u8",
         "https://d31r8y66tn175.cloudfront.net/Love_Pets.m3u8",
-        "https://amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsunguk/playlist.m3u8"
+        "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8"
       ]
     },
     "languages": [
@@ -693,8 +678,8 @@
     "name": "MagellanTV Now",
     "sources": {
       "streams": [
-        "https://pb-5evqkeieu3o6d.akamaized.net/Magellan_TV_Now.m3u8",
         "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8",
+        "https://pb-5evqkeieu3o6d.akamaized.net/Magellan_TV_Now.m3u8",
         "https://amg00376-magellan-amg00376c5-samsung-nz-1714.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungnz/playlist.m3u8"
       ]
     },
@@ -847,20 +832,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5dGASmS4TNjspn",
-    "name": "O'zbekiston Tarixi",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "uzb"
-    ],
-    "country": "uz",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "6nVDnHEbOf1hio",
     "name": "Persiana Docs",
     "sources": {
@@ -908,8 +879,8 @@
     "sources": {
       "streams": [
         "https://linear-190.frequency.stream/dist/xumo/190/hls/master/playlist.m3u8",
-        "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8",
-        "https://a-cdn.klowdtv.com/live3/famousandinfamous_720p/playlist.m3u8"
+        "https://a-cdn.klowdtv.com/live3/famousandinfamous_720p/playlist.m3u8",
+        "https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1113,9 +1084,9 @@
     "name": "WildEarth",
     "sources": {
       "streams": [
-        "https://wildearth-xumo.amagi.tv/master.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
         "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
-        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8"
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8"
       ]
     },
     "languages": [

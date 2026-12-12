@@ -574,7 +574,7 @@
       "streams": [
         "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
         "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
-        "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8"
+        "https://d31d5kw64c7b6i.cloudfront.net/v1/gustotv_samsung/samsungheadend_us/latest/main/hls/playlist.m3u8"
       ]
     },
     "languages": [
@@ -757,6 +757,20 @@
     "sources": {
       "streams": [
         "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "PY9x4pkcZHp0a4",
+    "name": "Ici Radio-Canada Télé Ottawa/Gatineau (CBOFT-DT)",
+    "sources": {
+      "streams": [
+        "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8"
       ]
     },
     "languages": [
@@ -1532,8 +1546,8 @@
     "name": "Stingray Holidayscapes",
     "sources": {
       "streams": [
-        "https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8",
         "https://d10cyxntpn0bwm.cloudfront.net/master.m3u8",
+        "https://lotus.stingray.com/manifest/holidayscapes-hol001ads_hol001-montreal/samsungtvplus/master.m3u8",
         "https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8"
       ]
     },
@@ -1985,7 +1999,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DbiQ_7XzheY"
+        "https://www.youtube-nocookie.com/embed/kYo-_hw8cy8"
       ]
     },
     "languages": [
@@ -1999,7 +2013,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aEVqkTWsqxQ"
+        "https://www.youtube-nocookie.com/embed/OGR7ug6E9sk"
       ]
     },
     "languages": [

@@ -32,7 +32,22 @@
     "name": "Bayon TV",
     "sources": {
       "streams": [
-        "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
+        "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
+        "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6E7iTwjCqI3s7i",
+    "name": "BTV News",
+    "sources": {
+      "streams": [
+        "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -215,20 +230,6 @@
     "sources": {
       "streams": [
         "https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "khm"
-    ],
-    "country": "kh",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JliijnACP4jH0u",
-    "name": "Wiki TV",
-    "sources": {
-      "streams": [
-        "https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8"
       ]
     },
     "languages": [

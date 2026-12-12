@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ccusPPeyj6EtkB",
-    "name": "Al Iraqia",
-    "sources": {
-      "streams": [
-        "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "iq",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "3A2dDEUuoabDyM",
     "name": "Al Iraqia Kurdish",
     "sources": {
@@ -271,9 +257,6 @@
     "sources": {
       "streams": [
         "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/L760fe-GCHY"
       ]
     },
     "languages": [
@@ -501,20 +484,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "O7kNo7GEugTsdZ",
-    "name": "Mixkurdy",
-    "sources": {
-      "streams": [
-        "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "kur"
-    ],
-    "country": "iq",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "nQkZSTKhGcmOYs",
     "name": "NRT Sport",
     "sources": {
@@ -548,8 +517,8 @@
     "name": "Rudaw TV",
     "sources": {
       "streams": [
-        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
-        "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+        "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
       ]
     },
     "languages": [

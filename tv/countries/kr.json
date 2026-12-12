@@ -60,8 +60,8 @@
     "name": "Arirang TV",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
         "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
         "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
       ],
       "youtube": [
@@ -361,6 +361,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hJP0GSnYM15Xax",
+    "name": "HLAJ-DTV",
+    "sources": {
+      "streams": [
+        "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "LeEKq1Wp81fOe3",
     "name": "HLAN-DTV",
     "sources": {
@@ -491,7 +505,7 @@
     "name": "JTBC News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/9K9DUTTi6gc"
+        "https://www.youtube-nocookie.com/embed/beB-osxyHpI"
       ]
     },
     "languages": [
@@ -505,7 +519,7 @@
     "name": "KBS News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5oMmbNkd38M"
+        "https://www.youtube-nocookie.com/embed/OBBXRKo93to"
       ]
     },
     "languages": [
@@ -673,7 +687,7 @@
     "name": "SBS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/7w7uFTL9pJo"
+        "https://www.youtube-nocookie.com/embed/0_Gz31XJxhU"
       ]
     },
     "languages": [

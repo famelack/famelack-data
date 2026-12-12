@@ -47,8 +47,8 @@
     "name": "360°",
     "sources": {
       "streams": [
-        "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8",
         "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
+        "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8",
         "https://streaming.thestream.cyou/live/7000.m3u8"
       ]
     },
@@ -63,8 +63,8 @@
     "name": "360° News",
     "sources": {
       "streams": [
-        "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
-        "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
+        "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+        "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1346,20 +1346,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EDJsRoJArkwgcL",
-    "name": "Jetix",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/7FKQW11xAE0"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0OJdQZBzc95Tqr",
     "name": "Kavkaz 24",
     "sources": {
@@ -2150,8 +2136,8 @@
     "name": "RT Balkan",
     "sources": {
       "streams": [
-        "https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8",
-        "https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8"
+        "https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8",
+        "https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2267,9 +2253,9 @@
     "name": "Russia-1",
     "sources": {
       "streams": [
+        "https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
         "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8",
-        "https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8",
-        "https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8"
+        "https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8"
       ]
     },
     "languages": [
@@ -2415,9 +2401,9 @@
     "name": "Russia-24",
     "sources": {
       "streams": [
-        "https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8",
         "https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
-        "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8"
+        "https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8",
+        "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8"
       ]
     },
     "languages": [
@@ -2590,8 +2576,8 @@
     "name": "Shanson TV",
     "sources": {
       "streams": [
-        "https://catchup.videoline.ru/shanson/index.m3u8",
-        "https://streaming.thestream.cyou/live/7009.m3u8"
+        "https://streaming.thestream.cyou/live/7009.m3u8",
+        "https://catchup.videoline.ru/shanson/index.m3u8"
       ]
     },
     "languages": [
@@ -3133,9 +3119,9 @@
     "name": "TV Centr",
     "sources": {
       "streams": [
-        "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8",
         "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
-        "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv"
+        "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv",
+        "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8"
       ]
     },
     "languages": [
@@ -3319,8 +3305,8 @@
     "name": "Volgograd 24",
     "sources": {
       "streams": [
-        "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
-        "https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8"
+        "https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
+        "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8"
       ]
     },
     "languages": [

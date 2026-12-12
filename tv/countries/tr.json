@@ -39,7 +39,7 @@
         "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-Pdl_HjRhNk"
+        "https://www.youtube-nocookie.com/embed/LQwQwLysG2c"
       ]
     },
     "languages": [
@@ -243,8 +243,8 @@
     "sources": {
       "streams": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/HAgaEC2CMyM"
@@ -633,20 +633,6 @@
     "sources": {
       "streams": [
         "https://cdn.ekoturk.net/hls/master.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZF8u92PVuJI4iM",
-    "name": "EKOTÜRK TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/YvKHJzxC5Ow"
       ]
     },
     "languages": [
@@ -1620,6 +1606,34 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "GhgRziNqEHb8Jk",
+    "name": "On4 TV",
+    "sources": {
+      "streams": [
+        "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Kh4lyaX0vxjcuK",
+    "name": "Pati TV",
+    "sources": {
+      "streams": [
+        "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "pGp24DvGOMHEiZ",
     "name": "Persiana Turkiye",
     "sources": {
@@ -2022,7 +2036,7 @@
   },
   {
     "nanoid": "FBBGW2J5SzIqYo",
-    "name": "Trabzon Buyuksehir Belediyesi TV FHD",
+    "name": "Trabzon Buyuksehir Belediyesi TV",
     "sources": {
       "streams": [
         "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8"
@@ -2047,6 +2061,20 @@
     ],
     "country": "tr",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bzh3LBtnY69p4n",
+    "name": "TRT 2",
+    "sources": {
+      "streams": [
+        "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "Tsl1TXkC1cdSTl",
@@ -2199,9 +2227,9 @@
     "name": "TRT World",
     "sources": {
       "streams": [
+        "https://cdn.pishow.tv/ott/live/266/master.m3u8",
         "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/266/master.m3u8"
+        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/inJSphFFhaw"
