@@ -799,8 +799,7 @@
     "name": "Cine Friki",
     "sources": {
       "streams": [
-        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
-        "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8"
+        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
       ]
     },
     "languages": [
@@ -994,6 +993,21 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "pILTgjKOONeKEW",
+    "name": "El 33 Originals",
+    "sources": {
+      "streams": [
+        "https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8",
+        "https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IgIhtSlDnhWcsL",
     "name": "El Futuro En tu Mano",
     "sources": {
@@ -1051,15 +1065,16 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "vBQYI4XuRuNh2P",
-    "name": "Estepona Television",
+    "nanoid": "CuPJ7DXi3sDSGh",
+    "name": "Esport3 Originals",
     "sources": {
       "streams": [
-        "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
+        "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+        "https://directes-tv-int.3catdirectes.cat/live-origin/esport3-hls/master.m3u8"
       ]
     },
     "languages": [
-      "spa"
+      "cat"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -1262,6 +1277,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WGsNHie9IWrVFN",
+    "name": "Huelva TV",
+    "sources": {
+      "streams": [
+        "https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "c53RhFBvJqM5zG",
     "name": "Ideas en 5 minutos",
     "sources": {
@@ -1346,34 +1375,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5pxYqZCZE4DObg",
-    "name": "Logos TV",
-    "sources": {
-      "streams": [
-        "https://streamer1.streamhost.org/salive/logosH/master.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aWUdvngHDj9fCb",
-    "name": "Logos TV Kids",
-    "sources": {
-      "streams": [
-        "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vc83h8nvdBt03n",
     "name": "Love The Planet English",
     "sources": {
@@ -1408,20 +1409,6 @@
     "sources": {
       "streams": [
         "https://limited2.todostreaming.es/live/m95-livestream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mLqk6X9SKEkaE7",
-    "name": "Maestrat TV",
-    "sources": {
-      "streams": [
-        "https://stream.maestrat.tv/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -1520,21 +1507,6 @@
     "sources": {
       "streams": [
         "https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "846V8NIrMo8bSl",
-    "name": "NatureTime",
-    "sources": {
-      "streams": [
-        "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8",
-        "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1651,20 +1623,6 @@
     },
     "languages": [
       "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MBXc78WctcBqtJ",
-    "name": "POP World TV",
-    "sources": {
-      "streams": [
-        "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "es",
     "isGeoBlocked": false
