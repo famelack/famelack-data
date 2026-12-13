@@ -571,6 +571,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "lbyfmgKEc7ZRqZ",
+    "name": "Eurosport",
+    "sources": {
+      "streams": [
+        "https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4vOFCDijqZFXmc",
     "name": "Eurosport 1 Russia",
     "sources": {
@@ -1087,20 +1101,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GVTfU86YlWYBhq",
-    "name": "Lazio Style Channel",
-    "sources": {
-      "streams": [
-        "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "hQwO2hX6QgN3n6",
     "name": "M Sports",
     "sources": {
@@ -1360,11 +1360,24 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XsUPyQVunJWRF7",
+    "name": "ORF Sport+",
+    "sources": {
+      "streams": [
+        "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "waNiTP0zBhMtU6",
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
-        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1808,7 +1821,6 @@
     "name": "Sportitalia Solocalcio",
     "sources": {
       "streams": [
-        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
         "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1865,6 +1877,7 @@
     "name": "SportsGrid",
     "sources": {
       "streams": [
+        "https://sportsgrid-plex.amagi.tv/playlist.m3u8",
         "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8",
         "https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8"
       ]
@@ -2002,7 +2015,7 @@
         "https://tjktv-live.tjk.org/tjktv.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/VIM4WqZphGI"
+        "https://www.youtube-nocookie.com/embed/jjfiTM2tXf4"
       ]
     },
     "languages": [
@@ -2068,6 +2081,20 @@
       "spa"
     ],
     "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "46bhWZVm1EdjmB",
+    "name": "TV Cartago Digital",
+    "sources": {
+      "streams": [
+        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
     "isGeoBlocked": false
   },
   {
@@ -2347,7 +2374,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/qpP8ssCkQ3Q"
+        "https://www.youtube-nocookie.com/embed/_p1nuZLOFR8"
       ]
     },
     "languages": [

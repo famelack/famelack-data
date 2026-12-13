@@ -18,10 +18,25 @@
     "name": "24 TV",
     "sources": {
       "streams": [
+        "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
         "https://tv.ensonhaber.com/tv24/tv24.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/qFKEi2BqHYc"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Lrea5Bd65wnCJm",
+    "name": "360",
+    "sources": {
+      "streams": [
+        "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
       ]
     },
     "languages": [
@@ -196,20 +211,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Zzw5XdFQULzoOQ",
-    "name": "Aras TV",
-    "sources": {
-      "streams": [
-        "https://2.rtmp.org/tv217/yayin.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "laMNKAVyTuHniN",
     "name": "AS TV",
     "sources": {
@@ -330,11 +331,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GQEjero7WWkJqT",
-    "name": "Bloomberg HT",
+    "nanoid": "9cbMZrwOtdSUeq",
+    "name": "Bir TV",
     "sources": {
       "streams": [
-        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
+        "https://edge2.taksimbilisim.com/birtv/bant1/playlist.m3u8",
+        "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8"
       ]
     },
     "languages": [
@@ -344,11 +346,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Z7tHup27v1j2Td",
-    "name": "Bodrum Kent TV",
+    "nanoid": "GQEjero7WWkJqT",
+    "name": "Bloomberg HT",
     "sources": {
       "streams": [
-        "https://edge2.taksimbilisim.com/bodrumkenttv/bant1/playlist.m3u8"
+        "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8"
       ]
     },
     "languages": [
@@ -504,20 +506,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/6N8_r2uwLEc"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5ZXjzA9WC4UY7k",
-    "name": "Çocuklar Duymasın",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/d52qLw-O_Zw"
       ]
     },
     "languages": [
@@ -1578,6 +1566,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "qLXfQD2klCqMpo",
+    "name": "OBB TV",
+    "sources": {
+      "streams": [
+        "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0p72M9hjYW3qLy",
     "name": "OlayTurk TV",
     "sources": {
@@ -2000,7 +2002,7 @@
         "https://tjktv-live.tjk.org/tjktv.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/VIM4WqZphGI"
+        "https://www.youtube-nocookie.com/embed/jjfiTM2tXf4"
       ]
     },
     "languages": [
@@ -2250,6 +2252,20 @@
     "sources": {
       "streams": [
         "https://edge2.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3FSzos0dAYiYAN",
+    "name": "TV 4",
+    "sources": {
+      "streams": [
+        "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8"
       ]
     },
     "languages": [

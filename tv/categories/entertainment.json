@@ -47,6 +47,7 @@
     "name": "2x2",
     "sources": {
       "streams": [
+        "https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8"
       ]
     },
@@ -216,6 +217,7 @@
     "name": "AbejalesTV",
     "sources": {
       "streams": [
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
         "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
@@ -588,7 +590,8 @@
     "name": "arte",
     "sources": {
       "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
+        "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8"
       ]
     },
     "languages": [
@@ -687,6 +690,20 @@
     "sources": {
       "streams": [
         "https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gIzvEoHovI0T4u",
+    "name": "BattleBots",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/JS94ZmhYUHQ"
       ]
     },
     "languages": [
@@ -1121,20 +1138,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "cgvTkLP9OSObzh",
-    "name": "Caras TV",
-    "sources": {
-      "streams": [
-        "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qFvRLYDETWTBst",
     "name": "Cartoon Network",
     "sources": {
@@ -1202,6 +1205,20 @@
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ybVGFNnhwmZ0GU",
+    "name": "Chandel TV",
+    "sources": {
+      "streams": [
+        "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "tg",
     "isGeoBlocked": false
   },
   {
@@ -1391,20 +1408,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5ZXjzA9WC4UY7k",
-    "name": "Çocuklar Duymasın",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/d52qLw-O_Zw"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "bK2TlT0v8UWAuh",
     "name": "Colosal TV",
     "sources": {
@@ -1444,6 +1447,21 @@
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fqHFORbMltR5lg",
+    "name": "Daily Drama Channel",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
+    ],
+    "country": "il",
     "isGeoBlocked": false
   },
   {
@@ -1675,20 +1693,6 @@
     },
     "languages": [
       "und"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "yTyLOVRPCTae4T",
-    "name": "Drisya TV",
-    "sources": {
-      "streams": [
-        "https://live.skystream.in/live/drishyakarunagapally/index.m3u8"
-      ]
-    },
-    "languages": [
-      "mal"
     ],
     "country": "in",
     "isGeoBlocked": false
@@ -2001,7 +2005,7 @@
       "streams": [
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8",
         "https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8",
-        "https://estrellatv-glewed.amagi.tv/playlist.m3u8"
+        "https://estrellatv-oando.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2351,6 +2355,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xceNg3zrNinnuh",
+    "name": "Glück Auf TV - Mittel Erzgebirgs Fernsehen",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/nId9HuEe6-s"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
     "isGeoBlocked": false
   },
   {
@@ -2799,6 +2817,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "dytKAoNeSNBKGD",
+    "name": "iTV HD",
+    "sources": {
+      "streams": [
+        "https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2iCqUFHHLWJhjx",
     "name": "Jaihind TV",
     "sources": {
@@ -2970,6 +3002,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BwAEx0LmqBTmqp",
+    "name": "Kanal 9 Erzgebirge",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/qrLROl-h7LE"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "QeZZAyX9jL7hSA",
     "name": "Kasargod Vision",
     "sources": {
@@ -3047,20 +3093,6 @@
     "sources": {
       "streams": [
         "https://live.skystream.in/live/kcnksrgod/index.m3u8"
-      ]
-    },
-    "languages": [
-      "mal"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8x2Aft1zrprpKI",
-    "name": "Kerala Today TV",
-    "sources": {
-      "streams": [
-        "https://live.skystream.in/live/krlatoday/index.m3u8"
       ]
     },
     "languages": [
@@ -3199,20 +3231,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jxlsDXo2Z9WhXZ",
-    "name": "Kora TV",
-    "sources": {
-      "streams": [
-        "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
     "isGeoBlocked": false
   },
   {
@@ -3485,20 +3503,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JDvhMsxVMOx93I",
-    "name": "Magica Tv",
-    "sources": {
-      "streams": [
-        "https://magicatv.4pu.com/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ec",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AWwoK8ylKkWB4b",
     "name": "Maha Punjabi",
     "sources": {
@@ -3575,7 +3579,6 @@
     "name": "Manoranjan Prime",
     "sources": {
       "streams": [
-        "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1474/master.m3u8",
         "https://fta.ektv.in/live/345/master.m3u8"
       ]
@@ -4434,6 +4437,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2iSNLB29xcqhee",
+    "name": "Periyar Vision",
+    "sources": {
+      "streams": [
+        "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8"
+      ]
+    },
+    "languages": [
+      "mal"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Qa2TkurpEPA9Uh",
     "name": "Persiana China",
     "sources": {
@@ -4712,6 +4729,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "Yx7Z2kDW9cZ2D1",
+    "name": "Quantum",
+    "sources": {
+      "streams": [
+        "https://cdn.kift.live/live/quantumtvla/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "rZOVO8gCJIj632",
     "name": "R&E TV",
     "sources": {
@@ -4751,20 +4782,6 @@
       "ron"
     ],
     "country": "md",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Hj05yr3irV5W4y",
-    "name": "Radio Omega TV",
-    "sources": {
-      "streams": [
-        "https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
     "isGeoBlocked": false
   },
   {
@@ -5859,6 +5876,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "Vbez3fCwS2VoQZ",
+    "name": "The Why Files - Backstage",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/K4ysSFOQxvk"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GEk43COrT9omtb",
     "name": "This is Bulgaria HD",
     "sources": {
@@ -6662,8 +6693,7 @@
     "sources": {
       "streams": [
         "https://amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv/playlist/amg00143-younghollywoodfast-younghollywood-cineverseus/playlist.m3u8",
-        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8",
-        "https://younghollywood-vizio.amagi.tv/playlist.m3u8"
+        "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
