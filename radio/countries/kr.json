@@ -28,15 +28,46 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "BcfANEK5HotD9L",
-    "name": "AFN Kunsan",
+    "nanoid": "yMlM1HzacJkt7Z",
+    "name": "Andong MBC AM",
     "sources": {
       "streams": [
-        "https://28563.live.streamtheworld.com/AFNP_KSNAAC.aac"
+        "https://live.andongmbc.co.kr/live/amlive/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e7yn7kezIl2Bh8",
+    "name": "Arirang Radio",
+    "sources": {
+      "streams": [
+        "https://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/chunklist_b3256000_sleng.m3u8",
+        "https://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1O3CE8pOWd1JlQ",
+    "name": "Arirang TV",
+    "sources": {
+      "streams": [
+        "https://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "kor"
     ],
     "country": "kr",
     "isGeoBlocked": false
@@ -258,6 +289,20 @@
     "sources": {
       "streams": [
         "https://stream.ifm.kr/live/aod1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lv7h9VeIynpJDt",
+    "name": "JTV Magic FM",
+    "sources": {
+      "streams": [
+        "https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8"
       ]
     },
     "languages": [

@@ -32,6 +32,7 @@
     "name": "1Zwolle Radio",
     "sources": {
       "streams": [
+        "https://radio.1zwolle.nl/1zwolle",
         "https://stream.and-stuff.nl:8443/live-1zwolle"
       ]
     },
@@ -88,9 +89,9 @@
     "name": "40UP Radio",
     "sources": {
       "streams": [
-        "https://stream.40upradio.nl/kbc-high",
         "https://stream.40upradio.nl/40up",
-        "https://stream.40upradio.nl/bp-transmit"
+        "https://stream.40upradio.nl/bp-transmit",
+        "https://stream.40upradio.nl/kbc-high"
       ]
     },
     "languages": [
@@ -146,8 +147,8 @@
     "name": "100% NL",
     "sources": {
       "streams": [
-        "https://stream.100p.nl/100pctnl.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/100PNL_MP3_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/100PNL_MP3_SC",
+        "https://stream.100p.nl/100pctnl.mp3"
       ]
     },
     "languages": [
@@ -263,8 +264,8 @@
     "name": "538 Die Verrückte Stunde",
     "sources": {
       "streams": [
-        "https://28973.live.streamtheworld.com/TLPSTR21_SC",
-        "https://22713.live.streamtheworld.com/TLPSTR21_SC"
+        "https://22333.live.streamtheworld.com/TLPSTR21_SC",
+        "https://28973.live.streamtheworld.com/TLPSTR21_SC"
       ]
     },
     "languages": [
@@ -292,9 +293,9 @@
     "name": "538 Ibiza",
     "sources": {
       "streams": [
-        "https://22723.live.streamtheworld.com/TLPSTR19_SC",
-        "https://29033.live.streamtheworld.com/TLPSTR19_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR19_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR19_SC",
+        "https://28553.live.streamtheworld.com/TLPSTR19_SC",
+        "https://29033.live.streamtheworld.com/TLPSTR19_SC"
       ]
     },
     "languages": [
@@ -308,9 +309,9 @@
     "name": "538 Non-Stop",
     "sources": {
       "streams": [
-        "https://22613.live.streamtheworld.com/TLPSTR09_SC",
-        "https://22663.live.streamtheworld.com/TLPSTR09_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09.mp3",
+        "https://22323.live.streamtheworld.com/TLPSTR09_SC"
       ]
     },
     "languages": [
@@ -324,9 +325,9 @@
     "name": "538 Party",
     "sources": {
       "streams": [
-        "https://22533.live.streamtheworld.com/TLPSTR16_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR16_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR16.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR16.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR16AAC.aac"
       ]
     },
     "languages": [
@@ -457,6 +458,21 @@
     },
     "languages": [
       "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "h2meNTRcmcWbFc",
+    "name": "Afterhours.FM",
+    "sources": {
+      "streams": [
+        "https://fr2.ah.fm/live",
+        "https://us.ah.fm/live"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "nl",
     "isGeoBlocked": false
@@ -653,6 +669,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "PIcIvI5BitPCrQ",
+    "name": "beeRadio",
+    "sources": {
+      "streams": [
+        "https://stream.beeradio.nl/main"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "tf2FvU8XZiBPoS",
     "name": "Bie Os Radio",
     "sources": {
@@ -700,9 +730,9 @@
     "name": "BNR Nieuwsradio",
     "sources": {
       "streams": [
+        "https://stream.bnr.nl/bnr_aac_96_20",
         "https://stream.bnr.nl/bnr_mp3_128_01",
-        "https://stream.bnr.nl/bnr_mp3_128_20",
-        "https://stream.bnr.nl/bnr_aac_96_20"
+        "https://stream.bnr.nl/bnr_mp3_128_20"
       ]
     },
     "languages": [
@@ -740,13 +770,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4sjIzy235fWnhS",
+    "name": "Brasstime Radio",
+    "sources": {
+      "streams": [
+        "https://stream-10.pmteurope.com:8032/stream"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aN97z79bpyeGIJ",
     "name": "BredaNu",
     "sources": {
       "streams": [
+        "https://icecast.bredanu.nl/bredanu.mp3",
         "https://icecast.bredanu.nl/bredanu.stl",
-        "https://icecast.bredanu.nl/high",
-        "https://icecast.bredanu.nl/bredanu.mp3"
+        "https://icecast.bredanu.nl/high"
       ]
     },
     "languages": [
@@ -775,8 +819,8 @@
     "name": "Candlelight",
     "sources": {
       "streams": [
-        "https://22663.live.streamtheworld.com/CANDLELIGHT_SC",
-        "https://25243.live.streamtheworld.com/CANDLELIGHT_SC"
+        "https://28553.live.streamtheworld.com/CANDLELIGHT_SC",
+        "https://29093.live.streamtheworld.com/CANDLELIGHT_SC"
       ]
     },
     "languages": [
@@ -1007,8 +1051,8 @@
     "sources": {
       "streams": [
         "https://i2.cdn.jetstre.am:8000/sz=RCOLiveWebradio=mp3-192",
-        "https://ice.cr6.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=mp3-192",
-        "https://ice.cr2.streamzilla.xlcdn.com:8000/sz%3DRCOLiveWebradio%3Daac128"
+        "https://ice.cr2.streamzilla.xlcdn.com:8000/sz%3DRCOLiveWebradio%3Daac128",
+        "https://ice.cr6.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=mp3-192"
       ]
     },
     "languages": [
@@ -1079,9 +1123,9 @@
     "name": "Dance.FM",
     "sources": {
       "streams": [
-        "https://streams.dancefm.net/mp3-hq",
+        "https://streams.bigfm.de/bigfm-dance-64-aac",
         "https://streams.dancefm.net/mix",
-        "https://streams.bigfm.de/bigfm-dance-64-aac"
+        "https://streams.dancefm.net/mp3-hq"
       ]
     },
     "languages": [
@@ -1242,8 +1286,8 @@
     "name": "Deventer Radio",
     "sources": {
       "streams": [
-        "https://stream.deventerrtv.nl:8443/stream",
-        "https://stream.deventerrtv.nl:8443/mp3"
+        "https://stream.deventerrtv.nl:8443/mp3",
+        "https://stream.deventerrtv.nl:8443/stream"
       ]
     },
     "languages": [
@@ -1286,8 +1330,8 @@
     "name": "Donderschoer Radio",
     "sources": {
       "streams": [
-        "https://server-28.stream-server.nl:8806/stream",
-        "https://audiostreamen.nl:8400/stream"
+        "https://audiostreamen.nl:8400/stream",
+        "https://server-28.stream-server.nl:8806/stream"
       ]
     },
     "languages": [
@@ -1372,9 +1416,9 @@
     "name": "Efteling Kids Radio",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR07_SC",
         "https://25233.live.streamtheworld.com/TLPSTR07_SC",
-        "https://29043.live.streamtheworld.com/TLPSTR07_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR07_SC"
+        "https://29033.live.streamtheworld.com/TLPSTR07_SC"
       ]
     },
     "languages": [
@@ -1715,8 +1759,8 @@
     "sources": {
       "streams": [
         "https://nlpo.stream.vip/glowfm/mp3-192/nlpo.stream.vip",
-        "https://stream.glowfm.nl/glowfm.mp3",
-        "https://stream.glowfm.nl/glowfm.aac"
+        "https://stream.glowfm.nl/glowfm.aac",
+        "https://stream.glowfm.nl/glowfm.mp3"
       ]
     },
     "languages": [
@@ -2012,6 +2056,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Hq7Rbi7GwjYMJL",
+    "name": "Hardcore Radio",
+    "sources": {
+      "streams": [
+        "https://stream.hardcoreradio.nl:9000/hcr.ogg"
+      ]
+    },
+    "languages": [
+      "eng",
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ehrnvxfoJc43vl",
     "name": "Hardstyle FM",
     "sources": {
@@ -2072,8 +2131,8 @@
     "name": "Hi On Line Lounge Radio",
     "sources": {
       "streams": [
-        "https://mediaserv33.live-streams.nl:8036/live",
-        "https://mediaserv33.live-streams.nl:8036/stream"
+        "https://mediaserv33.live-streams.nl:8036/stream",
+        "https://mediaserv33.live-streams.nl:8036/live"
       ]
     },
     "languages": [
@@ -2089,6 +2148,20 @@
     "sources": {
       "streams": [
         "https://everestcast.live-streams.nl:8556/stream"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rCDZs1BZE0CEA0",
+    "name": "Hitstream FM",
+    "sources": {
+      "streams": [
+        "https://stream.streamhits.nl/stream/1/"
       ]
     },
     "languages": [
@@ -2228,7 +2301,8 @@
     "name": "i-turn Radio",
     "sources": {
       "streams": [
-        "https://live.i-turnradio.nl/live"
+        "https://live.i-turnradio.nl/live",
+        "https://live2.i-turnradio.nl/stream4"
       ]
     },
     "languages": [
@@ -2286,7 +2360,7 @@
       "streams": [
         "https://intenseradio.live-streams.nl:18000/main",
         "https://intenseradio.live-streams.nl/main",
-        "https://secure.live-streams.nl/flac.ogg"
+        "https://secure.live-streams.nl/flac.flac"
       ]
     },
     "languages": [
@@ -2575,9 +2649,9 @@
     "name": "Joe",
     "sources": {
       "streams": [
-        "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3",
+        "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl_high.aac",
         "https://stream.joe.nl/joe/aachigh",
-        "https://stream.joe.nl/joe/mp3"
+        "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3"
       ]
     },
     "languages": [
@@ -2678,7 +2752,7 @@
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK.mp3",
-        "https://29093.live.streamtheworld.com/KINKAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KINKAAC_SC"
       ]
     },
     "languages": [
@@ -2692,8 +2766,8 @@
     "name": "KINK 90's",
     "sources": {
       "streams": [
-        "https://29093.live.streamtheworld.com/KINK_90S_SC",
-        "https://22323.live.streamtheworld.com/KINK_90S_SC"
+        "https://28523.live.streamtheworld.com/KINK_90S_SC",
+        "https://29043.live.streamtheworld.com/KINK_90S_SC"
       ]
     },
     "languages": [
@@ -2722,8 +2796,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DNA_SC",
-        "https://22603.live.streamtheworld.com/KINK_DNA_SC",
-        "https://22663.live.streamtheworld.com/KINK_DNA_SC"
+        "https://25233.live.streamtheworld.com/KINK_DNA_SC",
+        "https://25243.live.streamtheworld.com/KINK_DNA_SC"
       ]
     },
     "languages": [
@@ -2737,9 +2811,9 @@
     "name": "KINK Distortion",
     "sources": {
       "streams": [
-        "https://29033.live.streamtheworld.com/KINK_DISTORTION_SC",
-        "https://28983.live.streamtheworld.com/KINK_DISTORTION_SC",
-        "https://28973.live.streamtheworld.com/KINK_DISTORTIONAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DISTORTIONAAC_SC",
+        "https://22333.live.streamtheworld.com/KINK_DISTORTION_SC",
+        "https://29093.live.streamtheworld.com/KINK_DISTORTION_SC"
       ]
     },
     "languages": [
@@ -2753,9 +2827,9 @@
     "name": "KINK DNA",
     "sources": {
       "streams": [
-        "https://22603.live.streamtheworld.com/KINK_DNAAAC_SC",
-        "https://25243.live.streamtheworld.com/KINK_DNAAAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DNAAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DNAAAC_SC",
+        "https://22673.live.streamtheworld.com/KINK_DNAAAC_SC",
+        "https://25243.live.streamtheworld.com/KINK_DNAAAC_SC"
       ]
     },
     "languages": [
@@ -3311,26 +3385,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e1IDCfRz4GIuJP",
-    "name": "Noise Radio",
-    "sources": {
-      "streams": [
-        "https://a2.asurahosting.com:7890/radio.mp3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vBimZQUdRafndu",
     "name": "NPO 3FM",
     "sources": {
       "streams": [
-        "https://icecast.omroep.nl/3fm-bb-mp3",
         "https://icecast.omroep.nl/3fm-bb-aac",
+        "https://icecast.omroep.nl/3fm-bb-mp3",
         "https://icecast.omroep.nl/3fm-sb-aac"
       ]
     },
@@ -3419,8 +3479,8 @@
     "sources": {
       "streams": [
         "https://icecast.omroep.nl:80/radio4-bb-mp3",
-        "https://icecast.omroep.nl/radio4-bb-mp3",
-        "https://icecast.omroep.nl/radio4-eigentijdsfb-mp3"
+        "https://icecast.omroep.nl/radio4-bb-aac",
+        "https://icecast.omroep.nl/radio4-bb-mp3"
       ]
     },
     "languages": [
@@ -3448,9 +3508,9 @@
     "name": "NPO Radio 1",
     "sources": {
       "streams": [
+        "https://icecast.omroep.nl/radio1-bb-aac",
         "https://icecast.omroep.nl/radio1-bb-mp3",
-        "https://icecast.omroep.nl/radio1-sb-mp3",
-        "https://icecast.omroep.nl/radio1-bb-aac"
+        "https://icecast.omroep.nl/radio1-sb-aac"
       ]
     },
     "languages": [
@@ -3464,8 +3524,8 @@
     "name": "NPO Radio 2",
     "sources": {
       "streams": [
-        "https://icecast.omroep.nl/radio2-bb-mp3",
         "https://icecast.omroep.nl/radio2-bb-aac",
+        "https://icecast.omroep.nl/radio2-bb-mp3",
         "https://icecast.omroep.nl/radio2-sb-aac"
       ]
     },
@@ -3480,9 +3540,9 @@
     "name": "NPO Radio 5",
     "sources": {
       "streams": [
+        "https://icecast.omroep.nl/radio5-bb-aac",
         "https://icecast.omroep.nl/radio5-bb-mp3",
-        "https://icecast.omroep.nl/radio5-sb-mp3",
-        "https://icecast.omroep.nl/radio5-bb-aac"
+        "https://icecast.omroep.nl/radio5-sb-aac"
       ]
     },
     "languages": [
@@ -3524,8 +3584,8 @@
     "name": "Olympia Classics",
     "sources": {
       "streams": [
-        "https://streams.olympia-streams.nl/classics192",
-        "https://streams.olympia-classics.nl/classics"
+        "https://streams.olympia-classics.nl/classics",
+        "https://streams.olympia-streams.nl/classics192"
       ]
     },
     "languages": [
@@ -4466,8 +4526,8 @@
     "name": "Polder Radio",
     "sources": {
       "streams": [
-        "https://server-67.stream-server.nl:8738/",
-        "https://server-67.stream-server.nl:8734/"
+        "https://server-67.stream-server.nl:8734/",
+        "https://server-67.stream-server.nl:8738/"
       ]
     },
     "languages": [
@@ -4723,9 +4783,9 @@
     "name": "Qmusic",
     "sources": {
       "streams": [
-        "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3",
-        "https://stream.qmusic.nl/qmusic/mp3",
-        "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_96.mp3"
+        "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_high.aac",
+        "https://stream.qmusic.nl/qmusic/aachigh",
+        "https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3"
       ]
     },
     "languages": [
@@ -4739,8 +4799,8 @@
     "name": "Qmusic 90s & 00s",
     "sources": {
       "streams": [
-        "https://stream.qmusic.nl/90s-00s/aaclow",
-        "https://stream.qmusic.nl/90s-00s/aachigh"
+        "https://stream.qmusic.nl/90s-00s/aachigh",
+        "https://stream.qmusic.nl/90s-00s/aaclow"
       ]
     },
     "languages": [
@@ -4858,8 +4918,8 @@
     "name": "Radio 4 Brainport",
     "sources": {
       "streams": [
-        "https://server-67.stream-server.nl:8774/rbij.mp3",
-        "https://server-67.stream-server.nl:8770/listen"
+        "https://server-67.stream-server.nl:8770/listen",
+        "https://server-67.stream-server.nl:8774/rbij.mp3"
       ]
     },
     "languages": [
@@ -4890,9 +4950,9 @@
     "name": "Radio 10 60s & 70s Hits",
     "sources": {
       "streams": [
-        "https://29023.live.streamtheworld.com/TLPSTR18_SC",
-        "https://22533.live.streamtheworld.com/TLPSTR18_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18.mp3",
+        "https://25223.live.streamtheworld.com/TLPSTR18_SC",
+        "https://25243.live.streamtheworld.com/TLPSTR18_SC"
       ]
     },
     "languages": [
@@ -5130,22 +5190,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bZnjVolmDeGzQC",
-    "name": "Radio Bergeijk",
-    "sources": {
-      "streams": [
-        "https://stream.radiobergeijk.nl/listen/radio_bergeijk/mobiel",
-        "https://stream.radiobergeijk.nl/listen/radio_bergeijk/flac"
-      ]
-    },
-    "languages": [
-      "eng",
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "iijjOEpmwNnJyv",
     "name": "Radio Bildtstar",
     "sources": {
@@ -5193,8 +5237,8 @@
     "name": "Radio Caroline 259",
     "sources": {
       "streams": [
-        "https://happy.radiocaroline.nl/listen/classic_rock/radio320.mp3",
-        "https://happy.radiocaroline.nl/listen/classic_rock/radio96.acc"
+        "https://happy.radiocaroline.nl/listen/classic_rock/radio96.acc",
+        "https://happy.radiocaroline.nl/listen/classic_rock/radio320.mp3"
       ]
     },
     "languages": [
@@ -5209,8 +5253,8 @@
     "name": "Radio Caroline 259 Gold",
     "sources": {
       "streams": [
-        "https://happy.rcgoldserver.nl/listen/classic_rock/radio320.mp3",
         "https://happy.radiocaroline.nl/listen/classic_rock/radio128.mp3",
+        "https://happy.rcgoldserver.nl/listen/classic_rock/radio320.mp3",
         "https://happy.radiocaroline.nl/listen/classic_rock/radio64.mp3"
       ]
     },
@@ -5255,8 +5299,8 @@
     "name": "Radio Continu",
     "sources": {
       "streams": [
-        "https://stream.radiocontinu.nl/radiocontinu",
-        "https://stream.radiocontinu.nl/radio-continu"
+        "https://stream.radiocontinu.nl/radio-continu",
+        "https://stream.radiocontinu.nl/radiocontinu"
       ]
     },
     "languages": [
@@ -5341,20 +5385,6 @@
     "sources": {
       "streams": [
         "https://server-28.stream-server.nl:8888/stream"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kIBkBMzyehSh52",
-    "name": "Radio Experience",
-    "sources": {
-      "streams": [
-        "https://totaal-streaming.de:8030/radio2"
       ]
     },
     "languages": [
@@ -5554,9 +5584,9 @@
     "name": "Radio Monique 963 Gold",
     "sources": {
       "streams": [
+        "https://happy.radiomonique.nl/listen/happy_oldies/radio96.acc",
         "https://server-10.rcgoldserver.nl/listen/happy_oldies/radio320.mp3",
-        "https://happy.radiomonique.nl/listen/happy_oldies/radio192.mp3",
-        "https://happy.radiomonique.nl/listen/happy_oldies/radio96.acc"
+        "https://happy.radiomonique.nl/listen/happy_oldies/radio192.mp3"
       ]
     },
     "languages": [
@@ -5653,6 +5683,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "FvwVGFvk1ETEnF",
+    "name": "Radio Regenboog",
+    "sources": {
+      "streams": [
+        "https://server-28.stream-server.nl:18828/stream"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0NlETzAgQU8XQw",
     "name": "Radio Ridderkerk",
     "sources": {
@@ -5671,42 +5715,12 @@
     "name": "Radio Rijnmond",
     "sources": {
       "streams": [
-        "https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-mp3",
-        "https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-aacp"
+        "https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-aacp",
+        "https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-mp3"
       ]
     },
     "languages": [
       "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JLz3Ietl0FQ9lT",
-    "name": "Radio Rijnmond Extra",
-    "sources": {
-      "streams": [
-        "https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-extra-mp3"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "J0ojLlhbfX7TrJ",
-    "name": "Radio Sangam",
-    "sources": {
-      "streams": [
-        "https://mediaserv68.live-streams.nl:8067/stream"
-      ]
-    },
-    "languages": [
-      "hin",
-      "nld",
-      "urd"
     ],
     "country": "nl",
     "isGeoBlocked": false
@@ -5928,8 +5942,8 @@
     "name": "Radio Unique FM",
     "sources": {
       "streams": [
-        "https://hilversumdrie.beheerstream.nl/8038/stream",
-        "https://hilversumdrie.beheerstream.nl/8038/mobile"
+        "https://hilversumdrie.beheerstream.nl/8038/mobile",
+        "https://hilversumdrie.beheerstream.nl/8038/stream"
       ]
     },
     "languages": [
@@ -5959,8 +5973,8 @@
     "sources": {
       "streams": [
         "https://19993.live.streamtheworld.com/VERONICA_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA.mp3",
-        "https://22333.live.streamtheworld.com/VERONICAAAC.aac"
+        "https://22333.live.streamtheworld.com/VERONICAAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA.mp3"
       ]
     },
     "languages": [
@@ -6003,7 +6017,6 @@
     "name": "Radio Veronica Rock",
     "sources": {
       "streams": [
-        "https://28573.live.streamtheworld.com/DAB01_AAC.aac",
         "https://21223.live.streamtheworld.com/VERONICAAAC.aac"
       ]
     },
@@ -6019,8 +6032,8 @@
     "name": "Radio Veronica Top 3000",
     "sources": {
       "streams": [
-        "https://28973.live.streamtheworld.com/WEB06_AAC.aac",
-        "https://22333.live.streamtheworld.com/WEB06_AAC.aac"
+        "https://22333.live.streamtheworld.com/WEB06_AAC.aac",
+        "https://28973.live.streamtheworld.com/WEB06_AAC.aac"
       ]
     },
     "languages": [
@@ -6050,20 +6063,6 @@
     "sources": {
       "streams": [
         "https://nlpo.stream.vip/zonws/mp3-192/nlpo"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LfilrQZuC88fjH",
-    "name": "Radio Zuyd",
-    "sources": {
-      "streams": [
-        "https://cc6.beheerstream.com/proxy/radiozuyd?mp=/stream"
       ]
     },
     "languages": [
@@ -6161,6 +6160,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "YcpPFZkwxrPcF0",
+    "name": "Rara Radio",
+    "sources": {
+      "streams": [
+        "https://58c04fb1d143f.streamlock.net/rararadio/rararadio/chunklist_w697961126.m3u8",
+        "https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0B0OwLC2ON6Ljs",
     "name": "RaZO Amsterdam",
     "sources": {
@@ -6223,6 +6238,20 @@
     "sources": {
       "streams": [
         "https://stream01.sthhost.nl:8072/live"
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lQXmQmVpKRThHK",
+    "name": "Regio FM",
+    "sources": {
+      "streams": [
+        "https://audiostreamen.nl:8030/stream"
       ]
     },
     "languages": [
@@ -6366,8 +6395,8 @@
     "name": "RoundandSound Radio",
     "sources": {
       "streams": [
-        "https://stream.roundandsound.nl/1",
-        "https://stream.roundandsound.nl/"
+        "https://stream.roundandsound.nl/",
+        "https://stream.roundandsound.nl/1"
       ]
     },
     "languages": [
@@ -6395,8 +6424,8 @@
     "name": "RTV Connect",
     "sources": {
       "streams": [
-        "https://stream.rtvconnect.nl/radio/8000/ffm-320-mp3",
-        "https://nlpo.stream.vip/connectfm/mp3-192/nlpo.stream.vip"
+        "https://nlpo.stream.vip/connectfm/mp3-192/nlpo.stream.vip",
+        "https://stream.rtvconnect.nl/radio/8000/ffm-320-mp3"
       ]
     },
     "languages": [
@@ -6564,8 +6593,8 @@
     "name": "Samen1",
     "sources": {
       "streams": [
-        "https://server-67.stream-server.nl:18752/stream",
-        "https://server-67.stream-server.nl:8752/stream"
+        "https://server-67.stream-server.nl:8752/stream",
+        "https://server-67.stream-server.nl:18752/stream"
       ]
     },
     "languages": [
@@ -6664,8 +6693,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIO.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac",
-        "https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128"
+        "https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac"
       ]
     },
     "languages": [
@@ -6795,8 +6824,8 @@
     "name": "SLAM!",
     "sources": {
       "streams": [
-        "https://stream.slam.nl/slam",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SLAM_MP3_SC",
+        "https://stream.slam.nl/slam",
         "https://streaming.slam.nl/slam_aac"
       ]
     },
@@ -6900,8 +6929,8 @@
     "name": "SLAM! Non Stop",
     "sources": {
       "streams": [
-        "https://stream.radiocorp.nl/web10_mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WEB10_MP3_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WEB10_MP3_SC",
+        "https://stream.radiocorp.nl/web10_mp3"
       ]
     },
     "languages": [
@@ -6987,9 +7016,9 @@
     "name": "Soul Radio",
     "sources": {
       "streams": [
-        "https://22723.live.streamtheworld.com/SOULRADIOAAC_SC",
+        "https://25233.live.streamtheworld.com/SOULRADIOAAC_SC",
         "https://listen.soulradio.com/SOULRADIOAAC.aac",
-        "https://22323.live.streamtheworld.com/SOULRADIOAAC_SC"
+        "https://25243.live.streamtheworld.com/SOULRADIOAAC_SC"
       ]
     },
     "languages": [
@@ -7022,20 +7051,6 @@
     },
     "languages": [
       "eng",
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "DVuhjyRbPumUTY",
-    "name": "Station AMG",
-    "sources": {
-      "streams": [
-        "https://stream.rcast.net/71079"
-      ]
-    },
-    "languages": [
       "nld"
     ],
     "country": "nl",
@@ -7103,20 +7118,6 @@
     "sources": {
       "streams": [
         "https://stream.it-facilities.be:9006/stream;"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AM9iaEtlqR8u3b",
-    "name": "Studio Music Station",
-    "sources": {
-      "streams": [
-        "https://stream.studiomusicstation.nl/radio/8010/radio.mp3"
       ]
     },
     "languages": [
@@ -7200,9 +7201,9 @@
     "name": "Team FM",
     "sources": {
       "streams": [
-        "https://audiostreamen.nl/twente",
-        "https://audiostreamen.nl/gelderland",
-        "https://audiostreamen.nl/drenthe"
+        "https://audiostreamen.nl/drenthe",
+        "https://audiostreamen.nl/friesland",
+        "https://audiostreamen.nl/gelderland"
       ]
     },
     "languages": [

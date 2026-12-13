@@ -259,8 +259,8 @@
     "name": "Kontakt Radio",
     "sources": {
       "streams": [
-        "https://s1.mojstream.eu:8114/;",
-        "https://mojstream.eu:8114/kontaktradio"
+        "https://mojstream.eu:8114/kontaktradio",
+        "https://s1.mojstream.eu:8114/;"
       ]
     },
     "languages": [
@@ -334,20 +334,6 @@
     "sources": {
       "streams": [
         "https://securestream.pakaoradio.net/live"
-      ]
-    },
-    "languages": [
-      "bos"
-    ],
-    "country": "ba",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lbKAdt1AKxHCNQ",
-    "name": "POP FM 97.6",
-    "sources": {
-      "streams": [
-        "https://solid1.streamupsolutions.com/proxy/bnwmfvnq/POPFM"
       ]
     },
     "languages": [
@@ -1156,6 +1142,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "D6Q5HKSS9vD6fp",
+    "name": "Radio Trebinje",
+    "sources": {
+      "streams": [
+        "https://radio.dukahosting.com:7002/;"
+      ]
+    },
+    "languages": [
+      "srp"
+    ],
+    "country": "ba",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qgDGXxEJLudjnJ",
     "name": "Radio Tuzla",
     "sources": {
@@ -1174,8 +1174,8 @@
     "name": "Radio USK",
     "sources": {
       "streams": [
-        "https://radiousk.radioca.st/stream",
-        "https://webtvstream.bhtelecom.ba/radio_usk.m3u8"
+        "https://webtvstream.bhtelecom.ba/radio_usk.m3u8",
+        "https://radiousk.radioca.st/stream"
       ]
     },
     "languages": [

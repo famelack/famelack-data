@@ -183,34 +183,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6F7hfkROY0UxwA",
-    "name": "Onda Digital Radio",
-    "sources": {
-      "streams": [
-        "https://conectperu.com/8354/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AsKnFVjEaMFq5W",
-    "name": "Pachamama Radio",
-    "sources": {
-      "streams": [
-        "https://servidor14-2.brlogic.com:8744/live"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0Hhr8G38h9qVpw",
     "name": "Panamericana Latino Refrescante",
     "sources": {
@@ -352,20 +324,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "0JQ1GsyxJi7Lmo",
-    "name": "Radio Agricultura",
-    "sources": {
-      "streams": [
-        "https://envivo.top:8443/agricultura"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "cn0iuYmBIicznu",
     "name": "Radio Alegría",
     "sources": {
@@ -469,20 +427,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/hf2gsfm1mp8uv"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "g7GHtsWgYqSESM",
-    "name": "Radio Bambamarca",
-    "sources": {
-      "streams": [
-        "https://envivo.top:8443/lider"
       ]
     },
     "languages": [
@@ -738,21 +682,6 @@
     "sources": {
       "streams": [
         "https://conectperu.com:7003/stream"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Bw5g0XABdeTeHl",
-    "name": "Radio Doble Nueve Heritage",
-    "sources": {
-      "streams": [
-        "https://conectperu.com:7002/stream"
       ]
     },
     "languages": [
@@ -1084,8 +1013,8 @@
     "sources": {
       "streams": [
         "https://cloud9.ldwebstudios.net:7000/;",
-        "https://cloud9.ldwebstudios.net:7000/stream",
-        "https://cloud9.ldwebstudios.net:7000/listen.pls/"
+        "https://cloud9.ldwebstudios.net:7000/listen.pls/",
+        "https://cloud9.ldwebstudios.net:7000/stream"
       ]
     },
     "languages": [
@@ -1222,20 +1151,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FGSjb16xMFQrhd",
-    "name": "Radio La Norteña",
-    "sources": {
-      "streams": [
-        "https://radio.livestreamingmundial.com:7060/live"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Tv93Rt4M56nOOz",
     "name": "Radio La Noventera",
     "sources": {
@@ -1269,20 +1184,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/8dppgdapxneuv"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Gsf417pzH8JKqT",
-    "name": "Radio La Soberana",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/3vw67zg1duquv"
       ]
     },
     "languages": [
@@ -1466,8 +1367,8 @@
     "name": "Radio MegaMix",
     "sources": {
       "streams": [
-        "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951",
         "https://mdstrm.com/audio/5fada56fe4e09508207a7951/icecast.audio",
+        "https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951",
         "https://mdstrm.com/audio/5fada56fe4e09508207a7951/live.m3u8"
       ]
     },
@@ -1539,6 +1440,20 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/y79be89qxrhvv"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qDcVqdsIlfuGCm",
+    "name": "Radio Nacional del Perú",
+    "sources": {
+      "streams": [
+        "https://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8"
       ]
     },
     "languages": [
@@ -1661,6 +1576,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "8Flu7v9zGs64GD",
+    "name": "Radio Ovación",
+    "sources": {
+      "streams": [
+        "https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZzWwDkaq75alAs",
     "name": "Radio Oxígeno 102.1 FM",
     "sources": {
@@ -1689,11 +1618,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TYSt1L9zSkp687",
-    "name": "Radio Poder Inka 92.1 FM",
+    "nanoid": "KsCKOBdxknmSl5",
+    "name": "Radio Pirata 103.3 FM",
     "sources": {
       "streams": [
-        "https://radio.livestreamingmundial.com:7094/live"
+        "https://s2.free-shoutcast.com/stream/18090"
       ]
     },
     "languages": [
@@ -1806,6 +1735,20 @@
     "sources": {
       "streams": [
         "https://conectperu.com:7020/stream"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C1zDhur3xvjaTd",
+    "name": "Radio Santa Rosa",
+    "sources": {
+      "streams": [
+        "https://securestream.conectarhosting.com:8136/live"
       ]
     },
     "languages": [
@@ -2144,8 +2087,8 @@
     "name": "RPP Mundial",
     "sources": {
       "streams": [
-        "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a",
-        "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a"
+        "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a",
+        "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a"
       ]
     },
     "languages": [

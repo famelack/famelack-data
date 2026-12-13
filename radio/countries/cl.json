@@ -104,8 +104,8 @@
     "name": "BlueRadio",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/udk5orfzet5vv",
-        "https://stream-175.zeno.fm/udk5orfzet5vv"
+        "https://stream-175.zeno.fm/udk5orfzet5vv",
+        "https://stream.zeno.fm/udk5orfzet5vv"
       ]
     },
     "languages": [
@@ -401,9 +401,9 @@
     "name": "Distorsión FM",
     "sources": {
       "streams": [
-        "https://radioemisoras.cl/distorsion.mp3",
+        "https://radioemisoras.cl/distorsion.flac",
         "https://tunein.radiomaniacos.cl/distorsion.mp3",
-        "https://radioemisoras.cl/distorsion.flac"
+        "https://radioemisoras.cl/distorsion.mp3"
       ]
     },
     "languages": [
@@ -503,9 +503,9 @@
     "name": "FMDOS",
     "sources": {
       "streams": [
-        "https://24373.live.streamtheworld.com/FMDOSAAC_SC",
-        "https://27583.live.streamtheworld.com/FMDOSAAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/FMDOSAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FMDOSAAC_SC",
+        "https://24273.live.streamtheworld.com/FMDOSAAC_SC",
+        "https://26663.live.streamtheworld.com/FMDOSAAC_SC"
       ]
     },
     "languages": [
@@ -618,8 +618,8 @@
     "name": "LOS40",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILE_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILE_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac"
       ]
     },
     "languages": [
@@ -916,9 +916,9 @@
     "name": "Radio Beethoven",
     "sources": {
       "streams": [
+        "https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
         "https://unlimited4-us.dps.live/beethovenfm/aac/icecast.audio",
-        "https://unlimited5-us.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
-        "https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8"
+        "https://unlimited5-us.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8"
       ]
     },
     "languages": [
@@ -933,8 +933,8 @@
     "sources": {
       "streams": [
         "https://unlimited3-cl.dps.live/biobiopuertomontt/mp3/icecast.audio",
-        "https://unlimited3-cl.dps.live/biobiotemuco/aac/icecast.audio",
-        "https://unlimited3-cl.dps.live/biobiosantiago/mp3/icecast.audio"
+        "https://unlimited3-cl.dps.live/biobiosantiago/mp3/icecast.audio",
+        "https://unlimited3-cl.dps.live/biobiotemuco/aac/icecast.audio"
       ]
     },
     "languages": [
@@ -1019,6 +1019,20 @@
     "sources": {
       "streams": [
         "https://streaming.prositel.cl/8374/stream"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7Am5o4Lklo70NG",
+    "name": "Radio Caramelo",
+    "sources": {
+      "streams": [
+        "https://cast.radioservicios.cl:8316/sanvicente"
       ]
     },
     "languages": [
@@ -1116,8 +1130,8 @@
     "name": "Radio Catalina",
     "sources": {
       "streams": [
-        "https://streaming.comunicacioneschile.net/9398/stream",
-        "https://streaming.comunicacioneschile.net/8034/stream"
+        "https://streaming.comunicacioneschile.net/8034/stream",
+        "https://streaming.comunicacioneschile.net/9398/stream"
       ]
     },
     "languages": [
@@ -1225,13 +1239,28 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "68fPq7veUjJZZv",
+    "name": "Radio Colombina",
+    "sources": {
+      "streams": [
+        "https://cast.radioservicios.cl:8314/radio"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "iOB2DJuFyvz6kk",
     "name": "Radio Concierto",
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTO_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTOAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTOAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTOAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTOAAC.aac"
       ]
     },
     "languages": [
@@ -1358,9 +1387,9 @@
     "name": "Radio Dulce",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/dzvavezs85ouv",
         "https://stream.zeno.fm/3yv0enxnp7zuv",
-        "https://stream.zeno.fm/bx6zuwssrnjvv"
+        "https://stream.zeno.fm/bx6zuwssrnjvv",
+        "https://stream.zeno.fm/dzvavezs85ouv"
       ]
     },
     "languages": [
@@ -1566,27 +1595,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GzZ0fPS22yAIy8",
-    "name": "Radio Fortaleza 107.3 FM",
-    "sources": {
-      "streams": [
-        "https://comunikadostreaming.us:10926/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "sxB55sQViUivmM",
     "name": "Radio Futuro",
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTURO_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTUROAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTUROAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTUROAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTUROAAC.aac"
       ]
     },
     "languages": [
@@ -1784,8 +1799,8 @@
     "name": "Radio La Mexicana",
     "sources": {
       "streams": [
-        "https://audio0.tustreaming.cl/7170/casablanca",
-        "https://audio0.tustreaming.cl:7160/aire"
+        "https://audio0.tustreaming.cl:7160/aire",
+        "https://audio0.tustreaming.cl/7170/casablanca"
       ]
     },
     "languages": [
@@ -2415,20 +2430,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TaHnQwePb515M6",
-    "name": "Radio UNAP",
-    "sources": {
-      "streams": [
-        "https://sonic.portalfoxmix.club/8276/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gnFneBmylxVgKg",
     "name": "Radio Universal Malleco",
     "sources": {
@@ -2545,9 +2546,9 @@
     "name": "RadioActiva",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVA_SC",
         "https://stream.zeno.fm/pvs6hqz3crtvv",
-        "https://24493.live.streamtheworld.com/ACTIVA_SC",
-        "https://sdmedia.radioactiva.cl/radioactiva/2023/3/19/activa_lajauladelmonoradioactiva_20230319_020000_030000.mp3"
+        "https://24423.live.streamtheworld.com/ACTIVA_SC"
       ]
     },
     "languages": [
@@ -2587,27 +2588,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DEmZxE7dVETSmz",
-    "name": "Ritoque FM",
-    "sources": {
-      "streams": [
-        "https://archi-us.digitalproserver.com/ritoquefm_aac"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "MBF18WeYPVt8sS",
     "name": "Rock & Pop",
     "sources": {
       "streams": [
-        "https://24453.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_AND_POPAAC_SC",
-        "https://27343.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
+        "https://26593.live.streamtheworld.com/ROCK_AND_POPAAC_SC",
+        "https://26653.live.streamtheworld.com/ROCK_AND_POPAAC_SC"
       ]
     },
     "languages": [
@@ -2745,26 +2732,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vMv6GQ3DuZhTaX",
-    "name": "UFRO Radio",
-    "sources": {
-      "streams": [
-        "https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5vWqnbEYKXjd7z",
     "name": "Vilas Radio",
     "sources": {
       "streams": [
-        "https://sonic.streamingchilenos.com/8072/stream",
-        "https://sonic.portalfoxmix.club/8042/stream"
+        "https://sonic.portalfoxmix.club/8042/stream",
+        "https://sonic.streamingchilenos.com/8072/stream"
       ]
     },
     "languages": [

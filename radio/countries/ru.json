@@ -484,20 +484,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "LXp7UVZXMrWP8z",
-    "name": "BadBeatRadio",
-    "sources": {
-      "streams": [
-        "https://misato.ru-hoster.com:8061/badbeatradio"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0jSiTy6o95oidQ",
     "name": "Bananastreet",
     "sources": {
@@ -530,8 +516,8 @@
     "name": "Best Deep FM",
     "sources": {
       "streams": [
-        "https://myradio24.org/5129_320",
-        "https://myradio24.org/5129"
+        "https://myradio24.org/5129",
+        "https://myradio24.org/5129_320"
       ]
     },
     "languages": [
@@ -699,7 +685,7 @@
   },
   {
     "nanoid": "sXTJQ9UGPie5ym",
-    "name": "Capital FM 105.3",
+    "name": "Capital FM",
     "sources": {
       "streams": [
         "https://icecast-vgtrk.cdnvideo.ru/capitalfmmp3"
@@ -745,9 +731,9 @@
     "name": "Cassiopeia Station (Наука)",
     "sources": {
       "streams": [
-        "https://stream.cassiopeia-station.ru:5125/stream",
+        "https://stream.cassiopeia-station.ru:1095/stream",
         "https://stream.cassiopeia-station.ru:1240/stream",
-        "https://stream.cassiopeia-station.ru:1095/stream"
+        "https://stream.cassiopeia-station.ru:5125/stream"
       ]
     },
     "languages": [
@@ -1922,22 +1908,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6wfxL9krwIyuK4",
-    "name": "DNB FM",
-    "sources": {
-      "streams": [
-        "https://air.dnbfm.ru/listen/player/qplay",
-        "https://air.dnbfm.ru/listen/player/play"
-      ]
-    },
-    "languages": [
-      "eng",
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "o5UbjI5GCVAX9F",
     "name": "Dorognoe Radio - Chelyabinsk 102.4 FM",
     "sources": {
@@ -2376,21 +2346,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DOHGRSNPhi709L",
-    "name": "Grand FM",
-    "sources": {
-      "streams": [
-        "https://grandfm.ru:8000/radio",
-        "https://grandfm.ru:8005/radio"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lfWRk89QCpVaVy",
     "name": "GRELLA Radio",
     "sources": {
@@ -2439,20 +2394,6 @@
     "sources": {
       "streams": [
         "https://hls-01-gpm.hostingradio.ru/humorfm495/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "VR9xxu1UL5MhZr",
-    "name": "InVoice Media",
-    "sources": {
-      "streams": [
-        "https://listen.myrh.ru/id079040"
       ]
     },
     "languages": [
@@ -2566,20 +2507,6 @@
     "sources": {
       "streams": [
         "https://srv.kanitelfm.ru:8002/stream"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tjwJfjwAXznaHn",
-    "name": "Kids Hits",
-    "sources": {
-      "streams": [
-        "https://myradio24.org/kidshits"
       ]
     },
     "languages": [
@@ -2722,7 +2649,22 @@
     "sources": {
       "streams": [
         "https://radio.promedia.ru/love-simf",
-        "https://control1.craftradio.ru:8000/195_0bf80e58"
+        "https://control1.craftradio.ru:8000/195_0bf80e58",
+        "https://stream2.n340.com/12_love_64_reg_44"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JbQvDSp3zrsdLv",
+    "name": "Love Radio Power",
+    "sources": {
+      "streams": [
+        "https://stream2.n340.com/15_power_24"
       ]
     },
     "languages": [
@@ -2792,8 +2734,8 @@
     "name": "Metaradio",
     "sources": {
       "streams": [
-        "https://s2.metaradio.ru/mradio.rbi1",
-        "https://s2.metaradio.ru/mradio.aacp"
+        "https://s2.metaradio.ru/mradio.aacp",
+        "https://s2.metaradio.ru/mradio.rbi1"
       ]
     },
     "languages": [
@@ -3483,6 +3425,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sXKilSJ3IZXeom",
+    "name": "Radio Dacha",
+    "sources": {
+      "streams": [
+        "https://stream2.n340.com/12_dacha_28_reg_316",
+        "https://stream2.n340.com/12_dacha_64_reg_1093"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zWCkz6GqajRF3h",
     "name": "Radio Deluxe",
     "sources": {
@@ -3585,8 +3542,8 @@
     "name": "Radio Gameplay",
     "sources": {
       "streams": [
-        "https://c22.radioboss.fm:18144/GamePlay",
-        "https://c22.radioboss.fm:8144/GamePlay"
+        "https://c22.radioboss.fm:8144/GamePlay",
+        "https://c22.radioboss.fm:18144/GamePlay"
       ]
     },
     "languages": [
@@ -3601,6 +3558,20 @@
     "sources": {
       "streams": [
         "https://nashe1.hostingradio.ru:80/jazz-128.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4D46vjTP6YS1wX",
+    "name": "Radio Jazz Smooth",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/sjstream.mp3"
       ]
     },
     "languages": [
@@ -4029,8 +4000,8 @@
     "sources": {
       "streams": [
         "https://montecarlo.hostingradio.ru/montecarlo96.aacp",
-        "https://montecarlo.hostingradio.ru/montecarlo128.mp3",
-        "https://radio.mediacdn.ru/shanson_omsk.mp3"
+        "https://radio.mediacdn.ru/shanson_omsk.mp3",
+        "https://montecarlo.hostingradio.ru/montecarlo128.mp3"
       ]
     },
     "languages": [
@@ -4160,20 +4131,6 @@
     "sources": {
       "streams": [
         "https://online-1.gkvr.ru:8000/mc_rnd_64.aac"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "a5Zfs4JXb4avT4",
-    "name": "Radio Monte Carlo 107.5 FM",
-    "sources": {
-      "streams": [
-        "https://broadcast.osetiafm.ru/mc.mp3"
       ]
     },
     "languages": [
@@ -4400,8 +4357,8 @@
     "sources": {
       "streams": [
         "https://air.unmixed.ru/record320",
-        "https://radio-srv1.11one.ru/record192k.mp3",
-        "https://radiorecord.hostingradio.ru/rr_main96.aacp"
+        "https://radio-srv1.11one.ru/rec64k",
+        "https://radio-srv1.11one.ru/record192k.mp3"
       ]
     },
     "languages": [
@@ -4612,8 +4569,8 @@
     "name": "Radio Record - Dancecore",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/dc96.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-dc/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-dc/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/dc96.aacp"
       ]
     },
     "languages": [
@@ -4655,8 +4612,8 @@
     "name": "Radio Record - Dream Dance",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/dream96.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-dream/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-dream/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/dream96.aacp"
       ]
     },
     "languages": [
@@ -5177,8 +5134,8 @@
     "name": "Radio Record - Нафталин FM",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/naft96.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-naft/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-naft/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/naft96.aacp"
       ]
     },
     "languages": [
@@ -5357,20 +5314,6 @@
       "rus",
       "tur",
       "ukr"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "p0qzWZoXtcDzU0",
-    "name": "Radio Ulitka",
-    "sources": {
-      "streams": [
-        "https://radioulitka.ru/mount"
-      ]
-    },
-    "languages": [
-      "rus"
     ],
     "country": "ru",
     "isGeoBlocked": false
@@ -5603,8 +5546,8 @@
     "name": "Record Russian Gold",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/russiangold96.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-russiangold/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-russiangold/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/russiangold96.aacp"
       ]
     },
     "languages": [
@@ -5674,8 +5617,8 @@
     "name": "Record Technopop",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/technopop96.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-technopop/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-technopop/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/technopop96.aacp"
       ]
     },
     "languages": [
@@ -5966,11 +5909,82 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "YBqyKfA7De1rCg",
+    "name": "Rock Arsenal",
+    "sources": {
+      "streams": [
+        "https://online.rockarsenal.ru/rockarsenal",
+        "https://online.rockarsenal.ru/rockwotalk"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GAZneWDHaRdITM",
     "name": "Rock Arsenal 104.5 FM",
     "sources": {
       "streams": [
         "https://online.rockarsenal.ru/rockarsenal_aacplus"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4bkfe2Ioc7TJcm",
+    "name": "Rock FM 00s",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/rock00.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CyDP2TYLLxDkZ9",
+    "name": "Rock FM 70s",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/rock70.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D0a5Z05bXfEPzx",
+    "name": "Rock FM 80s",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/rock80.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZPozulP88TiJBM",
+    "name": "Rock FM 90s",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/rock90.mp3"
       ]
     },
     "languages": [
@@ -5987,6 +6001,34 @@
         "https://nashe.streamr.ru/rock-128.mp3",
         "https://nashe1.hostingradio.ru:80/rock-128.mp3",
         "https://nashe1.hostingradio.ru/rock-128.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bybsSV4kYeU0xy",
+    "name": "Rock FM Heavy",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/metal.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rtjKSOWEuPYZD9",
+    "name": "Rock FM Progressive",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/prog.mp3"
       ]
     },
     "languages": [
@@ -6408,12 +6450,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "t1wPjCErTMUlbl",
+    "name": "Synth Radio",
+    "sources": {
+      "streams": [
+        "https://live.synth-radio.ru/live192"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "RxoE1himJifgbC",
     "name": "SynthWay Radio",
     "sources": {
       "streams": [
-        "https://ac.synthway.com/listen/radio/radio_256.mp3",
-        "https://ac.synthway.com/listen/radio/radio_192.mp3"
+        "https://ac.synthway.com/listen/radio/radio_192.mp3",
+        "https://ac.synthway.com/listen/radio/radio_256.mp3"
       ]
     },
     "languages": [
@@ -6484,8 +6540,8 @@
     "name": "TrueColors Radio",
     "sources": {
       "streams": [
-        "https://myradio24.org/45329",
-        "https://listen7.myradio24.com/45329"
+        "https://listen7.myradio24.com/45329",
+        "https://myradio24.org/45329"
       ]
     },
     "languages": [
@@ -6543,24 +6599,6 @@
       ]
     },
     "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2DPwUKgcQZGvqv",
-    "name": "Wave Anime Radio",
-    "sources": {
-      "streams": [
-        "https://channel_2.waveani.fun/stream",
-        "https://channel_3.waveani.fun/stream",
-        "https://channel_1.waveani.fun/stream"
-      ]
-    },
-    "languages": [
-      "eng",
-      "jpn",
       "rus"
     ],
     "country": "ru",
@@ -6963,23 +7001,9 @@
     "name": "Вести FM",
     "sources": {
       "streams": [
-        "https://icecast-vgtrk.cdnvideo.ru/vestifm",
         "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_64kbps",
+        "https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps",
         "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_64kbps"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "TpSnzki5dqNSQH",
-    "name": "Вести ФМ Киров 105.3 FM",
-    "sources": {
-      "streams": [
-        "https://cast-vestifm.gtrk-vyatka.ru/"
       ]
     },
     "languages": [
@@ -7087,20 +7111,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "SoGXc0uyCksqbr",
-    "name": "Вокалоид Радио",
-    "sources": {
-      "streams": [
-        "https://aska.ru-hoster.com:8093/mikuparu"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZD10ReqEs8d3Aq",
     "name": "Волна FM",
     "sources": {
@@ -7120,7 +7130,8 @@
     "sources": {
       "streams": [
         "https://air2.volna.top/VostokFM-MSK",
-        "https://ru3.amgradio.ru/RuWave48"
+        "https://ru3.amgradio.ru/RuWave48",
+        "https://stream2.n340.com:8443/18_vostok_64_reg_1"
       ]
     },
     "languages": [
@@ -7205,8 +7216,8 @@
     "sources": {
       "streams": [
         "https://media.govoritmoskva.ru:8880/ru32.mp3",
-        "https://media.govoritmoskva.ru:8880/rufm_m.mp3",
-        "https://media.govoritmoskva.ru:8880/ru64.mp3"
+        "https://media.govoritmoskva.ru:8880/ru64.mp3",
+        "https://media.govoritmoskva.ru:8880/rufm_m.mp3"
       ]
     },
     "languages": [
@@ -7364,8 +7375,8 @@
     "name": "Динамит FM",
     "sources": {
       "streams": [
-        "https://s.fmplay.ru/abc3ba94",
-        "https://myradio24.org/76923"
+        "https://myradio24.org/76923",
+        "https://s.fmplay.ru/abc3ba94"
       ]
     },
     "languages": [
@@ -7407,8 +7418,8 @@
     "name": "Европа Плюс",
     "sources": {
       "streams": [
-        "https://ep128server.streamr.ru:8030/ep128",
-        "https://ep256.hostingradio.ru:8052/europaplus256.mp3",
+        "https://ep128.hostingradio.ru:8030/ep128",
+        "https://ep128.streamr.ru/",
         "https://hls-02-europaplus.emgsound.ru/11/playlist.m3u8"
       ]
     },
@@ -7479,8 +7490,8 @@
     "name": "Европа Плюс - Top 40",
     "sources": {
       "streams": [
-        "https://eptop128server.streamr.ru:8033/eptop128",
-        "https://eptop128.streamr.ru/"
+        "https://eptop128.streamr.ru/",
+        "https://eptop128server.streamr.ru:8033/eptop128"
       ]
     },
     "languages": [
@@ -7523,20 +7534,6 @@
     "sources": {
       "streams": [
         "https://emgregion.hostingradio.ru:8064/vladivostok.europaplus.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jb6uTSrNLVXvYw",
-    "name": "Европа Плюс Владикавказ 102.0 FM",
-    "sources": {
-      "streams": [
-        "https://broadcast.osetiafm.ru/europa.mp3"
       ]
     },
     "languages": [
@@ -7747,20 +7744,6 @@
     "sources": {
       "streams": [
         "https://hls-01-regions.emgsound.ru/11_ufa/96/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "p5VRzXnofQFJY4",
-    "name": "Европа Плюс Хабаровск 105.6 FM",
-    "sources": {
-      "streams": [
-        "https://emgregion.hostingradio.ru:8064/habarovsk.europaplus.mp3"
       ]
     },
     "languages": [
@@ -8054,8 +8037,8 @@
     "name": "Кекс FM",
     "sources": {
       "streams": [
-        "https://emg02.hostingradio.ru/keksfm64.aac",
-        "https://dorognoe.hostingradio.ru/keksfm64.aac"
+        "https://dorognoe.hostingradio.ru/keksfm64.aac",
+        "https://emg02.hostingradio.ru/keksfm64.aac"
       ]
     },
     "languages": [
@@ -8445,6 +8428,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "S9n6w1iLpVpTOv",
+    "name": "Модное Радио 95.2 FM",
+    "sources": {
+      "streams": [
+        "https://cast.modnoeradio.ru/mp320r"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "RewtyO8EC69nBD",
     "name": "Мои Музыкальные Острова",
     "sources": {
@@ -8491,8 +8488,8 @@
     "name": "Наше 2.0",
     "sources": {
       "streams": [
-        "https://nashe1.hostingradio.ru:18000/nashe20-128.mp3",
-        "https://nashe.streamr.ru/nashe20-128.mp3"
+        "https://nashe.streamr.ru/nashe20-128.mp3",
+        "https://nashe1.hostingradio.ru:18000/nashe20-128.mp3"
       ]
     },
     "languages": [
@@ -8676,8 +8673,8 @@
     "name": "Новое Радио",
     "sources": {
       "streams": [
-        "https://stream.newradio.ru/moscow.novoe.aacp",
-        "https://online-1.gkvr.ru:8000/novoe_kra_64onair.aac"
+        "https://online-1.gkvr.ru:8000/novoe_kra_64onair.aac",
+        "https://stream.newradio.ru/moscow.novoe.aacp"
       ]
     },
     "languages": [
@@ -8692,20 +8689,6 @@
     "sources": {
       "streams": [
         "https://online2.gkvr.ru:8000/novoe_nsb_64.aac"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bZqgJsVHyCSX3Y",
-    "name": "Новое Радио 89.3 FM",
-    "sources": {
-      "streams": [
-        "https://emgregion.hostingradio.ru:8064/krasnodar.novoe.mp3"
       ]
     },
     "languages": [
@@ -8855,6 +8838,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9zfnRGXMwrKM4k",
+    "name": "Первое Спортивное Радио",
+    "sources": {
+      "streams": [
+        "https://stream2.n340.com/20_sport_64_reg_1"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dpgccFQjcNTd2U",
     "name": "Пикник Радио",
     "sources": {
@@ -8958,8 +8955,8 @@
     "sources": {
       "streams": [
         "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
-        "https://radio7server.streamr.ru:8040/radio7256.mp3",
-        "https://hls-01-radio7.emgsound.ru/13/128/playlist.m3u8"
+        "https://hls-01-radio7.emgsound.ru/13/128/playlist.m3u8",
+        "https://radio7server.streamr.ru:8040/radio7256.mp3"
       ]
     },
     "languages": [
@@ -9071,8 +9068,8 @@
     "name": "Радио 1000 Хитов",
     "sources": {
       "streams": [
-        "https://stream.1000hit.ru:8000/stream320",
-        "https://stream.1000hit.ru:8000/stream128"
+        "https://stream.1000hit.ru:8000/stream128",
+        "https://stream.1000hit.ru:8000/stream320"
       ]
     },
     "languages": [
@@ -9088,7 +9085,7 @@
       "streams": [
         "https://dfm-basshouse.hostingradio.ru/basshouse96.aacp",
         "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp",
-        "https://dfm.hostingradio.ru/dfm128.mp3"
+        "https://dfm.hostingradio.ru/dfm96.aacp"
       ]
     },
     "languages": [
@@ -9103,6 +9100,48 @@
     "sources": {
       "streams": [
         "https://stream.pcradio.ru/Guf-hi"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LmyKq5XfsGyikn",
+    "name": "Радио JAZZ - Instrumental",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/ijstream.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ia0p243SqWxalJ",
+    "name": "Радио Jazz - Legends",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/jlstream.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SP73FQaEQ6Ij9h",
+    "name": "Радио Jazz - Vocals",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/jvstream.mp3"
       ]
     },
     "languages": [
@@ -9132,8 +9171,8 @@
     "name": "Радио Maximum",
     "sources": {
       "streams": [
-        "https://maximum.hostingradio.ru/maximum128.mp3",
-        "https://maximum.hostingradio.ru/maximum96.aacp"
+        "https://maximum.hostingradio.ru/maximum96.aacp",
+        "https://maximum.hostingradio.ru/maximum128.mp3"
       ]
     },
     "languages": [
@@ -9148,20 +9187,6 @@
     "sources": {
       "streams": [
         "https://webradio.mcm.fm:10443/hit128"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "E7x1pzCzrVxBQ0",
-    "name": "Радио Nostalgie 97.4 FM",
-    "sources": {
-      "streams": [
-        "https://s0.radioheart.ru:8000/NOSTALGIE_SBOR"
       ]
     },
     "languages": [
@@ -9191,8 +9216,8 @@
     "name": "Радио Sputnik",
     "sources": {
       "streams": [
-        "https://icecast-rian.cdnvideo.ru/voicerushi",
-        "https://icecast-rian.cdnvideo.ru/voicerus"
+        "https://icecast-rian.cdnvideo.ru/voicerus",
+        "https://icecast-rian.cdnvideo.ru/voicerushi"
       ]
     },
     "languages": [
@@ -9739,26 +9764,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "qlV6cSc6yBE7mp",
-    "name": "Радио Гордость 98.7 FM",
-    "sources": {
-      "streams": [
-        "https://s0.radioheart.ru:8000/rgfm"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "7naykeSUv9BbBw",
     "name": "Радио Грозный",
     "sources": {
       "streams": [
-        "https://e10-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8",
-        "https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8"
+        "https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8",
+        "https://e10-ll.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8"
       ]
     },
     "languages": [
@@ -10124,8 +10135,8 @@
     "name": "Радио ЗВЕЗДА",
     "sources": {
       "streams": [
-        "https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128",
-        "https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128"
+        "https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128",
+        "https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128"
       ]
     },
     "languages": [
@@ -10139,8 +10150,8 @@
     "name": "Радио Звезда 95.6 FM",
     "sources": {
       "streams": [
-        "https://radio.mediacdn.ru/radio/zvezda/zvezda_96",
-        "https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128"
+        "https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128",
+        "https://radio.mediacdn.ru/radio/zvezda/zvezda_96"
       ]
     },
     "languages": [
@@ -10618,7 +10629,6 @@
     "name": "Радио Маяк",
     "sources": {
       "streams": [
-        "https://icecast-vgtrk.cdnvideo.ru/mayakfm",
         "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps"
       ]
     },
@@ -10633,7 +10643,8 @@
     "name": "Радио Мелодия",
     "sources": {
       "streams": [
-        "https://stream.salyutfm.ru:4020/stream"
+        "https://stream64.melodiafm.spb.ru:8000/melodia64",
+        "https://stream128.melodiafm.spb.ru:8000/melodia128"
       ]
     },
     "languages": [
@@ -10677,20 +10688,6 @@
     "sources": {
       "streams": [
         "https://geshou.s02.radio-tochka.com:5005/stream"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BZNcBuetkdqh7s",
-    "name": "Радио Мухомор",
-    "sources": {
-      "streams": [
-        "https://listen7.myradio24.com/muhomor"
       ]
     },
     "languages": [
@@ -10770,20 +10767,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Jx72tFEzUvl837",
-    "name": "Радио Неизвестный Гений",
-    "sources": {
-      "streams": [
-        "https://radioice.neizvestniy-geniy.ru/live256"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gx1b1M9BEoPEgs",
     "name": "Радио Нестандарт",
     "sources": {
@@ -10830,8 +10813,8 @@
     "name": "Радио Новая Жизнь",
     "sources": {
       "streams": [
-        "https://nlradio.stream/hifi",
-        "https://nlradio.net/stream/nlradio-low.aac"
+        "https://nlradio.net/stream/nlradio-low.aac",
+        "https://nlradio.stream/hifi"
       ]
     },
     "languages": [
@@ -10929,9 +10912,9 @@
     "name": "Радио Орфей",
     "sources": {
       "streams": [
-        "https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3",
         "https://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3",
-        "https://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3"
+        "https://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3",
+        "https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3"
       ]
     },
     "languages": [
@@ -11253,8 +11236,8 @@
     "name": "Радио Петербург",
     "sources": {
       "streams": [
-        "https://www.5-tv.ru/radio.mp3",
-        "https://radio.5-tv.ru/radio.mp3"
+        "https://radio.5-tv.ru/radio.mp3",
+        "https://www.5-tv.ru/radio.mp3"
       ]
     },
     "languages": [
@@ -11590,22 +11573,8 @@
     "name": "Радио Родных Дорог",
     "sources": {
       "streams": [
-        "https://stream1.radiord.ru:8000/live128.aac",
-        "https://stream1.radiord.ru:8000/live96.aac"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WLF0cUa93aUI2E",
-    "name": "Радио Родных Дорог 93.0 FM",
-    "sources": {
-      "streams": [
-        "https://s0.radioheart.ru:8000/r93fm"
+        "https://stream1.radiord.ru:8000/live96.aac",
+        "https://stream1.radiord.ru:8000/live128.aac"
       ]
     },
     "languages": [
@@ -12010,20 +11979,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bJOAuOqQRI3STj",
-    "name": "Радио Счастье в облаках",
-    "sources": {
-      "streams": [
-        "https://listen7.myradio24.com/96203"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pWvQaBAoZUf5Fe",
     "name": "Радио Таврия",
     "sources": {
@@ -12333,26 +12288,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QpCrETWrsjtuzd",
-    "name": "Радио Шансон: Романтический шансон",
-    "sources": {
-      "streams": [
-        "https://chanson.hostingradio.ru:8041/chanson-romantic256.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Y7hRK23SVVToaE",
     "name": "Радио ШОК",
     "sources": {
       "streams": [
-        "https://spb.radioshock.ru/radioshock64",
-        "https://spb.radioshock.ru/radioshock"
+        "https://spb.radioshock.ru/radioshock",
+        "https://spb.radioshock.ru/radioshock64"
       ]
     },
     "languages": [
@@ -12480,9 +12421,9 @@
     "name": "Ретро FM",
     "sources": {
       "streams": [
-        "https://retroserver.streamr.ru:8043/retro256.mp3",
+        "https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8",
         "https://retroserver.streamr.ru:8043/retro128",
-        "https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8"
+        "https://retroserver.streamr.ru:8043/retro256.mp3"
       ]
     },
     "languages": [
@@ -12497,8 +12438,8 @@
     "sources": {
       "streams": [
         "https://hls-01-retro-vecherinka.emgsound.ru/20/32/playlist.m3u8",
-        "https://hls-01-retro-vecherinka.emgsound.ru/20/playlist.m3u8",
-        "https://hls-01-retro-vecherinka.emgsound.ru/20/64/playlist.m3u8"
+        "https://hls-01-retro-vecherinka.emgsound.ru/20/64/playlist.m3u8",
+        "https://hls-01-retro-vecherinka.emgsound.ru/20/128/playlist.m3u8"
       ]
     },
     "languages": [
@@ -12514,7 +12455,7 @@
       "streams": [
         "https://retro70.hostingradio.ru:8025/retro70-128.mp3",
         "https://hls-01-retro70.emgsound.ru/1/32/playlist.m3u8",
-        "https://hls-01-retro70.emgsound.ru/1/128/playlist.m3u8"
+        "https://hls-01-retro70.emgsound.ru/1/64/playlist.m3u8"
       ]
     },
     "languages": [
@@ -12696,20 +12637,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fMIqzVn4e7NcM9",
-    "name": "Ретро FM 105.9 FM",
-    "sources": {
-      "streams": [
-        "https://broadcast.osetiafm.ru/retro.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qEM9vd1bcr0M2M",
     "name": "Ретро FM 106.4 FM",
     "sources": {
@@ -12760,7 +12687,7 @@
       "streams": [
         "https://emgspb.hostingradio.ru/retrofmspb128.mp3",
         "https://hls-01-retro.emgsound.ru/12/32/playlist.m3u8",
-        "https://hls-01-retro.emgsound.ru/12/192/playlist.m3u8"
+        "https://hls-01-retro.emgsound.ru/12/64/playlist.m3u8"
       ]
     },
     "languages": [
@@ -12774,9 +12701,9 @@
     "name": "Ретро Хит",
     "sources": {
       "streams": [
+        "https://air.volna.top/Retro",
         "https://retro.amgradio.ru/Retro",
-        "https://retro.volna.top/Retro",
-        "https://air.volna.top/Retro"
+        "https://retro.volna.top/Retro"
       ]
     },
     "languages": [
@@ -12819,6 +12746,20 @@
     "sources": {
       "streams": [
         "https://retroclub.hostingradio.ru/retroclubdbl128.aacp"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sa671ZjzIfb4LK",
+    "name": "Родина FM",
+    "sources": {
+      "streams": [
+        "https://cast.modnoeradio.ru/live"
       ]
     },
     "languages": [
@@ -12913,6 +12854,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Tx1uMfkdynJFzO",
+    "name": "Русский Драйв FM",
+    "sources": {
+      "streams": [
+        "https://rusdriveradio.ru:8000/live_aac64"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "aIBMsxHbZ2QhSU",
     "name": "Русский Рок",
     "sources": {
@@ -12932,7 +12887,8 @@
     "name": "Русский Хит",
     "sources": {
       "streams": [
-        "https://air2.volna.top/RusHit-MSK"
+        "https://air2.volna.top/RusHit-MSK",
+        "https://stream2.n340.com/19_ruhit_24_reg_1"
       ]
     },
     "languages": [
@@ -13056,20 +13012,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "eJJFz2KWvKrK9Y",
-    "name": "Русское Радио 107.9 FM",
-    "sources": {
-      "streams": [
-        "https://broadcast.osetiafm.ru/rr.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "fzNyywatXSkXMw",
     "name": "Русское Радио Rock Fam",
     "sources": {
@@ -13116,8 +13058,8 @@
     "name": "Русское Радио Русский Рок",
     "sources": {
       "streams": [
-        "https://rmg.hostingradio.ru:80/russkijrok96.aacp",
-        "https://icecast01.hostingradio.ru:80/russkijrok96.aacp"
+        "https://icecast01.hostingradio.ru:80/russkijrok96.aacp",
+        "https://rmg.hostingradio.ru:80/russkijrok96.aacp"
       ]
     },
     "languages": [
@@ -13258,34 +13200,6 @@
     "sources": {
       "streams": [
         "https://s01.radio-tochka.com:4995/radio"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Bnm6fciK8WDfiz",
-    "name": "Салют FM: Девяностые",
-    "sources": {
-      "streams": [
-        "https://stream.salyutfm.ru:8100/stream"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Vg8QSQ0N0yY1il",
-    "name": "Салют FM: Рок",
-    "sources": {
-      "streams": [
-        "https://stream.salyutfm.ru:8050/stream"
       ]
     },
     "languages": [
@@ -13495,8 +13409,8 @@
     "name": "Соловьёв FM",
     "sources": {
       "streams": [
-        "https://solovievfm.hostingradio.ru/solovievfm128.aacp",
-        "https://solovievfm.hostingradio.ru/solovievfm32.aacp"
+        "https://solovievfm.hostingradio.ru/solovievfm32.aacp",
+        "https://solovievfm.hostingradio.ru/solovievfm128.aacp"
       ]
     },
     "languages": [
@@ -13590,20 +13504,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6r82lCEPHAcPL8",
-    "name": "Страна FM",
-    "sources": {
-      "streams": [
-        "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/99ee104b38f852cdee1e10c0807eda2c--stranafm--stranafm_hd.sdp--tracks-v1a1--mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Bec5GeiJ5Gyddc",
     "name": "Студия 74",
     "sources": {
@@ -13622,8 +13522,22 @@
     "name": "Супердискотека 90-х",
     "sources": {
       "streams": [
-        "https://radiorecord.hostingradio.ru/sd9096.aacp",
-        "https://hls-01-radiorecord.hostingradio.ru/record-sd90/playlist.m3u8"
+        "https://hls-01-radiorecord.hostingradio.ru/record-sd90/playlist.m3u8",
+        "https://radiorecord.hostingradio.ru/sd9096.aacp"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x09EXeZmT9PnNo",
+    "name": "Такси FM",
+    "sources": {
+      "streams": [
+        "https://stream2.n340.com/13_taxi_28"
       ]
     },
     "languages": [
@@ -13935,8 +13849,8 @@
     "name": "Хорошее Радио",
     "sources": {
       "streams": [
-        "https://hr.amgradio.ru/Horoshee",
-        "https://air7.amgradio.ru/Horoshee"
+        "https://air7.amgradio.ru/Horoshee",
+        "https://hr.amgradio.ru/Horoshee"
       ]
     },
     "languages": [
@@ -14030,21 +13944,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dAA33IWOBg5FA5",
-    "name": "Шансон без цензуры",
-    "sources": {
-      "streams": [
-        "https://chanson.hostingradio.ru:8041/chanson-uncensored256.mp3",
-        "https://chanson.hostingradio.ru:8041/chanson-uncensored128.mp3"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "EB5e8mSdreRfv8",
     "name": "Шансон Плюс",
     "sources": {
@@ -14119,7 +14018,6 @@
     "name": "Эхо",
     "sources": {
       "streams": [
-        "https://noasrv.caster.fm:10034/stream",
         "https://i1.echofm.online:8443/stream"
       ]
     },
@@ -14223,6 +14121,20 @@
     },
     "languages": [
       "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "w1RmtfFvNLhacz",
+    "name": "Яхт-Радио: Старый Маяк",
+    "sources": {
+      "streams": [
+        "https://yacht-radio.lv:1175/stream"
+      ]
+    },
+    "languages": [
       "rus"
     ],
     "country": "ru",

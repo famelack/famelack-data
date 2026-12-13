@@ -429,8 +429,8 @@
     "name": "ČRo Radiožurnál",
     "sources": {
       "streams": [
-        "https://rozhlas.stream/radiozurnal_aac_128.aac",
-        "https://icecast8.play.cz/cro1-128.mp3"
+        "https://icecast8.play.cz/cro1-128.mp3",
+        "https://rozhlas.stream/radiozurnal_aac_128.aac"
       ]
     },
     "languages": [
@@ -557,8 +557,8 @@
     "name": "Dance Radio",
     "sources": {
       "streams": [
-        "https://ice.actve.net/dance-radio320.mp3",
-        "https://ice.actve.net/dance-radio128.mp3"
+        "https://ice.actve.net/dance-radio128.mp3",
+        "https://ice.actve.net/dance-radio320.mp3"
       ]
     },
     "languages": [
@@ -600,9 +600,9 @@
     "name": "Evropa 2",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3",
+        "https://ice.actve.net/fm-evropa2-128",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac",
-        "https://ice.actve.net/fm-evropa2-128"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3"
       ]
     },
     "languages": [
@@ -829,8 +829,8 @@
     "name": "Hitrádio Devadesátka",
     "sources": {
       "streams": [
-        "https://ice2.radia.cz/hit90128.aac",
-        "https://ice.abradio.cz/hit90128.mp3"
+        "https://ice.abradio.cz/hit90128.mp3",
+        "https://ice2.radia.cz/hit90128.aac"
       ]
     },
     "languages": [
@@ -1280,9 +1280,9 @@
     "name": "Radio 1",
     "sources": {
       "streams": [
-        "https://icecast6.play.cz/radio1-128.mp3",
         "https://icecast2.play.cz/radio1-64.mp3",
-        "https://icecast2.play.cz/radio1.mp3"
+        "https://icecast2.play.cz/radio1.mp3",
+        "https://icecast6.play.cz/radio1-128.mp3"
       ]
     },
     "languages": [
@@ -1324,9 +1324,9 @@
     "name": "Rádio Beat",
     "sources": {
       "streams": [
+        "https://icecast1.play.cz/beat64.mp3",
         "https://icecast2.play.cz/beat128aac",
-        "https://icecast2.play.cz/radiobeat128.mp3",
-        "https://icecast1.play.cz/beat64.mp3"
+        "https://icecast2.play.cz/radiobeat128.mp3"
       ]
     },
     "languages": [
@@ -1413,8 +1413,8 @@
     "name": "Radio Čas Rock",
     "sources": {
       "streams": [
-        "https://icecast9.play.cz/casrock192.mp3",
-        "https://icecast6.play.cz/casrock128.mp3"
+        "https://icecast6.play.cz/casrock128.mp3",
+        "https://icecast9.play.cz/casrock192.mp3"
       ]
     },
     "languages": [
@@ -1499,8 +1499,8 @@
     "name": "Radio Farda",
     "sources": {
       "streams": [
-        "https://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21",
         "https://n01.radiojar.com/cp13r2cpn3quv",
+        "https://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21",
         "https://stream.radiojar.com/cp13r2cpn3quv"
       ]
     },
@@ -1609,12 +1609,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "95s9esTqP8uBeV",
+    "name": "Rádio Hvězda",
+    "sources": {
+      "streams": [
+        "https://hls.hvezda.info/session01/128k/s.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "d0fbBj3x6u3ZUk",
     "name": "Rádio Jih",
     "sources": {
       "streams": [
-        "https://icecast6.play.cz/jih32.mp3",
-        "https://icecast6.play.cz/jih128.mp3"
+        "https://icecast6.play.cz/jih128.mp3",
+        "https://icecast6.play.cz/jih32.mp3"
       ]
     },
     "languages": [
@@ -1643,8 +1657,8 @@
     "sources": {
       "streams": [
         "https://icecast1.play.cz/kissdelta128.mp3",
-        "https://icecast8.play.cz/kisshady128.mp3",
-        "https://icecast4.play.cz/kiss128.mp3"
+        "https://icecast4.play.cz/kiss128.mp3",
+        "https://icecast8.play.cz/kisshady128.mp3"
       ]
     },
     "languages": [
@@ -1771,9 +1785,9 @@
     "name": "Radio Prague International",
     "sources": {
       "streams": [
-        "https://rozhlas.stream/radio_prague_int_high.aac",
+        "https://icecast2.play.cz/cro7-128.mp3",
         "https://rozhlas.stream/cro7_mp3_128.mp3",
-        "https://icecast2.play.cz/cro7-128.mp3"
+        "https://rozhlas.stream/radio_prague_int_high.aac"
       ]
     },
     "languages": [
@@ -1849,8 +1863,8 @@
     "name": "Rádio Samson",
     "sources": {
       "streams": [
-        "https://icecast8.play.cz/samsonfm128.mp3",
-        "https://icecast2.play.cz/samsonfm128aac"
+        "https://icecast2.play.cz/samsonfm128aac",
+        "https://icecast8.play.cz/samsonfm128.mp3"
       ]
     },
     "languages": [
@@ -2236,8 +2250,8 @@
     "name": "Крым.Реалии",
     "sources": {
       "streams": [
-        "https://stream.radiojar.com/wm9sntcpn3quv",
-        "https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8"
+        "https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8",
+        "https://stream.radiojar.com/wm9sntcpn3quv"
       ]
     },
     "languages": [
@@ -2252,8 +2266,8 @@
     "name": "Радио Свобода",
     "sources": {
       "streams": [
+        "https://n0c.radiojar.com/hcrb063nn3quv",
         "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
-        "https://n01.radiojar.com/hcrb063nn3quv",
         "https://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04"
       ]
     },

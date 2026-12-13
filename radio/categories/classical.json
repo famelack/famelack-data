@@ -223,8 +223,8 @@
     "name": "1.FM - Otto's Classical",
     "sources": {
       "streams": [
-        "https://strm112.1.fm/classical_mobile_mp3",
-        "https://strm112.1.fm/classical_mobile_aac"
+        "https://strm112.1.fm/classical_mobile_aac",
+        "https://strm112.1.fm/classical_mobile_mp3"
       ]
     },
     "languages": [
@@ -295,9 +295,9 @@
     "name": "5MBS 99.9 FM",
     "sources": {
       "streams": [
-        "https://stream01.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-64-aac",
         "https://stream.sigile.net/5mbs-128-mp3",
-        "https://stream.sigile.net/5mbs-64-aac"
+        "https://stream01.sigile.net/5mbs-128-mp3"
       ]
     },
     "languages": [
@@ -332,20 +332,6 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aXHdk65Y1Kd8Vl",
-    "name": "50 Classic Classical Songs",
-    "sources": {
-      "streams": [
-        "https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
     "isGeoBlocked": false
   },
   {
@@ -540,7 +526,7 @@
       "streams": [
         "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/index.m3u8",
         "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/masterhq.m3u8",
-        "https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/masterhq.m3u8"
+        "https://mediaserviceslive.akamaized.net/hls/live/2038323/classicfmnt/index.m3u8"
       ]
     },
     "languages": [
@@ -822,9 +808,9 @@
     "name": "Antena 2",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8",
+        "https://radiocast.rtp.pt/antena280a.mp3",
         "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena280a.mp3"
+        "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -838,9 +824,9 @@
     "name": "Antena 2 Ópera",
     "sources": {
       "streams": [
+        "https://radiocast.rtp.pt/antena2opera80a.mp3",
         "https://streaming-live.rtp.pt/liveradio/antena2opera80a/chunklist_DVR.m3u8",
-        "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena2opera80a.mp3"
+        "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -855,8 +841,8 @@
     "sources": {
       "streams": [
         "https://ecmanager5.pro-fhi.net:1985/stream",
-        "https://streams.bcs-systems.de/apollo/live/dresden/aac/web",
-        "https://streaming.apolloradio.de/apolloradio_simulcast_192k_mp3"
+        "https://streaming.apolloradio.de/apolloradio_simulcast_192k_mp3",
+        "https://streams.bcs-systems.de/apollo/live/dresden/aac/web"
       ]
     },
     "languages": [
@@ -926,8 +912,8 @@
     "name": "BBC Radio 3",
     "sources": {
       "streams": [
-        "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8",
         "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d96000.norewind.m3u8",
+        "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8",
         "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=320000.norewind.m3u8"
       ]
     },
@@ -1096,7 +1082,8 @@
     "name": "BR-KLASSIK",
     "sources": {
       "streams": [
-        "https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high"
+        "https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high",
+        "https://dispatcher.rndfnk.com/br/brklassik/live/mp3/mid"
       ]
     },
     "languages": [
@@ -1147,20 +1134,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7YGv5SaZKnT0Xt",
-    "name": "Calm Radio - Bach",
-    "sources": {
-      "streams": [
-        "https://streams.calmradio.com:6828/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
     "isGeoBlocked": false
   },
   {
@@ -1464,6 +1437,7 @@
     "name": "Calm Radio - Solo Piano & Guitar",
     "sources": {
       "streams": [
+        "https://streams.calmradio.com:30228/",
         "https://streams.calmradio.com:30228/stream"
       ]
     },
@@ -1620,9 +1594,9 @@
     "name": "CapRadio Music",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KXPR_SC",
         "https://13743.live.streamtheworld.com/KXPR_SC",
-        "https://17633.live.streamtheworld.com/KXPR_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KXPR_SC"
+        "https://18433.live.streamtheworld.com/KXPR_SC"
       ]
     },
     "languages": [
@@ -1636,8 +1610,8 @@
     "name": "Catalunya Música",
     "sources": {
       "streams": [
-        "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8",
-        "https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3"
+        "https://shoutcast.ccma.cat/ccma/catalunyamusicaHD.mp3",
+        "https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8"
       ]
     },
     "languages": [
@@ -1652,7 +1626,7 @@
     "name": "CBC Music Atlantic",
     "sources": {
       "streams": [
-        "https://17813.live.streamtheworld.com/CBH_CBC_SC",
+        "https://26183.live.streamtheworld.com/CBH_CBC_SC",
         "https://26733.live.streamtheworld.com/CBH_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041055/ES_R2AHF/master.m3u8"
       ]
@@ -1668,7 +1642,7 @@
     "name": "CBC Music Central",
     "sources": {
       "streams": [
-        "https://22983.live.streamtheworld.com/CBWFM_CBC_SC",
+        "https://26373.live.streamtheworld.com/CBWFM_CBC_SC",
         "https://27033.live.streamtheworld.com/CBWFM_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/adaptive_192/chunklist_ao.m3u8"
       ]
@@ -1684,7 +1658,7 @@
     "name": "CBC Music Eastern",
     "sources": {
       "streams": [
-        "https://22983.live.streamtheworld.com/CBLFM_CBC_SC",
+        "https://26373.live.streamtheworld.com/CBLFM_CBC_SC",
         "https://27033.live.streamtheworld.com/CBLFM_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041057/ES_R2ETR/master.m3u8"
       ]
@@ -1715,7 +1689,7 @@
     "name": "CBC Music Pacific",
     "sources": {
       "streams": [
-        "https://26183.live.streamtheworld.com/CBUFM_CBC_SC",
+        "https://17813.live.streamtheworld.com/CBUFM_CBC_SC",
         "https://26733.live.streamtheworld.com/CBUFM_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041059/ES_R2PVC/master.m3u8"
       ]
@@ -1788,8 +1762,8 @@
     "name": "Christmas FM Classical & Carols",
     "sources": {
       "streams": [
-        "https://christmasfm.cdnstream1.com/2549_128.mp3",
-        "https://christmasfm.cdnstream1.com/2549_64.aac"
+        "https://christmasfm.cdnstream1.com/2549_64.aac",
+        "https://christmasfm.cdnstream1.com/2549_128.mp3"
       ]
     },
     "languages": [
@@ -1849,8 +1823,8 @@
     "sources": {
       "streams": [
         "https://radio.rtbf.be/c21/aac-128/fl",
-        "https://radios.rtbf.be/classic21-128.mp3",
-        "https://radios.rtbf.be/classic21-64.aac"
+        "https://radios.rtbf.be/classic21-64.aac",
+        "https://radios.rtbf.be/classic21-128.mp3"
       ]
     },
     "languages": [
@@ -2189,8 +2163,8 @@
     "name": "Classical 89.7 (KCNV)",
     "sources": {
       "streams": [
-        "https://14623.live.streamtheworld.com/KCNVFMAAC_SC",
-        "https://17643.live.streamtheworld.com/KCNVFMAAC_SC"
+        "https://17643.live.streamtheworld.com/KCNVFMAAC_SC",
+        "https://18533.live.streamtheworld.com/KCNVFMAAC_SC"
       ]
     },
     "languages": [
@@ -2345,8 +2319,8 @@
     "name": "Classical California - Nuestra Música",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/CC7_S01AAC_96.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/CC6_S01AAC_96.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CC6_S01AAC_96.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CC7_S01AAC_96.aac"
       ]
     },
     "languages": [
@@ -2403,8 +2377,8 @@
     "name": "Classical KDFC",
     "sources": {
       "streams": [
-        "https://18243.live.streamtheworld.com/KDFCFMAAC96_SC",
-        "https://15233.live.streamtheworld.com/KDFCFMAAC96_SC"
+        "https://14923.live.streamtheworld.com/KDFCFMAAC96_SC",
+        "https://18243.live.streamtheworld.com/KDFCFMAAC96_SC"
       ]
     },
     "languages": [
@@ -2461,8 +2435,8 @@
     "name": "Classical KUSC",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP256.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC64.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC64.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP256.mp3"
       ]
     },
     "languages": [
@@ -3478,8 +3452,8 @@
     "sources": {
       "streams": [
         "https://i2.cdn.jetstre.am:8000/sz=RCOLiveWebradio=mp3-192",
-        "https://ice.cr6.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=mp3-192",
-        "https://ice.cr2.streamzilla.xlcdn.com:8000/sz%3DRCOLiveWebradio%3Daac128"
+        "https://ice.cr2.streamzilla.xlcdn.com:8000/sz%3DRCOLiveWebradio%3Daac128",
+        "https://ice.cr6.streamzilla.xlcdn.com:8000/sz=RCOLiveWebradio=mp3-192"
       ]
     },
     "languages": [
@@ -3521,8 +3495,8 @@
     "name": "CPR Classical",
     "sources": {
       "streams": [
-        "https://stream1.cprnetwork.org/2110_256.aac",
         "https://stream1.cprnetwork.org/2110_128.aac",
+        "https://stream1.cprnetwork.org/2110_256.aac",
         "https://stream1.cprnetwork.org/cpr2_aac"
       ]
     },
@@ -3665,8 +3639,8 @@
     "name": "Delmarva Public Media",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WSCLFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WSDLFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WSDLFM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WSCLFM_SC"
       ]
     },
     "languages": [
@@ -3680,9 +3654,9 @@
     "name": "Deutschlandfunk",
     "sources": {
       "streams": [
+        "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3",
         "https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac",
-        "https://st01.sslstream.dlf.de/dlf/01/mid/aac/stream.aac",
-        "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3"
+        "https://st01.sslstream.dlf.de/dlf/01/low/aac/stream.aac"
       ]
     },
     "languages": [
@@ -3725,9 +3699,9 @@
     "name": "DR P2",
     "sources": {
       "streams": [
-        "https://live-icy.gss.dr.dk/A/A04H.mp3",
         "https://live-icy.dr.dk/A/A04L.mp3",
-        "https://live-icy.dr.dk/A/A27L.mp3"
+        "https://live-icy.dr.dk/A/A27L.mp3",
+        "https://live-icy.gslb01.dr.dk/A/A04H.mp3"
       ]
     },
     "languages": [
@@ -4423,8 +4397,8 @@
     "sources": {
       "streams": [
         "https://icecast.radiofrance.fr/fip-hifi.aac",
-        "https://stream.radiofrance.fr/fip/fip.m3u8",
-        "https://stream.radiofrance.fr/fip/fip_hifi.m3u8"
+        "https://stream.radiofrance.fr/fip/fip_hifi.m3u8",
+        "https://stream.radiofrance.fr/fip/fip.m3u8"
       ]
     },
     "languages": [
@@ -4452,9 +4426,9 @@
     "name": "FluxFM neoFM",
     "sources": {
       "streams": [
-        "https://fluxfm.streamabc.net/flx-neofm-mp3-320-1670254",
-        "https://fluxfm.streamabc.net/flx-neofm-mp3-320-1670254?sABC=6nso162o%230%236rpss038nqr8rq96q0145688375p5296%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1794840107",
-        "https://fluxfm.streamabc.net/flx-neofm-mp3-128-5182467"
+        "https://fluxfm.streamabc.net/flx-neofm-aacplus-64-5150487",
+        "https://fluxfm.streamabc.net/flx-neofm-mp3-128-5182467",
+        "https://fluxfm.streamabc.net/flx-neofm-mp3-320-1670254"
       ]
     },
     "languages": [
@@ -4482,8 +4456,8 @@
     "name": "France Musique",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusique-hifi.aac",
+        "https://icecast.radiofrance.fr/francemusique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusique-midfi.mp3"
       ]
     },
@@ -4498,8 +4472,8 @@
     "name": "France Musique - Classique Easy",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueeasyclassique-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
         "https://stream.radiofrance.fr/francemusiqueeasyclassique/francemusiqueeasyclassique.m3u8"
       ]
     },
@@ -4514,8 +4488,8 @@
     "name": "France Musique - Classique Plus",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueclassiqueplus-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueclassiqueplus-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueclassiqueplus-hifi.aac",
         "https://stream.radiofrance.fr/francemusiqueclassiqueplus/francemusiqueclassiqueplus.m3u8"
       ]
     },
@@ -4530,8 +4504,8 @@
     "name": "France Musique - Concerts Radio France",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-hifi.aac",
         "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-midfi.mp3"
       ]
     },
@@ -4576,8 +4550,8 @@
     "name": "France Musique - La Contemporaine",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiquelacontemporaine-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
         "https://stream.radiofrance.fr/francemusiquelacontemporaine/francemusiquelacontemporaine.m3u8"
       ]
     },
@@ -4735,9 +4709,9 @@
     "name": "High Plains Public Radio (KANZ)",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KANZFM_HPPR_SC",
         "https://14843.live.streamtheworld.com/KANZFM_HPPR_SC",
-        "https://26153.live.streamtheworld.com/KANZFM_HPPR_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KANZFM_HPPR_SC"
+        "https://26153.live.streamtheworld.com/KANZFM_HPPR_SC"
       ]
     },
     "languages": [
@@ -4808,9 +4782,9 @@
     "name": "hr2-kultur",
     "sources": {
       "streams": [
+        "https://dispatcher.rndfnk.com/hr/hr2/live/medium",
         "https://dispatcher.rndfnk.com/hr/hr2/live/mp3/high",
-        "https://hlshr2.akamaized.net/hls/live/2016534/hr2/master.m3u8",
-        "https://dispatcher.rndfnk.com/hr/hr2/live/medium"
+        "https://dispatcher.rndfnk.com/hr/hr2/live/mp3/128/stream.mp3"
       ]
     },
     "languages": [
@@ -5189,9 +5163,9 @@
     "name": "JBFM 99.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac",
         "https://26573.live.streamtheworld.com/JBFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac"
       ]
     },
     "languages": [
@@ -5273,9 +5247,9 @@
     "name": "KAWC NPR/BBC News and Information",
     "sources": {
       "streams": [
-        "https://19253.live.streamtheworld.com/KAWCFM_SC",
-        "https://18363.live.streamtheworld.com/KAWCFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCFM_SC",
+        "https://18443.live.streamtheworld.com/KAWCFM_SC",
+        "https://19253.live.streamtheworld.com/KAWCFM_SC"
       ]
     },
     "languages": [
@@ -5289,8 +5263,8 @@
     "name": "KBACH 89.5 FM",
     "sources": {
       "streams": [
-        "https://kbaq.streamguys1.com/kbaq_mp3_128",
-        "https://kbaq.streamguys1.com/kbaq_aac_64"
+        "https://kbaq.streamguys1.com/kbaq_aac_64",
+        "https://kbaq.streamguys1.com/kbaq_mp3_128"
       ]
     },
     "languages": [
@@ -5333,7 +5307,7 @@
     "sources": {
       "streams": [
         "https://16643.live.streamtheworld.com/CC8_S01AAC_96_SC",
-        "https://18193.live.streamtheworld.com/CC8_S01AAC_96_SC"
+        "https://19273.live.streamtheworld.com/CC8_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5347,8 +5321,8 @@
     "name": "KDFC Classical Americana",
     "sources": {
       "streams": [
-        "https://19273.live.streamtheworld.com/CC5_S01AAC_96_SC",
-        "https://16643.live.streamtheworld.com/CC5_S01AAC_96_SC"
+        "https://16643.live.streamtheworld.com/CC5_S01AAC_96_SC",
+        "https://18193.live.streamtheworld.com/CC5_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5362,8 +5336,8 @@
     "name": "KDFC Classical Christmas",
     "sources": {
       "streams": [
-        "https://19273.live.streamtheworld.com/CC2_S01AAC_96_SC",
-        "https://16643.live.streamtheworld.com/CC2_S01AAC_96_SC"
+        "https://16643.live.streamtheworld.com/CC2_S01AAC_96_SC",
+        "https://18193.live.streamtheworld.com/CC2_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5378,7 +5352,7 @@
     "sources": {
       "streams": [
         "https://16643.live.streamtheworld.com/CC9_S01AAC_96_SC",
-        "https://18193.live.streamtheworld.com/CC9_S01AAC_96_SC"
+        "https://19273.live.streamtheworld.com/CC9_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5393,7 +5367,7 @@
     "sources": {
       "streams": [
         "https://16643.live.streamtheworld.com/CC4_S01AAC_96_SC",
-        "https://19273.live.streamtheworld.com/CC4_S01AAC_96_SC"
+        "https://18193.live.streamtheworld.com/CC4_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5407,8 +5381,8 @@
     "name": "KDFC Ultimate Playlist",
     "sources": {
       "streams": [
-        "https://19273.live.streamtheworld.com/CC1_S01AAC_96_SC",
-        "https://18193.live.streamtheworld.com/CC1_S01AAC_96_SC"
+        "https://18193.live.streamtheworld.com/CC1_S01AAC_96_SC",
+        "https://19273.live.streamtheworld.com/CC1_S01AAC_96_SC"
       ]
     },
     "languages": [
@@ -5436,8 +5410,8 @@
     "name": "Klara",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/klara.aac",
-        "https://icecast.vrtcdn.be/klara-high.mp3"
+        "https://icecast.vrtcdn.be/klara-high.mp3",
+        "https://icecast.vrtcdn.be/klara.aac"
       ]
     },
     "languages": [
@@ -5451,8 +5425,8 @@
     "name": "Klara Continuo",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/klaracontinuo.aac",
-        "https://icecast.vrtcdn.be/klaracontinuo-high.mp3"
+        "https://icecast.vrtcdn.be/klaracontinuo-high.mp3",
+        "https://icecast.vrtcdn.be/klaracontinuo.aac"
       ]
     },
     "languages": [
@@ -5504,27 +5478,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DdIHfmJgavGP7C",
-    "name": "Klassik Co",
-    "sources": {
-      "streams": [
-        "https://klassik_co.stream.laut.fm/klassik_co"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "PUNN5mZPwxrWyA",
     "name": "Klassik Radio",
     "sources": {
       "streams": [
+        "https://klassikr.streamabc.net/klr-krdnational-aacplus-64-8291420",
         "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3",
-        "https://stream.klassikradio.de/klassikradio/aac-64/stream.klassikradio.de",
-        "https://klassikr.streamabc.net/klr-krdnational-aacplus-64-8291420"
+        "https://stream.klassikradio.de/klassikradio/aac-64/stream.klassikradio.de"
       ]
     },
     "languages": [
@@ -5553,8 +5513,8 @@
     "name": "Klassik Radio - Best of Bach",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/purebach/mp3-192",
-        "https://stream.klassikradio.de/purebach/aac-64"
+        "https://stream.klassikradio.de/purebach/aac-64",
+        "https://stream.klassikradio.de/purebach/mp3-192"
       ]
     },
     "languages": [
@@ -5582,8 +5542,8 @@
     "name": "Klassik Radio - Christmas",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/christmas/mp3-192",
-        "https://klassikr.streamabc.net/klassikr-christmas-aac-128-2059642"
+        "https://klassikr.streamabc.net/klassikr-christmas-aac-128-2059642",
+        "https://stream.klassikradio.de/christmas/mp3-192"
       ]
     },
     "languages": [
@@ -5625,8 +5585,8 @@
     "name": "Klassik Radio - Healing",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/healing/mp3-128",
-        "https://stream.klassikradio.de/healing/aac-64/radiode"
+        "https://stream.klassikradio.de/healing/aac-64/radiode",
+        "https://stream.klassikradio.de/healing/mp3-128"
       ]
     },
     "languages": [
@@ -5654,8 +5614,8 @@
     "name": "Klassik Radio - Klassik Dreams",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/dreams/mp3-192/stream.klassikradio.de",
-        "https://stream.klassikradio.de/dreams/mp3-128"
+        "https://stream.klassikradio.de/dreams/mp3-128",
+        "https://stream.klassikradio.de/dreams/mp3-192/stream.klassikradio.de"
       ]
     },
     "languages": [
@@ -5725,9 +5685,9 @@
     "name": "Klassik Radio - Movie",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/filmklassiker/mp3-192/stream.klassikradio.de",
         "https://klassikr.streamabc.net/klr-movienational-aac-128-2085172",
-        "https://live.streams.klassikradio.de/klassikradio-movie"
+        "https://live.streams.klassikradio.de/klassikradio-movie",
+        "https://stream.klassikradio.de/filmklassiker/mp3-192/stream.klassikradio.de"
       ]
     },
     "languages": [
@@ -5769,8 +5729,8 @@
     "name": "Klassik Radio - Nature",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/nature/mp3-128/www.klassikradio.de",
-        "https://stream.klassikradio.de/nature/mp3-128"
+        "https://stream.klassikradio.de/nature/mp3-128",
+        "https://stream.klassikradio.de/nature/mp3-128/www.klassikradio.de"
       ]
     },
     "languages": [
@@ -5784,9 +5744,9 @@
     "name": "Klassik Radio - New Classics",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/newclassics/mp3-192/www.klassikradio.de",
+        "https://stream.klassikradio.de/newclassics/aac-64/stream.klassikradio.de",
         "https://stream.klassikradio.de/newclassics/mp3-128",
-        "https://stream.klassikradio.de/newclassics/aac-64/stream.klassikradio.de"
+        "https://stream.klassikradio.de/newclassics/mp3-192/www.klassikradio.de"
       ]
     },
     "languages": [
@@ -5814,8 +5774,8 @@
     "name": "Klassik Radio - Piano New Classics",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/pianonewclassics/mp3-192/radiode",
-        "https://stream.klassikradio.de/piano/mp3-192/stream.klassikradio.de"
+        "https://stream.klassikradio.de/piano/mp3-192/stream.klassikradio.de",
+        "https://stream.klassikradio.de/pianonewclassics/mp3-192/radiode"
       ]
     },
     "languages": [
@@ -5829,9 +5789,9 @@
     "name": "Klassik Radio - Pure Bach",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/purebach/mp3-192/www.klassikradio.de",
         "https://stream.klassikradio.de/purebach/aac-64/radiode",
-        "https://stream.klassikradio.de/purebach/aac-64/stream.klassikradio.de"
+        "https://stream.klassikradio.de/purebach/aac-64/stream.klassikradio.de",
+        "https://stream.klassikradio.de/purebach/mp3-192/www.klassikradio.de"
       ]
     },
     "languages": [
@@ -5845,8 +5805,8 @@
     "name": "Klassik Radio - Pure Beethoven",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/beethoven/mp3-128",
-        "https://stream.klassikradio.de/beethoven/aac-64/radiode"
+        "https://stream.klassikradio.de/beethoven/aac-64/radiode",
+        "https://stream.klassikradio.de/beethoven/mp3-128"
       ]
     },
     "languages": [
@@ -5889,8 +5849,8 @@
     "sources": {
       "streams": [
         "https://stream.klassikradio.de/klassikrock/mp3-192/stream.klassikradio.de",
-        "https://stream.klassikradio.de/rockclassic/mp3-192/stream.klassikradio.de",
-        "https://stream.klassikradio.de/rockclassic/mp3-128/www.klassikradio.de"
+        "https://stream.klassikradio.de/rockclassic/mp3-128/www.klassikradio.de",
+        "https://stream.klassikradio.de/rockclassic/mp3-192/stream.klassikradio.de"
       ]
     },
     "languages": [
@@ -6016,24 +5976,9 @@
     "name": "KLRE Classical 90.5",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KLREFM_SC",
         "https://18323.live.streamtheworld.com/KLREFM_SC",
-        "https://18123.live.streamtheworld.com/KLREFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KLREFM_SC"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hLPWXeRYRvhPiM",
-    "name": "KMFA 89.5",
-    "sources": {
-      "streams": [
-        "https://kmfa.streamguys1.com/KMFA-mp3",
-        "https://kmfa.streamguys1.com/live"
+        "https://26443.live.streamtheworld.com/KLREFM_SC"
       ]
     },
     "languages": [
@@ -6075,9 +6020,9 @@
     "name": "KPBX",
     "sources": {
       "streams": [
-        "https://14613.live.streamtheworld.com/KPBX_FM_ADP_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/KPBX_FM_ADP_SC",
-        "https://17643.live.streamtheworld.com/KPBX_FM_ADP_SC"
+        "https://14613.live.streamtheworld.com/KPBX_FM_ADP_SC",
+        "https://16613.live.streamtheworld.com/KPBX_FM_ADP_SC"
       ]
     },
     "languages": [
@@ -6091,9 +6036,9 @@
     "name": "KPBZ",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KPBZ_FM_AAC_SC",
         "https://17643.live.streamtheworld.com/KPBZ_FM_AAC_SC",
-        "https://18533.live.streamtheworld.com/KPBZ_FM_AAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KPBZ_FM_AAC_SC"
+        "https://17653.live.streamtheworld.com/KPBZ_FM_AAC_SC"
       ]
     },
     "languages": [
@@ -6149,9 +6094,9 @@
     "name": "KTEP 88.5 FM",
     "sources": {
       "streams": [
-        "https://18363.live.streamtheworld.com/KTEPFM_SC",
-        "https://18443.live.streamtheworld.com/KTEPFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KTEPFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KTEPFM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KTEPFM.mp3",
+        "https://18363.live.streamtheworld.com/KTEPFM_SC"
       ]
     },
     "languages": [
@@ -6222,14 +6167,28 @@
     "name": "KUSC Classical",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP128_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC96_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC96_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP128_SC"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZjpiPNJ6Hpwldh",
+    "name": "Latvijas Radio 3 - Klasika",
+    "sources": {
+      "streams": [
+        "https://60766ff53d5e6.streamlock.net/liveALR3/mp4:klasika/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "lav"
+    ],
+    "country": "lv",
     "isGeoBlocked": false
   },
   {
@@ -6335,9 +6294,9 @@
     "name": "Maine Public Classical",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WMEA_CLASSICAL_ADP_SC",
         "https://26223.live.streamtheworld.com/WMEA_CLASSICAL_ADP_SC",
-        "https://26423.live.streamtheworld.com/WMEA_CLASSICAL_ADP_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WMEA_CLASSICAL_ADP_SC"
+        "https://26423.live.streamtheworld.com/WMEA_CLASSICAL_ADP_SC"
       ]
     },
     "languages": [
@@ -6365,8 +6324,8 @@
     "name": "MDR Klassik",
     "sources": {
       "streams": [
-        "https://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/max/stream.mp3",
-        "https://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/high/stream.mp3"
+        "https://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/high/stream.mp3",
+        "https://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/max/stream.mp3"
       ]
     },
     "languages": [
@@ -6395,8 +6354,8 @@
     "name": "MDR KULTUR Klassik im Konzert",
     "sources": {
       "streams": [
-        "https://mdr-284311-0.sslcast.mdr.de/mdr/284311/0/mp3/max/stream.mp3",
-        "https://mdr-284311-0.sslcast.mdr.de/mdr/284311/0/mp3/high/stream.mp3"
+        "https://mdr-284311-0.sslcast.mdr.de/mdr/284311/0/mp3/high/stream.mp3",
+        "https://mdr-284311-0.sslcast.mdr.de/mdr/284311/0/mp3/max/stream.mp3"
       ]
     },
     "languages": [
@@ -6494,8 +6453,8 @@
     "name": "Naim Radio",
     "sources": {
       "streams": [
-        "https://mscp3.live-streams.nl:8362/high.aac",
-        "https://mscp3.live-streams.nl:8362/flac.flac"
+        "https://mscp3.live-streams.nl:8362/flac.flac",
+        "https://mscp3.live-streams.nl:8362/high.aac"
       ]
     },
     "languages": [
@@ -6581,8 +6540,8 @@
     "sources": {
       "streams": [
         "https://icecast.omroep.nl:80/radio4-bb-mp3",
-        "https://icecast.omroep.nl/radio4-bb-mp3",
-        "https://icecast.omroep.nl/radio4-eigentijdsfb-mp3"
+        "https://icecast.omroep.nl/radio4-bb-aac",
+        "https://icecast.omroep.nl/radio4-bb-mp3"
       ]
     },
     "languages": [
@@ -6680,8 +6639,8 @@
     "name": "Ö1",
     "sources": {
       "streams": [
-        "https://orf-live.ors-shoutcast.at/oe1-q2a",
-        "https://orf-live.ors-shoutcast.at/oe1-q1a"
+        "https://orf-live.ors-shoutcast.at/oe1-q1a",
+        "https://orf-live.ors-shoutcast.at/oe1-q2a"
       ]
     },
     "languages": [
@@ -7068,9 +7027,9 @@
     "name": "Radio 100,7",
     "sources": {
       "streams": [
-        "https://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3",
-        "https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3",
-        "https://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3"
+        "https://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3",
+        "https://stream.100komma7.lu/100komma7/live/aac/48/stream.aac",
+        "https://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3"
       ]
     },
     "languages": [
@@ -7479,8 +7438,8 @@
     "name": "Radio Art - J.S. Bach",
     "sources": {
       "streams": [
-        "https://live.radioart.com/fBach.mp3",
-        "https://air.radioart.com/fBach.mp3"
+        "https://air.radioart.com/fBach.mp3",
+        "https://live.radioart.com/fBach.mp3"
       ]
     },
     "languages": [
@@ -7565,8 +7524,8 @@
     "name": "Radio Art - Luciano Pavarotti",
     "sources": {
       "streams": [
-        "https://live.radioart.com/fLuciano_pavarotti.mp3",
-        "https://air.radioart.com/fLuciano_pavarotti.mp3"
+        "https://air.radioart.com/fLuciano_pavarotti.mp3",
+        "https://live.radioart.com/fLuciano_pavarotti.mp3"
       ]
     },
     "languages": [
@@ -7678,8 +7637,8 @@
     "name": "Radio Art - Overtures",
     "sources": {
       "streams": [
-        "https://live.radioart.com/fOvertures.mp3",
-        "https://air.radioart.com/fOvertures.mp3"
+        "https://air.radioart.com/fOvertures.mp3",
+        "https://live.radioart.com/fOvertures.mp3"
       ]
     },
     "languages": [
@@ -7875,8 +7834,8 @@
     "name": "Radio Art - Sleep",
     "sources": {
       "streams": [
-        "https://air.radioart.com/fSleep.mp3",
-        "https://air-tunein.radioart.com/fSleep.mp3"
+        "https://air-tunein.radioart.com/fSleep.mp3",
+        "https://air.radioart.com/fSleep.mp3"
       ]
     },
     "languages": [
@@ -8058,9 +8017,9 @@
     "name": "Radio Beethoven",
     "sources": {
       "streams": [
+        "https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
         "https://unlimited4-us.dps.live/beethovenfm/aac/icecast.audio",
-        "https://unlimited5-us.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8",
-        "https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8"
+        "https://unlimited5-us.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8"
       ]
     },
     "languages": [
@@ -8188,8 +8147,8 @@
     "name": "Radio Classique",
     "sources": {
       "streams": [
-        "https://str0.creacast.com/classique1",
-        "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"
+        "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
+        "https://str0.creacast.com/classique1"
       ]
     },
     "languages": [
@@ -8685,9 +8644,9 @@
     "name": "Radio SRF 2 Kultur",
     "sources": {
       "streams": [
-        "https://stream.srg-ssr.ch/m/drs2/mp3_128",
+        "https://stream.srg-ssr.ch/srgssr/srf2/aac/96",
         "https://stream.srg-ssr.ch/srgssr/srf2/mp3/128",
-        "https://stream.srg-ssr.ch/srgssr/srf2/aac/96"
+        "https://stream.srg-ssr.ch/m/drs2/aacp_32"
       ]
     },
     "languages": [
@@ -8701,9 +8660,9 @@
     "name": "Radio Swiss Classic",
     "sources": {
       "streams": [
-        "https://stream.srg-ssr.ch/m/rsc_fr/mp3_128",
-        "https://stream.srg-ssr.ch/m/rsc_it/mp3_128",
-        "https://stream.srg-ssr.ch/m/rsc_it/aacp_96"
+        "https://stream.srg-ssr.ch/m/rsc_de/aacp_32",
+        "https://stream.srg-ssr.ch/m/rsc_de/aacp_96",
+        "https://stream.srg-ssr.ch/m/rsc_de/mp3_128"
       ]
     },
     "languages": [
@@ -8790,9 +8749,9 @@
     "name": "Radio Wellenrausch",
     "sources": {
       "streams": [
+        "https://stream.radio-wellenrausch.de/rwrlive/aac-64/stream.radio-wellenrausch.de",
         "https://wellenrausch.streamabc.net/95-radiowellenrausch-mp3-192-8870646",
-        "https://stream.radio-wellenrausch.de/rwrlive/mp3-192/stream.radio-wellenrausch.de",
-        "https://stream.radio-wellenrausch.de/rwrlive/aac-64/stream.radio-wellenrausch.de"
+        "https://stream.radio-wellenrausch.de/rwrlive/mp3-192/stream.radio-wellenrausch.de"
       ]
     },
     "languages": [
@@ -8967,8 +8926,8 @@
     "name": "RauteMusik Solo Piano",
     "sources": {
       "streams": [
-        "https://solopiano-high.rautemusik.fm/",
-        "https://rautemusik-de-hz-fal-stream12.radiohost.de/solopiano"
+        "https://rautemusik-de-hz-fal-stream12.radiohost.de/solopiano",
+        "https://solopiano-high.rautemusik.fm/"
       ]
     },
     "languages": [
@@ -8982,9 +8941,9 @@
     "name": "Red River Radio Classical (KDAQ-HD2)",
     "sources": {
       "streams": [
-        "https://26233.live.streamtheworld.com/KDAQHD2_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KDAQHD2_SC",
         "https://26273.live.streamtheworld.com/KDAQHD2_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KDAQHD2_SC"
+        "https://26443.live.streamtheworld.com/KDAQHD2_SC"
       ]
     },
     "languages": [
@@ -9026,8 +8985,8 @@
     "name": "Rete Toscana Classica",
     "sources": {
       "streams": [
-        "https://nr12.newradio.it/stream/8744",
-        "https://nr12.newradio.it:8744/stream"
+        "https://nr12.newradio.it:8744/stream",
+        "https://nr12.newradio.it/stream/8744"
       ]
     },
     "languages": [
@@ -9182,9 +9141,9 @@
     "name": "RSI Rete Due",
     "sources": {
       "streams": [
-        "https://stream.srg-ssr.ch/srgssr/retedue/aac/96",
         "https://stream.srg-ssr.ch/m/retedue/aacp_32",
-        "https://stream.srg-ssr.ch/m/retedue/mp3_128"
+        "https://stream.srg-ssr.ch/m/retedue/mp3_128",
+        "https://stream.srg-ssr.ch/srgssr/retedue/aac/96"
       ]
     },
     "languages": [
@@ -9259,9 +9218,9 @@
     "name": "RTS Espace 2",
     "sources": {
       "streams": [
-        "https://stream.srg-ssr.ch/m/espace-2/mp3_128",
-        "https://stream.srg-ssr.ch/m/espace-2/aacp_32",
-        "https://stream.srg-ssr.ch/srgssr/espace-2/aac/96"
+        "https://stream.srg-ssr.ch/srgssr/espace-2/aac/96",
+        "https://stream.srg-ssr.ch/srgssr/espace-2/mp3/128",
+        "https://stream.srg-ssr.ch/m/espace-2/aacp_32"
       ]
     },
     "languages": [
@@ -9346,9 +9305,9 @@
     "name": "SmoothJazz.com",
     "sources": {
       "streams": [
-        "https://smoothjazz.cdnstream1.com/2585_256.mp3",
-        "https://smoothjazz.cdnstream1.com/2585_320.mp3",
-        "https://smoothjazz.cdnstream1.com/2585_128.mp3"
+        "https://smoothjazz.cdnstream1.com/2585_64.aac",
+        "https://smoothjazz.cdnstream1.com/2585_128.mp3",
+        "https://smoothjazz.cdnstream1.com/2585_256.mp3"
       ]
     },
     "languages": [
@@ -9449,7 +9408,8 @@
     "name": "SR kultur",
     "sources": {
       "streams": [
-        "https://liveradio.sr.de/sr/sr2/mp3/256/stream.mp3"
+        "https://liveradio.sr.de/sr/sr2/mp3/256/stream.mp3",
+        "https://liveradio.sr.de/sr/sr2/mp3/256/stream.mp3?aggregator=custom1"
       ]
     },
     "languages": [
@@ -9477,7 +9437,6 @@
     "name": "Sveriges Radio P2",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p2-aac-320",
         "https://edge1.sr.se/p2-flac",
         "https://live1.sr.se/p2-flac"
       ]
@@ -9736,22 +9695,8 @@
     "name": "TRT Nağme",
     "sources": {
       "streams": [
-        "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8",
-        "https://rd-trtnagme.medya.trt.com.tr/master.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "P2iU4tYVkFcLW6",
-    "name": "TRT Radyo 3",
-    "sources": {
-      "streams": [
-        "https://rd-trtradyo3.medya.trt.com.tr/master.m3u8"
+        "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8"
       ]
     },
     "languages": [
@@ -9849,8 +9794,8 @@
     "name": "Valley Public Radio 89.3 FM",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KVPRFMAAC_SC",
         "https://22983.live.streamtheworld.com/KVPRFMAAC_SC",
-        "https://22983.live.streamtheworld.com/KVPRFM_SC",
         "https://27033.live.streamtheworld.com/KVPRFMAAC_SC"
       ]
     },
@@ -9880,8 +9825,8 @@
     "name": "Velvet 96.8 FM",
     "sources": {
       "streams": [
-        "https://securestream2.digipal.nl:1919/stream",
-        "https://metromedia.live24.gr/velvet968thess"
+        "https://metromedia.live24.gr/velvet968thess",
+        "https://securestream2.digipal.nl:1919/stream"
       ]
     },
     "languages": [
@@ -10084,9 +10029,9 @@
     "name": "WDR 3",
     "sources": {
       "streams": [
+        "https://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/128/stream.mp3",
         "https://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3",
-        "https://wdr-wdr3-live.icecastssl.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3",
-        "https://wdrhf.akamaized.net/hls/live/2027994/wdr3/master.m3u8"
+        "https://wdr-wdr3-live.icecastssl.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3"
       ]
     },
     "languages": [
@@ -10157,8 +10102,8 @@
     "sources": {
       "streams": [
         "https://wfmt.streamguys1.com/main-source",
-        "https://wfmt.streamguys1.com/main128.aac",
-        "https://wfmt.streamguys1.com/main64.aac"
+        "https://wfmt.streamguys1.com/main64.aac",
+        "https://wfmt.streamguys1.com/main128.aac"
       ]
     },
     "languages": [
@@ -10186,9 +10131,9 @@
     "name": "WGTE Public Media",
     "sources": {
       "streams": [
-        "https://17793.live.streamtheworld.com/WGTEFM_SC",
-        "https://26273.live.streamtheworld.com/WGTEFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WGTEFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WGTEFM_SC",
+        "https://18123.live.streamtheworld.com/WGTEFM_SC",
+        "https://26273.live.streamtheworld.com/WGTEFM_SC"
       ]
     },
     "languages": [
@@ -10245,9 +10190,9 @@
     "name": "WKSU Classical",
     "sources": {
       "streams": [
+        "https://live.ideastream.org/wksu3-64.aac",
         "https://stream.wksu.org/wksu3.128.mp3",
-        "https://stream.wksu.org/wksu3.mp3.128",
-        "https://live.ideastream.org/wksu3-64.aac"
+        "https://stream.wksu.org/wksu3.mp3.128"
       ]
     },
     "languages": [
@@ -10317,9 +10262,9 @@
     "name": "WNED Classical",
     "sources": {
       "streams": [
-        "https://29312.live.streamtheworld.com/WNEDFM_SC",
-        "https://26423.live.streamtheworld.com/WNEDFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WNEDFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WNEDFM_SC",
+        "https://26223.live.streamtheworld.com/WNEDFM_SC",
+        "https://26423.live.streamtheworld.com/WNEDFM_SC"
       ]
     },
     "languages": [
@@ -10573,9 +10518,9 @@
     "name": "WVIA HD2",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WVIAHD2_SC",
         "https://14843.live.streamtheworld.com/WVIAHD2_SC",
-        "https://26153.live.streamtheworld.com/WVIAHD2_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WVIAHD2_SC"
+        "https://26153.live.streamtheworld.com/WVIAHD2_SC"
       ]
     },
     "languages": [
@@ -10589,9 +10534,9 @@
     "name": "WVIA Public Media",
     "sources": {
       "streams": [
-        "https://26153.live.streamtheworld.com/WVIAFM_SC",
-        "https://14843.live.streamtheworld.com/WVIAFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WVIAFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WVIAFM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WVIAFM.mp3",
+        "https://26223.live.streamtheworld.com/WVIAFM_SC"
       ]
     },
     "languages": [
@@ -10619,7 +10564,7 @@
     "name": "WVTF Music",
     "sources": {
       "streams": [
-        "https://wvtf.streamguys1.com/wvtf-edge/wvtfmusic-aac-128/icecast.audio"
+        "https://wvtf-ice.streamguys1.com/radioiq-aac-128"
       ]
     },
     "languages": [
@@ -10869,20 +10814,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "V4gCB8Is4cv05G",
-    "name": "Гармонія міра (Garmonia Mira)",
-    "sources": {
-      "streams": [
-        "https://garmonia-stream.fakel.com.ua/1"
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "WsTWfI7Rk1HKvm",
     "name": "Детское Радио",
     "sources": {
@@ -10903,8 +10834,8 @@
     "sources": {
       "streams": [
         "https://emgregion.hostingradio.ru:8064/moscow.radio7.mp3",
-        "https://radio7server.streamr.ru:8040/radio7256.mp3",
-        "https://hls-01-radio7.emgsound.ru/13/128/playlist.m3u8"
+        "https://hls-01-radio7.emgsound.ru/13/128/playlist.m3u8",
+        "https://radio7server.streamr.ru:8040/radio7256.mp3"
       ]
     },
     "languages": [
@@ -10932,9 +10863,9 @@
     "name": "Радио Орфей",
     "sources": {
       "streams": [
-        "https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3",
         "https://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3",
-        "https://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3"
+        "https://orfeyfm.hostingradio.ru:8034/orfeyfm64.mp3",
+        "https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3"
       ]
     },
     "languages": [

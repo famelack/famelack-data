@@ -302,8 +302,8 @@
     "name": "Bob's Ska Radio",
     "sources": {
       "streams": [
-        "https://usa19.fastcast4u.com:2030/;",
-        "https://eu8.fastcast4u.com/proxy/chrtre00?mp=/1"
+        "https://eu8.fastcast4u.com/proxy/chrtre00?mp=/1",
+        "https://usa19.fastcast4u.com:2030/;"
       ]
     },
     "languages": [
@@ -712,8 +712,8 @@
     "name": "FIP Reggae",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
         "https://direct.fipradio.fr/live/fip-webradio6.mp3",
+        "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
         "https://icecast.radiofrance.fr/fipreggae-midfi.mp3"
       ]
     },
@@ -827,8 +827,8 @@
     "name": "Fyah 105",
     "sources": {
       "streams": [
-        "https://play.radioking.io/fyah105-fm/514601",
-        "https://listen.radioking.com/radio/459389/stream/514595"
+        "https://listen.radioking.com/radio/459389/stream/514595",
+        "https://play.radioking.io/fyah105-fm/514601"
       ]
     },
     "languages": [
@@ -930,7 +930,7 @@
       "streams": [
         "https://stream-27.zeno.fm/kvudezx1h2zuv",
         "https://stream-47.zeno.fm/gf58b0pt5x8uv",
-        "https://stream.zeno.fm/cs4q33arb2zuv"
+        "https://stream-289.zeno.fm/eghcv7h647zuv"
       ]
     },
     "languages": [
@@ -1137,20 +1137,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nkadvGV5jQ2wDb",
-    "name": "Jamz 403",
-    "sources": {
-      "streams": [
-        "https://streams.radio.co/s6e4a1311e/listen"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "MxfljGAKkhV8bq",
     "name": "Joint Radio Reggae",
     "sources": {
@@ -1178,6 +1164,21 @@
       "lug"
     ],
     "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EeUMkSali6sbf0",
+    "name": "King Dub Radio",
+    "sources": {
+      "streams": [
+        "https://london-dedicated.myautodj.com:8862/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
     "isGeoBlocked": false
   },
   {
@@ -1353,8 +1354,8 @@
     "name": "Monkey Bros",
     "sources": {
       "streams": [
-        "https://n01.radiojar.com/5tyqrwpgpfeuv",
-        "https://n0e.radiojar.com/5tyqrwpgpfeuv"
+        "https://n0e.radiojar.com/5tyqrwpgpfeuv",
+        "https://n01.radiojar.com/5tyqrwpgpfeuv"
       ]
     },
     "languages": [
@@ -1382,7 +1383,6 @@
     "name": "Music Galaxy Radio",
     "sources": {
       "streams": [
-        "https://eu10.fastcast4u.com/themusi2",
         "https://eu10.fastcast4u.com:1390/;"
       ]
     },
@@ -1440,8 +1440,8 @@
     "name": "Nova Reggae",
     "sources": {
       "streams": [
-        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac",
-        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-128.mp3"
+        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-128.mp3",
+        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac"
       ]
     },
     "languages": [
@@ -1528,9 +1528,9 @@
     "name": "Open Broadcast Radio",
     "sources": {
       "streams": [
+        "https://stream.openbroadcast.ch/320.mp3",
         "https://www.digris.ch/stream/092210ed-4eb4-483b-814f-21df6ecb1352",
-        "https://stream.openbroadcast.ch/16bit.flac",
-        "https://stream.openbroadcast.ch/320.mp3"
+        "https://stream.openbroadcast.ch/16bit.flac"
       ]
     },
     "languages": [
@@ -1559,7 +1559,6 @@
     "name": "Papas Skakiste 007",
     "sources": {
       "streams": [
-        "https://papas_skakiste007.stream.laut.fm/papas_skakiste007",
         "https://papasskakiste007.stream.laut.fm/papas_skakiste007"
       ]
     },
@@ -1712,6 +1711,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XEKQoLTBZKcpDB",
+    "name": "Rádio Cidade 100.1 FM",
+    "sources": {
+      "streams": [
+        "https://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "lILxWfYROfqa3r",
     "name": "Radio Dub'issimo",
     "sources": {
@@ -1730,9 +1743,9 @@
     "name": "Radio Endstation",
     "sources": {
       "streams": [
+        "https://funkturm.radio-endstation.de/listen/radio-endstation/128",
         "https://funkturm.radio-endstation.de/listen/radio-endstation/radio.mp3",
-        "https://funkturm.radio-endstation.de/radio/8000/radio.mp3",
-        "https://funkturm.radio-endstation.de/listen/radio-endstation/128"
+        "https://funkturm.radio-endstation.de/radio/8000/radio.mp3"
       ]
     },
     "languages": [
@@ -2164,26 +2177,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fVQcY5oJDQkYk0",
-    "name": "Rock & Blues Radio",
-    "sources": {
-      "streams": [
-        "https://tls-chrome.live24.gr/3253"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "UnvSqhi9qJZcmw",
     "name": "Roots Legacy Radio",
     "sources": {
       "streams": [
-        "https://l.rootslegacy.fr/mp3test",
-        "https://l.rootslegacy.fr/;"
+        "https://l.rootslegacy.fr/;",
+        "https://l.rootslegacy.fr/mp3test"
       ]
     },
     "languages": [
@@ -2342,9 +2341,9 @@
     "name": "SomaFM: Dub Step Beyond",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/dubstep-128-aac",
-        "https://ice6.somafm.com/dubstep-128-aac",
-        "https://ice2.somafm.com/dubstep-128-mp3"
+        "https://ice4.somafm.com/dubstep-128-mp3",
+        "https://ice6.somafm.com/dubstep-128-mp3",
+        "https://ice4.somafm.com/dubstep-128-aac"
       ]
     },
     "languages": [
@@ -2358,9 +2357,9 @@
     "name": "SomaFM: Heavyweight Reggae",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/reggae-128-mp3",
+        "https://ice4.somafm.com/reggae-128-mp3",
         "https://ice6.somafm.com/reggae-128-mp3",
-        "https://ice2.somafm.com/reggae-128-aac"
+        "https://ice4.somafm.com/reggae-128-aac"
       ]
     },
     "languages": [

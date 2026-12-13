@@ -559,8 +559,8 @@
     "name": "Africa Rumba",
     "sources": {
       "streams": [
-        "https://webradio4.ice.infomaniak.ch/webradio4-128.mp3",
-        "https://webradio1.ice.infomaniak.ch/webradio4-128.mp3"
+        "https://webradio1.ice.infomaniak.ch/webradio4-128.mp3",
+        "https://webradio4.ice.infomaniak.ch/webradio4-128.mp3"
       ]
     },
     "languages": [
@@ -660,8 +660,8 @@
     "name": "AirZen Radio",
     "sources": {
       "streams": [
-        "https://n22a-eu.rcs.revma.com/vuumdncf368uv",
-        "https://n07a-eu.rcs.revma.com/vuumdncf368uv"
+        "https://n07a-eu.rcs.revma.com/vuumdncf368uv",
+        "https://n22a-eu.rcs.revma.com/vuumdncf368uv"
       ]
     },
     "languages": [
@@ -1098,8 +1098,8 @@
     "name": "Allzic Enfants 4-7 ans",
     "sources": {
       "streams": [
-        "https://allzic15.ice.infomaniak.ch/allzic15.mp3",
-        "https://allzic014.ice.infomaniak.ch/allzic15.mp3"
+        "https://allzic014.ice.infomaniak.ch/allzic15.mp3",
+        "https://allzic15.ice.infomaniak.ch/allzic15.mp3"
       ]
     },
     "languages": [
@@ -1747,9 +1747,9 @@
     "name": "Alternative Radio",
     "sources": {
       "streams": [
-        "https://listen.radioking.com/radio/182263/stream/224215",
         "https://listen.radioking.com/radio/182263/stream/224140",
-        "https://www.radioking.com/play/alternative-radio-1/224215"
+        "https://listen.radioking.com/radio/182263/stream/224215",
+        "https://www.radioking.com/play/alternative-radio-1"
       ]
     },
     "languages": [
@@ -1979,8 +1979,8 @@
     "name": "Black Corvette",
     "sources": {
       "streams": [
-        "https://radio2.vip-radios.fm:18084/stream-mp3-BlackCorvette",
-        "https://radio2.vip-radios.fm:18084/stream-AAC-BlackCorvette"
+        "https://radio2.vip-radios.fm:18084/stream-AAC-BlackCorvette",
+        "https://radio2.vip-radios.fm:18084/stream-mp3-BlackCorvette"
       ]
     },
     "languages": [
@@ -2148,8 +2148,8 @@
     "name": "C9 Radio",
     "sources": {
       "streams": [
-        "https://stream.c9.fr/c9radio-flac.ogg",
         "https://stream.c9.fr/c9radio-192.mp3",
+        "https://stream.c9.fr/c9radio-flac.ogg",
         "https://www.c9.fr/stream/hls/c9.m3u8"
       ]
     },
@@ -2188,27 +2188,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uJmhkZEwdfMz56",
-    "name": "Capital FM",
-    "sources": {
-      "streams": [
-        "https://capitalfmreunion.ice.infomaniak.ch/capitalfmreunion.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1MuNui0P7g5DA0",
     "name": "Champagne FM",
     "sources": {
       "streams": [
-        "https://epernay.ice.infomaniak.ch/epernay-128.mp3",
-        "https://stream.rcs.revma.com/9nq0kz1gy7uvv",
-        "https://troyes.ice.infomaniak.ch/troyes-128.mp3"
+        "https://stream.rcs.revma.com/9nq0kz1gy7uvv"
       ]
     },
     "languages": [
@@ -2367,9 +2351,9 @@
     "name": "Chante France Nouveautés",
     "sources": {
       "streams": [
-        "https://chantefrancenouveautes.ice.infomaniak.ch/chantefrancenouveautes-128.mp3",
         "https://chantefrancenouveautes.ice.infomaniak.ch/chantefrancenouveautes-96.aac",
-        "https://stream.chantefrance.com/cf-nouveautes.aac"
+        "https://stream.chantefrance.com/cf-nouveautes.aac",
+        "https://chantefrancenouveautes.ice.infomaniak.ch/chantefrancenouveautes-128.mp3"
       ]
     },
     "languages": [
@@ -2491,20 +2475,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "4pi5YfR3HoHYTO",
-    "name": "Chérie Été",
-    "sources": {
-      "streams": [
-        "https://streaming.nrjaudio.fm/ouotoq7nfibk"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "o83qdYJ0A87WAe",
     "name": "Chérie Feel Good",
     "sources": {
@@ -2552,6 +2522,20 @@
     "sources": {
       "streams": [
         "https://streaming.nrjaudio.fm/ou6pk3xp336f"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OoqQlhteDlH4IC",
+    "name": "Chérie Garde la Pêche",
+    "sources": {
+      "streams": [
+        "https://streaming.nrjaudio.fm/ousrb5m4z85f"
       ]
     },
     "languages": [
@@ -2993,9 +2977,9 @@
     "name": "Couleurs Jazz Radio",
     "sources": {
       "streams": [
+        "https://listen.radioking.com/radio/127546/stream/167344",
         "https://listen.radioking.com/radio/127546/stream/216016",
-        "https://www.radioking.com/play/couleurs-jazz/216016",
-        "https://listen.radioking.com/radio/127546/stream/167344"
+        "https://www.radioking.com/play/couleurs-jazz/216016"
       ]
     },
     "languages": [
@@ -3352,20 +3336,6 @@
     "sources": {
       "streams": [
         "https://api.cuberadio.fr/play"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ylNfnZbWqcEJRP",
-    "name": "D!rect FM",
-    "sources": {
-      "streams": [
-        "https://directfm.ice.infomaniak.ch/directfm-128.mp3"
       ]
     },
     "languages": [
@@ -3918,8 +3888,8 @@
     "name": "Évasion",
     "sources": {
       "streams": [
-        "https://stream.evasionfm.com/stream.mp3",
-        "https://evasion75.ice.infomaniak.ch/evasion75-128.mp3"
+        "https://evasion75.ice.infomaniak.ch/evasion75-128.mp3",
+        "https://stream.evasionfm.com/stream.mp3"
       ]
     },
     "languages": [
@@ -3978,8 +3948,8 @@
     "name": "Évasion FM Seine-et-Marne Sud",
     "sources": {
       "streams": [
-        "https://stream1.evasionfm.com/Sud77",
-        "https://evasion77s.ice.infomaniak.ch/evasion77s-128.mp3"
+        "https://evasion77s.ice.infomaniak.ch/evasion77s-128.mp3",
+        "https://stream1.evasionfm.com/Sud77"
       ]
     },
     "languages": [
@@ -4152,8 +4122,8 @@
     "name": "FG Underground",
     "sources": {
       "streams": [
-        "https://n14.rcs.revma.com/vb3b5749n98uv",
-        "https://n06a-eu.rcs.revma.com/vb3b5749n98uv"
+        "https://n06a-eu.rcs.revma.com/vb3b5749n98uv",
+        "https://n14.rcs.revma.com/vb3b5749n98uv"
       ]
     },
     "languages": [
@@ -4182,8 +4152,8 @@
     "sources": {
       "streams": [
         "https://icecast.radiofrance.fr/fip-hifi.aac",
-        "https://stream.radiofrance.fr/fip/fip.m3u8",
-        "https://stream.radiofrance.fr/fip/fip_hifi.m3u8"
+        "https://stream.radiofrance.fr/fip/fip_hifi.m3u8",
+        "https://stream.radiofrance.fr/fip/fip.m3u8"
       ]
     },
     "languages": [
@@ -4225,9 +4195,9 @@
     "name": "FIP Electro",
     "sources": {
       "streams": [
+        "https://direct.fipradio.fr/live/fip-webradio8.mp3",
         "https://icecast.radiofrance.fr/fipelectro-hifi.aac",
-        "https://direct.fipradio.fr/live/fipelectro-hifi.aac",
-        "https://icecast.radiofrance.fr/fipelectro-midfi.mp3"
+        "https://direct.fipradio.fr/live/fipelectro-hifi.aac"
       ]
     },
     "languages": [
@@ -4241,9 +4211,9 @@
     "name": "FIP Groove",
     "sources": {
       "streams": [
+        "https://direct.fipradio.fr/live/fip-webradio3.mp3",
         "https://icecast.radiofrance.fr/fipgroove-hifi.aac",
-        "https://direct.fipradio.fr/live/fipgroove-hifi.aac",
-        "https://icecast.radiofrance.fr/fipgroove-midfi.mp3"
+        "https://direct.fipradio.fr/live/fipgroove-hifi.aac"
       ]
     },
     "languages": [
@@ -4272,8 +4242,8 @@
     "name": "FIP Jazz",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
         "https://direct.fipradio.fr/live/fipjazz-hifi.aac",
+        "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
         "https://stream.radiofrance.fr/fipjazz/fipjazz_hifi.m3u8"
       ]
     },
@@ -4303,8 +4273,8 @@
     "name": "FIP Monde",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fipworld-hifi.aac",
         "https://direct.fipradio.fr/live/fipworld-hifi.aac",
+        "https://icecast.radiofrance.fr/fipworld-hifi.aac",
         "https://stream.radiofrance.fr/fipworld/fipworld.m3u8"
       ]
     },
@@ -4319,9 +4289,9 @@
     "name": "FIP Nouveautés",
     "sources": {
       "streams": [
+        "https://direct.fipradio.fr/live/fip-webradio5.mp3",
         "https://icecast.radiofrance.fr/fipnouveautes-hifi.aac",
-        "https://direct.fipradio.fr/live/fipnouveautes-hifi.aac",
-        "https://icecast.radiofrance.fr/fipnouveautes-midfi.mp3"
+        "https://direct.fipradio.fr/live/fipnouveautes-hifi.aac"
       ]
     },
     "languages": [
@@ -4350,8 +4320,8 @@
     "name": "FIP Reggae",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
         "https://direct.fipradio.fr/live/fip-webradio6.mp3",
+        "https://icecast.radiofrance.fr/fipreggae-hifi.aac",
         "https://icecast.radiofrance.fr/fipreggae-midfi.mp3"
       ]
     },
@@ -4366,9 +4336,9 @@
     "name": "FIP Rock",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fiprock-hifi.aac",
         "https://direct.fipradio.fr/live/fip-webradio4.mp3",
-        "https://stream.radiofrance.fr/fiprock/fiprock.m3u8"
+        "https://icecast.radiofrance.fr/fiprock-hifi.aac",
+        "https://stream.radiofrance.fr/fiprock/fiprock_hifi.m3u8"
       ]
     },
     "languages": [
@@ -4398,8 +4368,8 @@
     "sources": {
       "streams": [
         "https://listen.radioking.com/radio/467555/stream/523739",
-        "https://play.radioking.io/fm80funkymusic/523739",
-        "https://play.radioking.io/fm80funkymusic"
+        "https://play.radioking.io/fm80funkymusic",
+        "https://play.radioking.io/fm80funkymusic/523739"
       ]
     },
     "languages": [
@@ -4569,8 +4539,8 @@
     "name": "France Bleu Armorique",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbarmorique-midfi.mp3",
-        "https://direct.francebleu.fr/live/fbarmorique-midfi.mp3"
+        "https://direct.francebleu.fr/live/fbarmorique-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbarmorique-midfi.mp3"
       ]
     },
     "languages": [
@@ -4584,8 +4554,8 @@
     "name": "France Bleu Auxerre",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbauxerre-midfi.mp3",
         "https://direct.francebleu.fr/live/fbauxerre-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbauxerre-midfi.mp3",
         "https://stream.radiofrance.fr/fbauxerre/fbauxerre.m3u8"
       ]
     },
@@ -4600,8 +4570,8 @@
     "name": "France Bleu Azur",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbazur-midfi.mp3",
         "https://direct.francebleu.fr/live/fbazur-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbazur-midfi.mp3",
         "https://stream.radiofrance.fr/fbazur/fbazur.m3u8"
       ]
     },
@@ -4616,8 +4586,8 @@
     "name": "France Bleu Béarn",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbbearn-midfi.mp3",
         "https://direct.francebleu.fr/live/fbbearn-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbbearn-midfi.mp3",
         "https://stream.radiofrance.fr/fbbearn/fbbearn.m3u8"
       ]
     },
@@ -4632,8 +4602,8 @@
     "name": "France Bleu Belfort-Montbéliard",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbbelfort-midfi.mp3",
         "https://direct.francebleu.fr/live/fbbelfort-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbbelfort-midfi.mp3",
         "https://stream.radiofrance.fr/fbbelfort/fbbelfort.m3u8"
       ]
     },
@@ -4648,8 +4618,8 @@
     "name": "France Bleu Berry",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbberry-midfi.mp3",
         "https://direct.francebleu.fr/live/fbberry-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbberry-midfi.mp3",
         "https://stream.radiofrance.fr/fbberry/fbberry.m3u8"
       ]
     },
@@ -4664,8 +4634,8 @@
     "name": "France Bleu Besançon",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbbesancon-midfi.mp3",
         "https://direct.francebleu.fr/live/fbbesancon-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbbesancon-midfi.mp3",
         "https://stream.radiofrance.fr/fbbesancon/fbbesancon.m3u8"
       ]
     },
@@ -4696,8 +4666,8 @@
     "name": "France Bleu Breizh Izel",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbbreizizel-midfi.mp3",
         "https://direct.francebleu.fr/live/fbbreizizel-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbbreizizel-midfi.mp3",
         "https://stream.radiofrance.fr/fbbreizizel/fbbreizizel.m3u8"
       ]
     },
@@ -4713,8 +4683,8 @@
     "name": "France Bleu Champagne-Ardenne",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbchampagne-midfi.mp3",
         "https://direct.francebleu.fr/live/fbchampagne-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbchampagne-midfi.mp3",
         "https://stream.radiofrance.fr/fbchampagne/fbchampagne.m3u8"
       ]
     },
@@ -4729,8 +4699,8 @@
     "name": "France Bleu Cotentin",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbcotentin-midfi.mp3",
         "https://direct.francebleu.fr/live/fbcotentin-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbcotentin-midfi.mp3",
         "https://stream.radiofrance.fr/fbcotentin/fbcotentin.m3u8"
       ]
     },
@@ -4745,8 +4715,8 @@
     "name": "France Bleu Creuse",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbcreuse-midfi.mp3",
         "https://direct.francebleu.fr/live/fbcreuse-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbcreuse-midfi.mp3",
         "https://stream.radiofrance.fr/fbcreuse/fbcreuse.m3u8"
       ]
     },
@@ -4761,8 +4731,8 @@
     "name": "France Bleu Drôme-Ardèche",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbdromeardeche-midfi.mp3",
         "https://direct.francebleu.fr/live/fbdromeardeche-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbdromeardeche-midfi.mp3",
         "https://stream.radiofrance.fr/fbdromeardeche/fbdromeardeche.m3u8"
       ]
     },
@@ -4777,8 +4747,8 @@
     "name": "France Bleu Elsass",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbelsass-midfi.mp3",
         "https://direct.francebleu.fr/live/fbelsass-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbelsass-midfi.mp3",
         "https://stream.radiofrance.fr/fbelsass/fbelsass.m3u8"
       ]
     },
@@ -4793,8 +4763,8 @@
     "name": "France Bleu Gard Lozère",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbgardlozere-midfi.mp3",
         "https://direct.francebleu.fr/live/fbgardlozere-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbgardlozere-midfi.mp3",
         "https://stream.radiofrance.fr/fbgardlozere/fbgardlozere.m3u8"
       ]
     },
@@ -4809,8 +4779,8 @@
     "name": "France Bleu Gascogne",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbgascogne-midfi.mp3",
         "https://direct.francebleu.fr/live/fbgascogne-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbgascogne-midfi.mp3",
         "https://stream.radiofrance.fr/fbgascogne/fbgascogne.m3u8"
       ]
     },
@@ -4825,8 +4795,8 @@
     "name": "France Bleu Gironde",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbgironde-midfi.mp3",
         "https://direct.francebleu.fr/live/fbgironde-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbgironde-midfi.mp3",
         "https://stream.radiofrance.fr/fbgironde/fbgironde.m3u8"
       ]
     },
@@ -4841,8 +4811,8 @@
     "name": "France Bleu Haute Normandie",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbhautenormandie-midfi.mp3",
-        "https://direct.francebleu.fr/live/fbhautenormandie-midfi.mp3"
+        "https://direct.francebleu.fr/live/fbhautenormandie-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbhautenormandie-midfi.mp3"
       ]
     },
     "languages": [
@@ -4856,8 +4826,8 @@
     "name": "France Bleu Hérault",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbherault-midfi.mp3",
         "https://direct.francebleu.fr/live/fbherault-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbherault-midfi.mp3",
         "https://stream.radiofrance.fr/fbherault/fbherault.m3u8"
       ]
     },
@@ -4872,8 +4842,8 @@
     "name": "France Bleu Isère",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbisere-midfi.mp3",
         "https://direct.francebleu.fr/live/fbisere-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbisere-midfi.mp3",
         "https://stream.radiofrance.fr/fbisere/fbisere.m3u8"
       ]
     },
@@ -4888,8 +4858,8 @@
     "name": "France Bleu La Rochelle",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fblarochelle-midfi.mp3",
         "https://direct.francebleu.fr/live/fblarochelle-midfi.mp3",
+        "https://icecast.radiofrance.fr/fblarochelle-midfi.mp3",
         "https://stream.radiofrance.fr/fblarochelle/fblarochelle.m3u8"
       ]
     },
@@ -4904,8 +4874,8 @@
     "name": "France Bleu Limousin",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fblimousin-midfi.mp3",
         "https://direct.francebleu.fr/live/fblimousin-midfi.mp3",
+        "https://icecast.radiofrance.fr/fblimousin-midfi.mp3",
         "https://stream.radiofrance.fr/fblimousin/fblimousin.m3u8"
       ]
     },
@@ -4920,8 +4890,8 @@
     "name": "France Bleu Loire Océan",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbloireocean-midfi.mp3",
         "https://direct.francebleu.fr/live/fbloireocean-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbloireocean-midfi.mp3",
         "https://stream.radiofrance.fr/fbloireocean/fbloireocean.m3u8"
       ]
     },
@@ -4936,8 +4906,8 @@
     "name": "France Bleu Lorraine Nord",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fblorrainenord-midfi.mp3",
         "https://direct.francebleu.fr/live/fblorrainenord-midfi.mp3",
+        "https://icecast.radiofrance.fr/fblorrainenord-midfi.mp3",
         "https://stream.radiofrance.fr/fblorrainenord/fblorrainenord.m3u8"
       ]
     },
@@ -4952,8 +4922,8 @@
     "name": "France Bleu Maine",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbmaine-midfi.mp3",
         "https://direct.francebleu.fr/live/fbmaine-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbmaine-midfi.mp3",
         "https://stream.radiofrance.fr/fbmaine/fbmaine.m3u8"
       ]
     },
@@ -4968,8 +4938,8 @@
     "name": "France Bleu Mayenne",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbmayenne-midfi.mp3",
         "https://direct.francebleu.fr/live/fbmayenne-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbmayenne-midfi.mp3",
         "https://stream.radiofrance.fr/fbmayenne/fbmayenne.m3u8"
       ]
     },
@@ -5029,8 +4999,8 @@
     "name": "France Bleu Occitanie",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbtoulouse-midfi.mp3",
         "https://direct.francebleu.fr/live/fbtoulouse-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbtoulouse-midfi.mp3",
         "https://stream.radiofrance.fr/fbtoulouse/fbtoulouse.m3u8"
       ]
     },
@@ -5045,8 +5015,8 @@
     "name": "France Bleu Orléans",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fborleans-midfi.mp3",
         "https://direct.francebleu.fr/live/fborleans-midfi.mp3",
+        "https://icecast.radiofrance.fr/fborleans-midfi.mp3",
         "https://stream.radiofrance.fr/fborleans/fborleans.m3u8"
       ]
     },
@@ -5061,8 +5031,8 @@
     "name": "France Bleu Paris",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fb1071-midfi.mp3",
         "https://direct.francebleu.fr/live/fb1071-midfi.mp3",
+        "https://icecast.radiofrance.fr/fb1071-midfi.mp3",
         "https://stream.radiofrance.fr/fb1071/fb1071.m3u8"
       ]
     },
@@ -5094,8 +5064,8 @@
     "name": "France Bleu Pays d'Auvergne",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbpaysdauvergne-midfi.mp3",
         "https://direct.francebleu.fr/live/fbpaysdauvergne-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbpaysdauvergne-midfi.mp3",
         "https://stream.radiofrance.fr/fbpaysdauvergne/fbpaysdauvergne.m3u8"
       ]
     },
@@ -5110,8 +5080,8 @@
     "name": "France Bleu Pays de Savoie",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbpaysdesavoie-midfi.mp3",
         "https://direct.francebleu.fr/live/fbpaysdesavoie-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbpaysdesavoie-midfi.mp3",
         "https://stream.radiofrance.fr/fbpaysdesavoie/fbpaysdesavoie.m3u8"
       ]
     },
@@ -5126,8 +5096,8 @@
     "name": "France Bleu Périgord",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbperigord-midfi.mp3",
         "https://direct.francebleu.fr/live/fbperigord-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbperigord-midfi.mp3",
         "https://stream.radiofrance.fr/fbperigord/fbperigord.m3u8"
       ]
     },
@@ -5142,8 +5112,8 @@
     "name": "France Bleu Picardie",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbpicardie-midfi.mp3",
         "https://direct.francebleu.fr/live/fbpicardie-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbpicardie-midfi.mp3",
         "https://stream.radiofrance.fr/fbpicardie/fbpicardie.m3u8"
       ]
     },
@@ -5158,8 +5128,8 @@
     "name": "France Bleu Poitou",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbpoitou-midfi.mp3",
         "https://direct.francebleu.fr/live/fbpoitou-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbpoitou-midfi.mp3",
         "https://stream.radiofrance.fr/fbpoitou/fbpoitou.m3u8"
       ]
     },
@@ -5189,8 +5159,8 @@
     "name": "France Bleu RCFM",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbfrequenzamora-midfi.mp3",
         "https://direct.francebleu.fr/live/fbfrequenzamora-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbfrequenzamora-midfi.mp3",
         "https://stream.radiofrance.fr/fbfrequenzamora/fbfrequenzamora.m3u8"
       ]
     },
@@ -5206,8 +5176,8 @@
     "name": "France Bleu Roussillon",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbroussillon-midfi.mp3",
         "https://direct.francebleu.fr/live/fbroussillon-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbroussillon-midfi.mp3",
         "https://stream.radiofrance.fr/fbroussillon/fbroussillon.m3u8"
       ]
     },
@@ -5222,8 +5192,8 @@
     "name": "France Bleu Saint-Étienne Loire",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbstetienne-midfi.mp3",
         "https://direct.francebleu.fr/live/fbstetienne-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbstetienne-midfi.mp3",
         "https://stream.radiofrance.fr/fbstetienne/fbstetienne.m3u8"
       ]
     },
@@ -5238,8 +5208,8 @@
     "name": "France Bleu Sud Lorraine",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbsudlorraine-midfi.mp3",
         "https://direct.francebleu.fr/live/fbsudlorraine-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbsudlorraine-midfi.mp3",
         "https://stream.radiofrance.fr/fbsudlorraine/fbsudlorraine.m3u8"
       ]
     },
@@ -5254,8 +5224,8 @@
     "name": "France Bleu Touraine",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbtouraine-midfi.mp3",
         "https://direct.francebleu.fr/live/fbtouraine-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbtouraine-midfi.mp3",
         "https://stream.radiofrance.fr/fbtouraine/fbtouraine.m3u8"
       ]
     },
@@ -5270,8 +5240,8 @@
     "name": "France Bleu Vaucluse",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/fbvaucluse-midfi.mp3",
         "https://direct.francebleu.fr/live/fbvaucluse-midfi.mp3",
+        "https://icecast.radiofrance.fr/fbvaucluse-midfi.mp3",
         "https://stream.radiofrance.fr/fbvaucluse/fbvaucluse.m3u8"
       ]
     },
@@ -5302,8 +5272,8 @@
     "name": "France Info",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/franceinfo-hifi.aac",
         "https://direct.franceinfo.fr/live/franceinfo-midfi.mp3",
+        "https://icecast.radiofrance.fr/franceinfo-hifi.aac",
         "https://icecast.radiofrance.fr/franceinfo-lofi.aac"
       ]
     },
@@ -5318,9 +5288,9 @@
     "name": "France Inter",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/franceinter-hifi.aac",
         "https://direct.franceinter.fr/live/franceinter-hifi.aac",
-        "https://icecast.radiofrance.fr/franceinter-midfi.mp3"
+        "https://icecast.radiofrance.fr/franceinter-hifi.aac",
+        "https://direct.franceinter.fr/live/franceinter-midfi.mp3"
       ]
     },
     "languages": [
@@ -5364,8 +5334,8 @@
     "name": "France Musique",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusique-hifi.aac",
+        "https://icecast.radiofrance.fr/francemusique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusique-midfi.mp3"
       ]
     },
@@ -5380,8 +5350,8 @@
     "name": "France Musique - Classique Easy",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueeasyclassique-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueeasyclassique-hifi.aac",
         "https://stream.radiofrance.fr/francemusiqueeasyclassique/francemusiqueeasyclassique.m3u8"
       ]
     },
@@ -5396,8 +5366,8 @@
     "name": "France Musique - Classique Plus",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueclassiqueplus-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueclassiqueplus-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueclassiqueplus-hifi.aac",
         "https://stream.radiofrance.fr/francemusiqueclassiqueplus/francemusiqueclassiqueplus.m3u8"
       ]
     },
@@ -5412,8 +5382,8 @@
     "name": "France Musique - Concerts Radio France",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-hifi.aac",
         "https://icecast.radiofrance.fr/francemusiqueconcertsradiofrance-midfi.mp3"
       ]
     },
@@ -5458,8 +5428,8 @@
     "name": "France Musique - La Contemporaine",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiquelacontemporaine-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiquelacontemporaine-hifi.aac",
         "https://stream.radiofrance.fr/francemusiquelacontemporaine/francemusiquelacontemporaine.m3u8"
       ]
     },
@@ -5474,8 +5444,8 @@
     "name": "France Musique La Jazz",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiquelajazz-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac",
         "https://stream.radiofrance.fr/francemusiquelajazz/francemusiquelajazz.m3u8"
       ]
     },
@@ -5490,8 +5460,8 @@
     "name": "France Musique Ocora Musiques du Monde",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/francemusiqueocoramonde-hifi.aac",
         "https://direct.francemusique.fr/live/francemusiqueocoramonde-hifi.mp3",
+        "https://icecast.radiofrance.fr/francemusiqueocoramonde-hifi.aac",
         "https://icecast.radiofrance.fr/francemusiqueocoramonde-midfi.mp3"
       ]
     },
@@ -5535,8 +5505,8 @@
     "name": "Fréquence 3",
     "sources": {
       "streams": [
-        "https://frequence3.net-radio.fr/frequence3-256.mp3",
-        "https://frequence3.net-radio.fr/frequence3-128.mp3"
+        "https://frequence3.net-radio.fr/frequence3-128.mp3",
+        "https://frequence3.net-radio.fr/frequence3-256.mp3"
       ]
     },
     "languages": [
@@ -5550,8 +5520,8 @@
     "name": "Fréquence 3 Dance",
     "sources": {
       "streams": [
-        "https://onair.net-radio.fr/frequence3dance.flac",
-        "https://frequence3.net-radio.fr/frequence3dance.mp3"
+        "https://frequence3.net-radio.fr/frequence3dance.mp3",
+        "https://onair.net-radio.fr/frequence3dance.flac"
       ]
     },
     "languages": [
@@ -5607,8 +5577,8 @@
     "name": "Fréquence 3 Urban",
     "sources": {
       "streams": [
-        "https://frequence3.net-radio.fr/frequence3urban.flac",
-        "https://frequence3.net-radio.fr/frequence3urban-128.mp3"
+        "https://frequence3.net-radio.fr/frequence3urban-128.mp3",
+        "https://frequence3.net-radio.fr/frequence3urban.flac"
       ]
     },
     "languages": [
@@ -5665,8 +5635,8 @@
     "name": "Fréquence K",
     "sources": {
       "streams": [
-        "https://frequencek.ice.infomaniak.ch/frequencek-128.mp3",
-        "https://frequencek.ice.infomaniak.ch/frequencek-64.aac"
+        "https://frequencek.ice.infomaniak.ch/frequencek-64.aac",
+        "https://frequencek.ice.infomaniak.ch/frequencek-128.mp3"
       ]
     },
     "languages": [
@@ -5738,9 +5708,9 @@
     "name": "Fréquence Plus",
     "sources": {
       "streams": [
-        "https://frequenceplus71.ice.infomaniak.ch/frequenceplus71-128.mp3",
         "https://freqplus.ice.infomaniak.ch/freqplus-high.mp3",
-        "https://frequenceplus71.ice.infomaniak.ch/frequenceplus71-64.aac"
+        "https://frequenceplus71.ice.infomaniak.ch/frequenceplus71-64.aac",
+        "https://frequenceplus71.ice.infomaniak.ch/frequenceplus71-128.mp3"
       ]
     },
     "languages": [
@@ -5797,20 +5767,6 @@
     "sources": {
       "streams": [
         "https://icecast.funradio.fr/fun-1-44-128"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tieQqk5ZY0wmw5",
-    "name": "Fun Radio Guadeloupe",
-    "sources": {
-      "streams": [
-        "https://listen.radioking.com/radio/154186/stream/194791"
       ]
     },
     "languages": [
@@ -5940,8 +5896,8 @@
     "name": "Galaxie Radio",
     "sources": {
       "streams": [
-        "https://www.radioking.com/play/galaxieradio",
-        "https://listen.radioking.com/radio/15684/stream/29075"
+        "https://listen.radioking.com/radio/15684/stream/29075",
+        "https://www.radioking.com/play/galaxieradio"
       ]
     },
     "languages": [
@@ -5972,20 +5928,6 @@
       "streams": [
         "https://listen.radioking.com/radio/15686/stream/29081",
         "https://www.radioking.com/play/galaxievintage"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BXPSaJTQE4y48g",
-    "name": "Gay Radio",
-    "sources": {
-      "streams": [
-        "https://srv.webradiomanager.fr:1285/stream"
       ]
     },
     "languages": [
@@ -6515,20 +6457,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Ziv9R30xXaivC9",
-    "name": "Gwoka Radio",
-    "sources": {
-      "streams": [
-        "https://ecmanager2.pro-fhi.net:1650/;"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xJZt6KvfHdNVhk",
     "name": "H2O Radio",
     "sources": {
@@ -6687,9 +6615,9 @@
     "name": "Hits 1",
     "sources": {
       "streams": [
-        "https://radio12.pro-fhi.net/live/Hits%201%20radio",
         "https://hits1-audiomediaradio.radioca.st/hits1",
-        "https://radio7.pro-fhi.net/radio/9006/hits1hd"
+        "https://radio7.pro-fhi.net/radio/9006/hits1hd",
+        "https://radio12.pro-fhi.net/live/Hits%201%20radio"
       ]
     },
     "languages": [
@@ -7394,8 +7322,8 @@
     "name": "Jazz Radio Gospel",
     "sources": {
       "streams": [
-        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3",
-        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac"
+        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac",
+        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3"
       ]
     },
     "languages": [
@@ -7797,12 +7725,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "EeUMkSali6sbf0",
+    "name": "King Dub Radio",
+    "sources": {
+      "streams": [
+        "https://london-dedicated.myautodj.com:8862/stream"
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "lzgVJp9UeiwSUK",
     "name": "Kiss FM",
     "sources": {
       "streams": [
-        "https://kissfm2.ice.infomaniak.ch/kissfm2-128.mp3",
-        "https://kissfm.ice.infomaniak.ch/kissfm-128.mp3"
+        "https://kissfm.ice.infomaniak.ch/kissfm-128.mp3",
+        "https://kissfm2.ice.infomaniak.ch/kissfm2-128.mp3"
       ]
     },
     "languages": [
@@ -7873,8 +7816,8 @@
     "name": "Kohina",
     "sources": {
       "streams": [
-        "https://player.kohina.com/icecast/stream.aac",
-        "https://kohina.duckdns.org/icecast/stream.ogg"
+        "https://kohina.duckdns.org/icecast/stream.ogg",
+        "https://player.kohina.com/icecast/stream.aac"
       ]
     },
     "languages": [
@@ -8244,8 +8187,8 @@
     "name": "Le Bon Mix",
     "sources": {
       "streams": [
-        "https://stream10.xdevel.com/audio13s976748-2017/stream/icecast.audio",
-        "https://stream10.xdevel.com/audio11s976748-2015/stream/icecast.audio"
+        "https://stream10.xdevel.com/audio11s976748-2015/stream/icecast.audio",
+        "https://stream10.xdevel.com/audio13s976748-2017/stream/icecast.audio"
       ]
     },
     "languages": [
@@ -8288,9 +8231,9 @@
     "name": "Le Grigri",
     "sources": {
       "streams": [
+        "https://listen.radioking.com/radio/139090/stream/179170",
         "https://listen.radioking.com/radio/139090/stream/273715",
-        "https://www.radioking.com/play/legrigri/273715",
-        "https://listen.radioking.com/radio/139090/stream/179170"
+        "https://www.radioking.com/play/legrigri/273715"
       ]
     },
     "languages": [
@@ -8318,8 +8261,8 @@
     "name": "Le Mellotron",
     "sources": {
       "streams": [
-        "https://www.lemellotron.com/stream",
-        "https://listen.radioking.com/radio/477719/stream/534044"
+        "https://listen.radioking.com/radio/477719/stream/534044",
+        "https://www.lemellotron.com/stream"
       ]
     },
     "languages": [
@@ -8591,8 +8534,8 @@
     "name": "M Radio",
     "sources": {
       "streams": [
-        "https://mfm.ice.infomaniak.ch/mfm-128.mp3",
-        "https://mfm.ice.infomaniak.ch/mfm-64.aac"
+        "https://mfm.ice.infomaniak.ch/mfm-64.aac",
+        "https://mfm.ice.infomaniak.ch/mfm-128.mp3"
       ]
     },
     "languages": [
@@ -8858,8 +8801,8 @@
     "name": "M Radio Nouveautés",
     "sources": {
       "streams": [
-        "https://mfmwr-012.ice.infomaniak.ch/mfmwr-012.mp3",
-        "https://mfmwr-005.ice.infomaniak.ch/mfmwr-005.mp3"
+        "https://mfmwr-005.ice.infomaniak.ch/mfmwr-005.mp3",
+        "https://mfmwr-012.ice.infomaniak.ch/mfmwr-012.mp3"
       ]
     },
     "languages": [
@@ -9000,20 +8943,6 @@
     "sources": {
       "streams": [
         "https://live.m40radio.fr/listen/m40-80s/m40-80s-128.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1ECcfBsbUgX8J7",
-    "name": "M40 by Oskana",
-    "sources": {
-      "streams": [
-        "https://live.m40radio.fr/listen/m40-by-oskana/m40-by-oskana-128.mp3"
       ]
     },
     "languages": [
@@ -9239,9 +9168,9 @@
     "name": "Magic Radio",
     "sources": {
       "streams": [
-        "https://mp3.magic-radio.net/flac",
         "https://mp3.magic-radio.net/",
-        "https://mp3.magic-radio.net/320"
+        "https://mp3.magic-radio.net/320",
+        "https://mp3.magic-radio.net/flac"
       ]
     },
     "languages": [
@@ -9339,8 +9268,8 @@
     "name": "Maxi 80",
     "sources": {
       "streams": [
-        "https://audio1.maxi80.com/;",
-        "https://audio1.maxi80.com/"
+        "https://audio1.maxi80.com/",
+        "https://audio1.maxi80.com/;"
       ]
     },
     "languages": [
@@ -9425,8 +9354,8 @@
     "name": "MBS Classic Gold",
     "sources": {
       "streams": [
-        "https://mbs.ice.infomaniak.ch/mbs-128.mp3",
-        "https://mbs.ice.infomaniak.ch/mbs-96.aac"
+        "https://mbs.ice.infomaniak.ch/mbs-96.aac",
+        "https://mbs.ice.infomaniak.ch/mbs-128.mp3"
       ]
     },
     "languages": [
@@ -9556,7 +9485,6 @@
     "name": "Mistral FM",
     "sources": {
       "streams": [
-        "https://mistralfmaubagne.ice.infomaniak.ch/mistralfmaubagne-128.mp3",
         "https://mistralfmnice.ice.infomaniak.ch/mistralfmnice-192.mp3"
       ]
     },
@@ -9680,20 +9608,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2j1ev3LqhYUxRy",
-    "name": "Mona FM Plus de Fiesta",
-    "sources": {
-      "streams": [
-        "https://www.radioking.com/play/mona-fm-plus-de-fiesta"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "UwCeIEUMh0k3v0",
     "name": "Montagne FM",
     "sources": {
@@ -9726,8 +9640,8 @@
     "name": "Mouv'",
     "sources": {
       "streams": [
-        "https://icecast.radiofrance.fr/mouv-hifi.aac",
         "https://direct.mouv.fr/live/mouv-midfi.mp3",
+        "https://icecast.radiofrance.fr/mouv-hifi.aac",
         "https://icecast.radiofrance.fr/mouv-midfi.mp3"
       ]
     },
@@ -10560,8 +10474,8 @@
     "name": "Nouvo Nova",
     "sources": {
       "streams": [
-        "https://nova-nouvo.ice.infomaniak.ch/nova-nouvo-256.aac",
-        "https://nova-nouvo.ice.infomaniak.ch/nova-nouvo-128.mp3"
+        "https://nova-nouvo.ice.infomaniak.ch/nova-nouvo-128.mp3",
+        "https://nova-nouvo.ice.infomaniak.ch/nova-nouvo-256.aac"
       ]
     },
     "languages": [
@@ -10589,8 +10503,8 @@
     "name": "Nova Danse",
     "sources": {
       "streams": [
-        "https://nova-dance.ice.infomaniak.ch/nova-dance-256.aac",
-        "https://nova-dance.ice.infomaniak.ch/nova-dance-128.mp3"
+        "https://nova-dance.ice.infomaniak.ch/nova-dance-128.mp3",
+        "https://nova-dance.ice.infomaniak.ch/nova-dance-256.aac"
       ]
     },
     "languages": [
@@ -10604,8 +10518,8 @@
     "name": "Nova Hip-Hop",
     "sources": {
       "streams": [
-        "https://nova-odn.ice.infomaniak.ch/nova-odn-256.aac",
-        "https://nova-odn.ice.infomaniak.ch/nova-odn-128.mp3"
+        "https://nova-odn.ice.infomaniak.ch/nova-odn-128.mp3",
+        "https://nova-odn.ice.infomaniak.ch/nova-odn-256.aac"
       ]
     },
     "languages": [
@@ -10619,8 +10533,8 @@
     "name": "Nova Reggae",
     "sources": {
       "streams": [
-        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac",
-        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-128.mp3"
+        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-128.mp3",
+        "https://nova-reggae.ice.infomaniak.ch/nova-reggae-256.aac"
       ]
     },
     "languages": [
@@ -10634,8 +10548,8 @@
     "name": "Nova Soul",
     "sources": {
       "streams": [
-        "https://nova-soul.ice.infomaniak.ch/nova-soul-256.aac",
-        "https://nova-soul.ice.infomaniak.ch/nova-soul-128.mp3"
+        "https://nova-soul.ice.infomaniak.ch/nova-soul-128.mp3",
+        "https://nova-soul.ice.infomaniak.ch/nova-soul-256.aac"
       ]
     },
     "languages": [
@@ -10664,20 +10578,6 @@
     "sources": {
       "streams": [
         "https://streaming.nrjaudio.fm/oumvnn8fnozc"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bPU64qAc5Tmngi",
-    "name": "NRJ 10 Ans de Hits",
-    "sources": {
-      "streams": [
-        "https://streaming.nrjaudio.fm/ou7xztf3s5gi"
       ]
     },
     "languages": [
@@ -11661,20 +11561,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6infPVWORAnBsp",
-    "name": "NRJ Les Hits de la Rentrée",
-    "sources": {
-      "streams": [
-        "https://streaming.nrjaudio.fm/ou87opgk7oiu"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "JTOiYviIhZdBN4",
     "name": "NRJ Linkin Park",
     "sources": {
@@ -11791,8 +11677,8 @@
     "name": "NRJ New Hits Friday",
     "sources": {
       "streams": [
-        "https://streaming.nrjaudio.fm/ousgaom4z85f",
-        "https://streaming.nrjaudio.fm/ou8vstgk7oiu"
+        "https://streaming.nrjaudio.fm/ou8vstgk7oiu",
+        "https://streaming.nrjaudio.fm/ousgaom4z85f"
       ]
     },
     "languages": [
@@ -12271,9 +12157,9 @@
     "name": "Open Sky",
     "sources": {
       "streams": [
-        "https://audio.opensky.radio:8082/stream96",
         "https://audio.opensky.radio:8082/stream",
-        "https://audio.opensky.radio:8082/flac"
+        "https://audio.opensky.radio:8082/stream128",
+        "https://audio.opensky.radio:8082/stream96"
       ]
     },
     "languages": [
@@ -12386,8 +12272,8 @@
     "name": "OÜI FM Garage Rock",
     "sources": {
       "streams": [
-        "https://ouifmgaragerock.ice.infomaniak.ch/ouifmgaragerock-128.mp3",
-        "https://ouifmgaragerock.ice.infomaniak.ch/ouifmgaragerock-64.aac"
+        "https://ouifmgaragerock.ice.infomaniak.ch/ouifmgaragerock-64.aac",
+        "https://ouifmgaragerock.ice.infomaniak.ch/ouifmgaragerock-128.mp3"
       ]
     },
     "languages": [
@@ -12653,8 +12539,8 @@
     "name": "Phare FM Hits",
     "sources": {
       "streams": [
-        "https://str0.creacast.com/pharefmhits",
-        "https://str0.creacast.com/pharefm_ebene"
+        "https://str0.creacast.com/pharefm_ebene",
+        "https://str0.creacast.com/pharefmhits"
       ]
     },
     "languages": [
@@ -12696,8 +12582,8 @@
     "name": "Phaune Radio",
     "sources": {
       "streams": [
-        "https://stream.phauneradio.com/phaune_256",
-        "https://stream.phauneradio.com/phaune_128"
+        "https://stream.phauneradio.com/phaune_128",
+        "https://stream.phauneradio.com/phaune_256"
       ]
     },
     "languages": [
@@ -12769,8 +12655,8 @@
     "name": "Playlist Music Radio",
     "sources": {
       "streams": [
-        "https://radio13.pro-fhi.net/listen/pdpyrses/stream.mp3",
-        "https://radio13.pro-fhi.net/listen-pdpyrses-stream.mp3"
+        "https://radio13.pro-fhi.net/listen-pdpyrses-stream.mp3",
+        "https://radio13.pro-fhi.net/listen/pdpyrses/stream.mp3"
       ]
     },
     "languages": [
@@ -12941,8 +12827,8 @@
     "name": "PulsRadio 2000",
     "sources": {
       "streams": [
-        "https://sc6.gergosnet.com/puls00HD.mp3",
-        "https://sc6.gergosnet.com:80/puls00AAC64.mp3"
+        "https://sc6.gergosnet.com:80/puls00AAC64.mp3",
+        "https://sc6.gergosnet.com/puls00HD.mp3"
       ]
     },
     "languages": [
@@ -12970,8 +12856,8 @@
     "name": "PulsRadio Trance",
     "sources": {
       "streams": [
-        "https://sc4.gergosnet.com/pulstranceHD.mp3",
-        "https://icecastlb.pulsradio.com/pulstranceHD.mp3"
+        "https://icecastlb.pulsradio.com/pulstranceHD.mp3",
+        "https://sc4.gergosnet.com/pulstranceHD.mp3"
       ]
     },
     "languages": [
@@ -13319,6 +13205,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sloujtUXul68qr",
+    "name": "Radio Aviva",
+    "sources": {
+      "streams": [
+        "https://radio13.pro-fhi.net/listen-tpgmxyoe-stream.mp3"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9vQ15Hgrx6Bj30",
     "name": "Radio Balises",
     "sources": {
@@ -13476,6 +13376,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZXxG4Oqcb4c3a0",
+    "name": "Radio Brony",
+    "sources": {
+      "streams": [
+        "https://radio.radiobrony.fr/mp3",
+        "https://radiobrony.live/aac",
+        "https://radio.radiobrony.fr/ogg"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "UlkfeXQliEkJTx",
     "name": "Radio Broussaille",
     "sources": {
@@ -13579,8 +13495,8 @@
     "name": "Radio Campus Lille",
     "sources": {
       "streams": [
-        "https://radiocampuslille.ice.infomaniak.ch/radiocampuslille-128",
-        "https://radiocampuslille.ice.infomaniak.ch/radiocampuslille-96.aac"
+        "https://radiocampuslille.ice.infomaniak.ch/radiocampuslille-96.aac",
+        "https://radiocampuslille.ice.infomaniak.ch/radiocampuslille-128"
       ]
     },
     "languages": [
@@ -13763,8 +13679,8 @@
     "name": "Radio Classique",
     "sources": {
       "streams": [
-        "https://str0.creacast.com/classique1",
-        "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"
+        "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3",
+        "https://str0.creacast.com/classique1"
       ]
     },
     "languages": [
@@ -14037,8 +13953,8 @@
     "name": "Radio Doudou",
     "sources": {
       "streams": [
-        "https://www.radioking.com/play/radio-doudou",
-        "https://listen.radioking.com/radio/11565/stream/22961"
+        "https://listen.radioking.com/radio/11565/stream/22961",
+        "https://www.radioking.com/play/radio-doudou"
       ]
     },
     "languages": [
@@ -14389,23 +14305,9 @@
     "name": "Radio FG",
     "sources": {
       "streams": [
-        "https://n13.rcs.revma.com/7081n2b6p98uv",
+        "https://n10a-eu.rcs.revma.com/7081n2b6p98uv",
         "https://radiofg.impek.com/fg.mp3",
-        "https://n10a-eu.rcs.revma.com/7081n2b6p98uv"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dYD3QuVpsCt0ye",
-    "name": "Radio Fil de l'eau",
-    "sources": {
-      "streams": [
-        "https://hosting.studioradiomedia.fr:2495/stream"
+        "https://n13.rcs.revma.com/7081n2b6p98uv"
       ]
     },
     "languages": [
@@ -14841,20 +14743,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HjK846Xoxc5cEE",
-    "name": "Radio Kol Hachalom",
-    "sources": {
-      "streams": [
-        "https://radiokolhachalom.ice.infomaniak.ch/radiokolhachalom-high.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "PlpIVLFuuNxCLt",
     "name": "Radio Kreiz Breizh",
     "sources": {
@@ -14902,8 +14790,8 @@
     "name": "Radio Lapurdi Irratia",
     "sources": {
       "streams": [
-        "https://stric6.streamakaci.com/radiolapurdi.mp3",
-        "https://direct.lapurdi.net/radio-lapurdi"
+        "https://direct.lapurdi.net/radio-lapurdi",
+        "https://stric6.streamakaci.com/radiolapurdi.mp3"
       ]
     },
     "languages": [
@@ -14932,8 +14820,8 @@
     "name": "Radio Latitude",
     "sources": {
       "streams": [
-        "https://latitude.ice.infomaniak.ch/troyes.aac",
-        "https://latitude.ice.infomaniak.ch/latitude-128"
+        "https://latitude.ice.infomaniak.ch/latitude-128",
+        "https://latitude.ice.infomaniak.ch/troyes.aac"
       ]
     },
     "languages": [
@@ -15118,8 +15006,8 @@
     "name": "Radio Mont-Blanc 97.4 FM",
     "sources": {
       "streams": [
-        "https://radiomontblanc1.ice.infomaniak.ch/radiomontblanc1-128.mp3",
-        "https://radiomontblanc1.ice.infomaniak.ch/radiomontblanc1-64.aac"
+        "https://radiomontblanc1.ice.infomaniak.ch/radiomontblanc1-64.aac",
+        "https://radiomontblanc1.ice.infomaniak.ch/radiomontblanc1-128.mp3"
       ]
     },
     "languages": [
@@ -15210,20 +15098,6 @@
     "languages": [
       "fra",
       "oci"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XuCvV1c9ucEG7f",
-    "name": "Radio Nord Bretagne 100.5 FM",
-    "sources": {
-      "streams": [
-        "https://radionordbretagne.ice.infomaniak.ch/radionordbretagne.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
     ],
     "country": "fr",
     "isGeoBlocked": false
@@ -16026,8 +15900,8 @@
     "name": "Radio Scoop Bourg-en-Bresse",
     "sources": {
       "streams": [
-        "https://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-128.mp3",
-        "https://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-64.aac"
+        "https://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-64.aac",
+        "https://radioscoopbourg-en-bresse.ice.infomaniak.ch/radioscoop-bourg-128.mp3"
       ]
     },
     "languages": [
@@ -16254,20 +16128,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/nesckintyb8uv"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Uyy03hH5vwTlFS",
-    "name": "Radio Sofaïa Altitude",
-    "sources": {
-      "streams": [
-        "https://radiosofaia.ice.infomaniak.ch/radiosofaia-high.aac"
       ]
     },
     "languages": [
@@ -16535,8 +16395,8 @@
     "name": "Radio Top Side",
     "sources": {
       "streams": [
-        "https://www.radioking.com/play/radio-top-side/275656",
-        "https://radiotopside.ice.infomaniak.ch/radiotopside-128"
+        "https://radiotopside.ice.infomaniak.ch/radiotopside-128",
+        "https://www.radioking.com/play/radio-top-side/275656"
       ]
     },
     "languages": [
@@ -16574,26 +16434,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "MVUNrH6384cpBV",
-    "name": "Radio Troutrou",
-    "sources": {
-      "streams": [
-        "https://www.radioking.com/play/radio-troutrou/413698"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QrpN0eePwHQwXS",
     "name": "Radio U",
     "sources": {
       "streams": [
-        "https://icecast.infini.fr:8443/radiou.mp3",
-        "https://icecast.infini.fr:8000/radiou.mp3"
+        "https://icecast.infini.fr:8000/radiou.mp3",
+        "https://icecast.infini.fr:8443/radiou.mp3"
       ]
     },
     "languages": [
@@ -17298,8 +17144,8 @@
     "name": "RDL Radio",
     "sources": {
       "streams": [
-        "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3",
-        "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-64.aac"
+        "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-64.aac",
+        "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3"
       ]
     },
     "languages": [
@@ -17581,8 +17427,8 @@
     "name": "RFI Musique",
     "sources": {
       "streams": [
-        "https://rfimusiquemonde96k.ice.infomaniak.ch/rfimusiquemonde-96k.mp3",
-        "https://rfimusiquemonde64k.ice.infomaniak.ch/rfimusiquemonde-64k.mp3"
+        "https://rfimusiquemonde64k.ice.infomaniak.ch/rfimusiquemonde-64k.mp3",
+        "https://rfimusiquemonde96k.ice.infomaniak.ch/rfimusiquemonde-96k.mp3"
       ]
     },
     "languages": [
@@ -18103,8 +17949,8 @@
     "name": "RLP 102.3",
     "sources": {
       "streams": [
-        "https://direct.radioslibresenperigord.com/rlp.192.mp3",
-        "https://direct.radioslibresenperigord.com/rlp.64.aac"
+        "https://direct.radioslibresenperigord.com/rlp.64.aac",
+        "https://direct.radioslibresenperigord.com/rlp.192.mp3"
       ]
     },
     "languages": [
@@ -18189,8 +18035,8 @@
     "name": "Roots Legacy Radio",
     "sources": {
       "streams": [
-        "https://l.rootslegacy.fr/mp3test",
-        "https://l.rootslegacy.fr/;"
+        "https://l.rootslegacy.fr/;",
+        "https://l.rootslegacy.fr/mp3test"
       ]
     },
     "languages": [
@@ -18521,8 +18367,8 @@
     "name": "Sensuelle Radio",
     "sources": {
       "streams": [
-        "https://radio10.pro-fhi.net/live/SENSUELLERADIO",
-        "https://listen.openstream.co/3119/audio"
+        "https://listen.openstream.co/3119/audio",
+        "https://radio10.pro-fhi.net/live/SENSUELLERADIO"
       ]
     },
     "languages": [
@@ -18812,9 +18658,9 @@
     "name": "Sud Radio",
     "sources": {
       "streams": [
-        "https://ice.creacast.com/sudradio_aac",
         "https://ice.creacast.com/sudradio",
-        "https://live.sudradio.fr/sudradio-mp3-128"
+        "https://live.sudradio.fr/sudradio-mp3-128",
+        "https://ice.creacast.com/sudradio_aac"
       ]
     },
     "languages": [
@@ -19415,20 +19261,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "j8dsz1r6gUU2BZ",
-    "name": "Udshu Radio",
-    "sources": {
-      "streams": [
-        "https://io.waves.pw/radio.ogg"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "W447GyVDWUvsJe",
     "name": "Urban Hit à l'ancienne",
     "sources": {
@@ -19701,8 +19533,8 @@
     "name": "Virage Radio",
     "sources": {
       "streams": [
-        "https://virageradio.ice.infomaniak.ch/virageradio-natio.mp3",
-        "https://virageradio.ice.infomaniak.ch/virageradio-high.mp3"
+        "https://virageradio.ice.infomaniak.ch/virageradio-high.mp3",
+        "https://virageradio.ice.infomaniak.ch/virageradio-natio.mp3"
       ]
     },
     "languages": [

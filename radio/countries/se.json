@@ -103,8 +103,8 @@
     "name": "Country Rocks Radio",
     "sources": {
       "streams": [
-        "https://stream.dbmedia.se/crrMP3",
-        "https://stream.dbmedia.se/crr96"
+        "https://stream.dbmedia.se/crr96",
+        "https://stream.dbmedia.se/crrMP3"
       ]
     },
     "languages": [
@@ -133,9 +133,9 @@
     "name": "Dansbandskanalen",
     "sources": {
       "streams": [
-        "https://stream.dbmedia.se/dbkMP3",
+        "https://fm09-ice.stream.khz.se/fm09_mp3",
         "https://stream.dbmedia.se/dbk96",
-        "https://fm09-ice.stream.khz.se/fm09_mp3"
+        "https://stream.dbmedia.se/dbkMP3"
       ]
     },
     "languages": [
@@ -206,8 +206,8 @@
     "name": "Guldkanalen 60-tal",
     "sources": {
       "streams": [
-        "https://stream.dbmedia.se/gk60talMP3",
-        "https://stream.dbmedia.se/gk60tal96"
+        "https://stream.dbmedia.se/gk60tal96",
+        "https://stream.dbmedia.se/gk60talMP3"
       ]
     },
     "languages": [
@@ -235,8 +235,8 @@
     "name": "Guldkanalen 80-tal",
     "sources": {
       "streams": [
-        "https://stream.dbmedia.se/gk80talMP3",
-        "https://stream.dbmedia.se/gk80tal96"
+        "https://stream.dbmedia.se/gk80tal96",
+        "https://stream.dbmedia.se/gk80talMP3"
       ]
     },
     "languages": [
@@ -250,8 +250,8 @@
     "name": "Guldkanalen 90-tal",
     "sources": {
       "streams": [
-        "https://stream.dbmedia.se/gk90talMP3",
-        "https://stream.dbmedia.se/gk90tal96"
+        "https://stream.dbmedia.se/gk90tal96",
+        "https://stream.dbmedia.se/gk90talMP3"
       ]
     },
     "languages": [
@@ -365,20 +365,6 @@
     "sources": {
       "streams": [
         "https://fm03-ice.stream.khz.se/fm03_mp3"
-      ]
-    },
-    "languages": [
-      "swe"
-    ],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7DfSjNz0o8O1Re",
-    "name": "Mix Megapol",
-    "sources": {
-      "streams": [
-        "https://edge-bauerse-03-gos2.sharp-stream.com/mixmegapol_instream_se_mp3"
       ]
     },
     "languages": [
@@ -882,27 +868,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mlsdkmixzFk2Cp",
-    "name": "Sveriges Radio Ekot",
-    "sources": {
-      "streams": [
-        "https://live1.sr.se/ekotdirekt-aac-320"
-      ]
-    },
-    "languages": [
-      "swe"
-    ],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "20vpwxYzY6xMCD",
     "name": "Sveriges Radio P1",
     "sources": {
       "streams": [
         "https://edge1.sr.se/p1-aac-320",
-        "https://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http",
-        "https://live1.sr.se/p1-aac-320"
+        "https://live1.sr.se/p1-aac-320",
+        "https://live1.sr.se/p1-mp3-96"
       ]
     },
     "languages": [
@@ -916,7 +888,6 @@
     "name": "Sveriges Radio P2",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p2-aac-320",
         "https://edge1.sr.se/p2-flac",
         "https://live1.sr.se/p2-flac"
       ]
@@ -947,8 +918,7 @@
     "sources": {
       "streams": [
         "https://edge1.sr.se/p3-aac-320",
-        "https://live1.sr.se/p3-aac-320",
-        "https://live1.sr.se/p3-mp3-96"
+        "https://live1.sr.se/p3-aac-320"
       ]
     },
     "languages": [
@@ -976,7 +946,6 @@
     "name": "Sveriges Radio P4 Blekinge",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4blek-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4blek.m3u8"
       ]
     },
@@ -1020,7 +989,6 @@
     "name": "Sveriges Radio P4 Göteborg",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4gbg-aac-320",
         "https://ljud1-cdn.sr.se/lc/p4gbg.m3u8"
       ]
     },
@@ -1049,7 +1017,6 @@
     "name": "Sveriges Radio P4 Halland",
     "sources": {
       "streams": [
-        "https://sverigesradio.se/topsy/ljudfil/srse/8266576.mp3",
         "https://ljud1-cdn.sr.se/lc/p4hall.m3u8"
       ]
     },
@@ -1064,7 +1031,6 @@
     "name": "Sveriges Radio P4 Jämtland",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4jmtl-aac-320",
         "https://ljud1-cdn.sr.se/lc/p4jmtl.m3u8"
       ]
     },
@@ -1093,7 +1059,6 @@
     "name": "Sveriges Radio P4 Kalmar",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4kalm-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4kalm.m3u8"
       ]
     },
@@ -1108,7 +1073,6 @@
     "name": "Sveriges Radio P4 Kristianstad",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4krist-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4krist.m3u8"
       ]
     },
@@ -1137,7 +1101,6 @@
     "name": "Sveriges Radio P4 Malmöhus",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4malm-mp3-96",
         "https://sverigesradio.se/topsy/direkt/207-hi.mp3",
         "https://ljud1-cdn.sr.se/lc/p4malm.m3u8"
       ]
@@ -1181,7 +1144,6 @@
     "name": "Sveriges Radio P4 Östergötland",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4ostg-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4ostg.m3u8"
       ]
     },
@@ -1312,7 +1274,6 @@
     "name": "Sveriges Radio P4 Västerbotten",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4vbtn-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4vbtn.m3u8"
       ]
     },
@@ -1327,8 +1288,6 @@
     "name": "Sveriges Radio P4 Västernorrland",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4vnrl-mp3-96",
-        "https://live1.sr.se/p4vnrl-aac-320",
         "https://ljud1-cdn.sr.se/lc/p4vnrl.m3u8"
       ]
     },
@@ -1343,22 +1302,7 @@
     "name": "Sveriges Radio P4 Västmanland",
     "sources": {
       "streams": [
-        "https://live1.sr.se/p4vstm-mp3-96",
         "https://ljud1-cdn.sr.se/lc/p4vstm.m3u8"
-      ]
-    },
-    "languages": [
-      "swe"
-    ],
-    "country": "se",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7k0wmVsk9jZAiw",
-    "name": "Sveriges Radio P6",
-    "sources": {
-      "streams": [
-        "https://live1.sr.se/p6-aac-320"
       ]
     },
     "languages": [

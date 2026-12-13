@@ -317,9 +317,9 @@
     "name": "Antyradio",
     "sources": {
       "streams": [
+        "https://an.cdn.eurozet.pl/ant-web.mp3",
         "https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
-        "https://an02.cdn.eurozet.pl/ant-web.mp3",
-        "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx"
+        "https://an02.cdn.eurozet.pl/ant-web.mp3"
       ]
     },
     "languages": [
@@ -419,8 +419,8 @@
     "sources": {
       "streams": [
         "https://bdpstrock.hu/live_320.mp3",
-        "https://s2.audiostream.hu/bdpstrock_FLAC",
-        "https://bdpstrock.hu/live.mp3"
+        "https://bdpstrock.hu/live.mp3",
+        "https://s2.audiostream.hu/bdpstrock_FLAC"
       ]
     },
     "languages": [
@@ -776,9 +776,9 @@
     "name": "delta radio Föhnfrisur",
     "sources": {
       "streams": [
+        "https://deltaradio.streamabc.net/regc-deltahardheavy-aacplus-64-4332345?sABC=6o1q8p9n%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797098650",
         "https://streams.deltaradio.de/delta-foehnfrisur/mp3-192/mediaplayerdeltaradio",
-        "https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6nso2505%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1794843909",
-        "https://deltaradio.streamabc.net/regc-deltahardheavy-aacplus-64-4332345?sABC=6nso24ss%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1794843903"
+        "https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6o1q6p4o%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797090379"
       ]
     },
     "languages": [
@@ -792,9 +792,9 @@
     "name": "Distorsión FM",
     "sources": {
       "streams": [
-        "https://radioemisoras.cl/distorsion.mp3",
+        "https://radioemisoras.cl/distorsion.flac",
         "https://tunein.radiomaniacos.cl/distorsion.mp3",
-        "https://radioemisoras.cl/distorsion.flac"
+        "https://radioemisoras.cl/distorsion.mp3"
       ]
     },
     "languages": [
@@ -1035,9 +1035,9 @@
     "name": "FluxFM MetalFM",
     "sources": {
       "streams": [
+        "https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871",
         "https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971",
-        "https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6nso2007%230%236rpss038nqr8rq96q0145688375p5296%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1794842631",
-        "https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871"
+        "https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o1q7572%230%236rpss038nqr8rq96q0145688375p5296%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797092722"
       ]
     },
     "languages": [
@@ -1323,9 +1323,9 @@
     "name": "KINK Distortion",
     "sources": {
       "streams": [
-        "https://29033.live.streamtheworld.com/KINK_DISTORTION_SC",
-        "https://28983.live.streamtheworld.com/KINK_DISTORTION_SC",
-        "https://28973.live.streamtheworld.com/KINK_DISTORTIONAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DISTORTIONAAC_SC",
+        "https://22333.live.streamtheworld.com/KINK_DISTORTION_SC",
+        "https://29093.live.streamtheworld.com/KINK_DISTORTION_SC"
       ]
     },
     "languages": [
@@ -1510,8 +1510,8 @@
     "name": "Metal Only",
     "sources": {
       "streams": [
-        "https://nordic.streampanel.cloud/stream",
         "https://metal-only.sp.radio.fm/stream",
+        "https://nordic.streampanel.cloud/stream",
         "https://metalonly.sp.radio.fm/stream"
       ]
     },
@@ -1891,20 +1891,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zfEX3aIQpuonL4",
-    "name": "On the Rocks",
-    "sources": {
-      "streams": [
-        "https://on_the_rocks.stream.laut.fm/on_the_rocks"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "hcPWuyZhK4mjOx",
     "name": "Pain",
     "sources": {
@@ -1975,6 +1961,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "nlGB2GpH00mPRH",
+    "name": "Primordial Radio",
+    "sources": {
+      "streams": [
+        "https://fr1-play.adtonos.com/8108/thisisprimordial",
+        "https://play.adtonos.com/thisisprimordial"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "BT232X0I0zGpMi",
     "name": "Prog Palace Radio - The Armory",
     "sources": {
@@ -2035,7 +2036,7 @@
     "name": "R.SA - Rockzirkus",
     "sources": {
       "streams": [
-        "https://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=6nso145n%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1794839642"
+        "https://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=6o1q83np%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797096364"
       ]
     },
     "languages": [
@@ -2091,9 +2092,9 @@
     "name": "Rádio Beat",
     "sources": {
       "streams": [
+        "https://icecast1.play.cz/beat64.mp3",
         "https://icecast2.play.cz/beat128aac",
-        "https://icecast2.play.cz/radiobeat128.mp3",
-        "https://icecast1.play.cz/beat64.mp3"
+        "https://icecast2.play.cz/radiobeat128.mp3"
       ]
     },
     "languages": [
@@ -2107,9 +2108,9 @@
     "name": "RADIO BOB!",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/bob-live/aac-64/mediaplayer",
         "https://streams.radiobob.de/bob-live/mp3-192/streams.radiobob.de",
-        "https://streams.radiobob.de/bob-national/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/bob-national/mp3-192/streams.radiobob.de"
+        "https://streams.radiobob.de/bob-national/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2123,9 +2124,9 @@
     "name": "RADIO BOB! AC/DC Collection",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/bob-acdc/mp3-192/homepage",
-        "https://streams.radiobob.de/bob-acdc/mp3-128/streams.radiobob.de/%20",
-        "https://streams.radiobob.de/bob-acdc/aac-64/mediaplayer"
+        "https://streams.radiobob.de/bob-acdc/aac-64/mediaplayer",
+        "https://streams.radiobob.de/bob-acdc/aac-64/onlineradiobox",
+        "https://streams.radiobob.de/bob-acdc/mp3-128/streams.radiobob.de/%20"
       ]
     },
     "languages": [
@@ -2139,9 +2140,9 @@
     "name": "RADIO BOB! Death Metal",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/deathmetal/mp3-192/mediaplayer",
+        "https://streams.radiobob.de/deathmetal/mp3-128/streams.radiobob.de",
         "https://streams.radiobob.de/deathmetal/mp3-192/homepage",
-        "https://streams.radiobob.de/deathmetal/mp3-192/streams.radiobob.de"
+        "https://streams.radiobob.de/deathmetal/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2155,9 +2156,9 @@
     "name": "RADIO BOB! Harte Saite",
     "sources": {
       "streams": [
-        "https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6nso1176%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1794838902",
-        "https://streams.radiobob.de/bob-hartesaite/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/bob-hartesaite/mp3-192/streams.radiobob.de"
+        "https://streams.radiobob.de/bob-hartesaite/aac-64/mediaplayer",
+        "https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6o1q79ns%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797093807",
+        "https://streams.radiobob.de/bob-hartesaite/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2171,9 +2172,9 @@
     "name": "RADIO BOB! Metal",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/bob-metal/aac-64/mediaplayer",
         "https://streams.radiobob.de/bob-metal/mp3-192/homepage",
-        "https://streams.radiobob.de/bob-metal/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de"
+        "https://streams.radiobob.de/bob-metal/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2187,9 +2188,9 @@
     "name": "RADIO BOB! Metalcore",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/metalcore/aac-64/mediaplayer",
         "https://streams.radiobob.de/metalcore/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de",
-        "https://streams.radiobob.de/metalcore/aac-64/mediaplayer"
+        "https://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de"
       ]
     },
     "languages": [
@@ -2203,9 +2204,9 @@
     "name": "RADIO BOB! Metallica",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/metallica/mp3-192/mediaplayer",
+        "https://streams.radiobob.de/metallica/aac-64/mediaplayer",
         "https://streams.radiobob.de/metallica/mp3-192/homepage",
-        "https://streams.radiobob.de/metallica/aac-64/mediaplayer"
+        "https://streams.radiobob.de/metallica/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2219,9 +2220,9 @@
     "name": "RADIO BOB! Mittelalter Rock",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/mittelalter/mp3-128/streams.radiobob.de",
         "https://streams.radiobob.de/mittelalter/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/mittelalter/mp3-192/streams.radiobob.de",
-        "https://streams.radiobob.de/mittelalter/mp3-128/streams.radiobob.de"
+        "https://streams.radiobob.de/mittelalter/mp3-192/streams.radiobob.de"
       ]
     },
     "languages": [
@@ -2249,9 +2250,9 @@
     "name": "RADIO BOB! Nu Metal",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/numetal/aac-64",
         "https://streams.radiobob.de/numetal/mp3-192",
-        "https://streams.radiobob.de/numetal/mp3-192/streams.radiobob.de",
-        "https://streams.radiobob.de/numetal/aac-64"
+        "https://streams.radiobob.de/numetal/mp3-192/streams.radiobob.de"
       ]
     },
     "languages": [
@@ -2280,8 +2281,8 @@
     "name": "RADIO BOB! Rockparty",
     "sources": {
       "streams": [
+        "https://streams.radiobob.de/rockparty/aac-64/mediaplayer",
         "https://streams.radiobob.de/rockparty/mp3-192/homepage",
-        "https://streams.radiobob.de/rockparty/mp3-192/streams.radiobob.de",
         "https://streams.radiobob.de/rockparty/mp3-192/mediaplayer"
       ]
     },
@@ -2312,9 +2313,9 @@
     "name": "RADIO BOB! Wacken Radio",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de",
+        "https://streams.radiobob.de/bob-wacken/aac-64/radiosure",
         "https://streams.radiobob.de/bob-wacken/mp3-192/radiode",
-        "https://streams.radiobob.de/bob-wacken/aac-64/radiosure"
+        "https://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de"
       ]
     },
     "languages": [
@@ -2343,8 +2344,8 @@
     "name": "Radio Diabolus",
     "sources": {
       "streams": [
-        "https://dunkelhost.com:7800/stream",
-        "https://dunkelhost.com:7800/isdn"
+        "https://dunkelhost.com:7800/isdn",
+        "https://dunkelhost.com:7800/stream"
       ]
     },
     "languages": [
@@ -2603,8 +2604,8 @@
     "name": "Radio Regenbogen - Metal",
     "sources": {
       "streams": [
-        "https://streams.regenbogen.de/rr-metal-128-mp3",
-        "https://streams.regenbogen.de/rr-metal-128-aac"
+        "https://streams.regenbogen.de/rr-metal-128-aac",
+        "https://streams.regenbogen.de/rr-metal-128-mp3"
       ]
     },
     "languages": [
@@ -2618,8 +2619,8 @@
     "name": "Radio Rock",
     "sources": {
       "streams": [
-        "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8",
-        "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8"
+        "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8",
+        "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2633,8 +2634,8 @@
     "name": "Radio Rock",
     "sources": {
       "streams": [
-        "https://rrock.fluidstream.eu/radiorock.aac",
-        "https://onlineradiobox.com/json/it/radiorock/play"
+        "https://onlineradiobox.com/json/it/radiorock/play",
+        "https://rrock.fluidstream.eu/radiorock.aac"
       ]
     },
     "languages": [
@@ -2648,8 +2649,8 @@
     "name": "Radio Rock",
     "sources": {
       "streams": [
-        "https://live-bauerno.sharp-stream.com/radiorock_no_mp3",
-        "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
+        "https://live-bauerno.sharp-stream.com/radiorock_no_aac",
+        "https://live-bauerno.sharp-stream.com/radiorock_no_mp3"
       ]
     },
     "languages": [
@@ -2878,9 +2879,9 @@
     "name": "ROCK ANTENNE - Heavy Metal",
     "sources": {
       "streams": [
+        "https://mp3channels.webradio.rockantenne.de/heavy-metal",
         "https://s1-webradio.rockantenne.de/heavy-metal",
-        "https://s5-webradio.rockantenne.de/heavy-metal",
-        "https://mp3channels.webradio.rockantenne.de/heavy-metal"
+        "https://s5-webradio.rockantenne.de/heavy-metal"
       ]
     },
     "languages": [
@@ -2908,9 +2909,9 @@
     "name": "ROCK ANTENNE Österreich",
     "sources": {
       "streams": [
-        "https://s2-webradio.webradio.de/rockantenne-oesterreich",
+        "https://mp3channels.webradio.de/rockantenne-oesterreich",
         "https://stream.rockantenne.at/rockantenne-oesterreich/stream/mp3",
-        "https://s6-webradio.webradio.de/rockantenne-oesterreich"
+        "https://s2-webradio.webradio.de/rockantenne-oesterreich"
       ]
     },
     "languages": [
@@ -2960,6 +2961,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bybsSV4kYeU0xy",
+    "name": "Rock FM Heavy",
+    "sources": {
+      "streams": [
+        "https://jfm1.hostingradio.ru:14536/metal.mp3"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -3080,9 +3095,9 @@
     "name": "ROCKLAND.fm",
     "sources": {
       "streams": [
-        "https://stream.rockland-digital.de/rockland/mp3-192",
         "https://stream.1a-webradio.de/rockland/aac-48/radiosure-1a/stream.mp3",
-        "https://stream.rockland-digital.de/rockland/mp3-192/radio-browser"
+        "https://stream.rockland-digital.de/rockland/mp3-128/radio-browser/stream.mp3",
+        "https://stream.rockland-digital.de/rockland/mp3-192"
       ]
     },
     "languages": [
@@ -3264,9 +3279,9 @@
     "name": "SomaFM: Metal Detector",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/metal-128-aac",
         "https://ice2.somafm.com/metal-128-mp3",
-        "https://ice6.somafm.com/metal-128-aac"
+        "https://ice4.somafm.com/metal-128-mp3",
+        "https://ice2.somafm.com/metal-128-aac"
       ]
     },
     "languages": [
@@ -3371,6 +3386,20 @@
       "nld"
     ],
     "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x56yv6rirdwgp4",
+    "name": "Super FM 104.8",
+    "sources": {
+      "streams": [
+        "https://play.radioregional.pt:8210/stream/2/;/stream.mp3"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -3546,20 +3575,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nMNBRmJnhJD2IZ",
-    "name": "United FM Radio",
-    "sources": {
-      "streams": [
-        "https://radio1.xn--9o8hpe.ws:7003/:stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "VK1nrFRL4XTCDR",
     "name": "Up The Irons",
     "sources": {
@@ -3699,6 +3714,20 @@
       "ces"
     ],
     "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FqfiLJbJIK3Bje",
+    "name": "WSOU 89.5 FM",
+    "sources": {
+      "streams": [
+        "https://d3byg0ij92yqk6.cloudfront.net/streamWSOU1.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

@@ -46,9 +46,9 @@
     "name": "AFN 360 Benelux",
     "sources": {
       "streams": [
-        "https://28993.live.streamtheworld.com/AFNE_BLX_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_BLX_SC",
         "https://25583.live.streamtheworld.com/AFNE_BLX_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_BLX_SC"
+        "https://25603.live.streamtheworld.com/AFNE_BLX_SC"
       ]
     },
     "languages": [
@@ -135,20 +135,6 @@
     "sources": {
       "streams": [
         "https://s4.radio.co/sf5a880a25/listen"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "be",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fFrmnaOYPyWq5A",
-    "name": "Best Oldies Radio",
-    "sources": {
-      "streams": [
-        "https://a8.asurahosting.com:8090/radio.mp3"
       ]
     },
     "languages": [
@@ -316,8 +302,8 @@
     "name": "CK Radio",
     "sources": {
       "streams": [
-        "https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3",
-        "https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3"
+        "https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3",
+        "https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3"
       ]
     },
     "languages": [
@@ -332,8 +318,8 @@
     "sources": {
       "streams": [
         "https://radio.rtbf.be/c21/aac-128/fl",
-        "https://radios.rtbf.be/classic21-128.mp3",
-        "https://radios.rtbf.be/classic21-64.aac"
+        "https://radios.rtbf.be/classic21-64.aac",
+        "https://radios.rtbf.be/classic21-128.mp3"
       ]
     },
     "languages": [
@@ -375,8 +361,8 @@
     "name": "Classic 21 80's New Wave",
     "sources": {
       "streams": [
-        "https://redbeemedia.streamabc.net/redbm-c2180snw-mp3-128-2391383",
-        "https://radio.rtbf.be/c21-80nw/mp3-128/me"
+        "https://radio.rtbf.be/c21-80nw/mp3-128/me",
+        "https://redbeemedia.streamabc.net/redbm-c2180snw-mp3-128-2391383"
       ]
     },
     "languages": [
@@ -686,8 +672,8 @@
     "name": "Fun Radio Belgique",
     "sources": {
       "streams": [
-        "https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3",
-        "https://funradiobe.ice.infomaniak.ch/funradiobe-high"
+        "https://funradiobe.ice.infomaniak.ch/funradiobe-high",
+        "https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3"
       ]
     },
     "languages": [
@@ -743,8 +729,8 @@
     "name": "Inside Radio",
     "sources": {
       "streams": [
-        "https://stream.rcs.revma.com/cm96zpmrmm0uv",
-        "https://n19a-eu.rcs.revma.com/cm96zpmrmm0uv"
+        "https://n19a-eu.rcs.revma.com/cm96zpmrmm0uv",
+        "https://stream.rcs.revma.com/cm96zpmrmm0uv"
       ]
     },
     "languages": [
@@ -774,8 +760,8 @@
     "name": "Joe",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3",
         "https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3",
         "https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac"
       ]
     },
@@ -832,8 +818,8 @@
     "name": "Joe Lage Landen",
     "sources": {
       "streams": [
-        "https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3",
-        "https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac"
+        "https://icecast-qmusicbe-cdp.triple-it.nl/joe_easy.aac",
+        "https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3"
       ]
     },
     "languages": [
@@ -905,8 +891,8 @@
     "name": "Klara",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/klara.aac",
-        "https://icecast.vrtcdn.be/klara-high.mp3"
+        "https://icecast.vrtcdn.be/klara-high.mp3",
+        "https://icecast.vrtcdn.be/klara.aac"
       ]
     },
     "languages": [
@@ -920,8 +906,8 @@
     "name": "Klara Continuo",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/klaracontinuo.aac",
-        "https://icecast.vrtcdn.be/klaracontinuo-high.mp3"
+        "https://icecast.vrtcdn.be/klaracontinuo-high.mp3",
+        "https://icecast.vrtcdn.be/klaracontinuo.aac"
       ]
     },
     "languages": [
@@ -949,8 +935,8 @@
     "name": "La Première",
     "sources": {
       "streams": [
-        "https://redbeemedia.streamabc.net/redbm-lapremiere-aac-128-7561067",
-        "https://radios.rtbf.be/laprem1ere-128.mp3"
+        "https://radios.rtbf.be/laprem1ere-128.mp3",
+        "https://redbeemedia.streamabc.net/redbm-lapremiere-aac-128-7561067"
       ]
     },
     "languages": [
@@ -1076,7 +1062,8 @@
     "name": "myNoise Ocean Waves",
     "sources": {
       "streams": [
-        "https://oceanwaves-mynoise.radioca.st/stream"
+        "https://oceanwaves-mynoise.radioca.st/stream",
+        "https://oceanwaves.radio.mynoise.net/"
       ]
     },
     "languages": [
@@ -1104,7 +1091,8 @@
     "name": "myNoise Rainy Day",
     "sources": {
       "streams": [
-        "https://rainyday-mynoise.radioca.st/stream"
+        "https://rainyday-mynoise.radioca.st/stream",
+        "https://rainyday.radio.mynoise.net/"
       ]
     },
     "languages": [
@@ -1146,7 +1134,8 @@
     "name": "myNoise Zen Garden",
     "sources": {
       "streams": [
-        "https://zengarden-mynoise.radioca.st/stream"
+        "https://zengarden-mynoise.radioca.st/stream",
+        "https://zengarden.radio.mynoise.net/"
       ]
     },
     "languages": [
@@ -1192,6 +1181,7 @@
     "name": "Nostalgie Extra",
     "sources": {
       "streams": [
+        "https://22193.live.streamtheworld.com/NOSTALGIEWAFEXTRA.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3"
       ]
     },
@@ -1317,20 +1307,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gRFDnbEttbT8cf",
-    "name": "ONIB Radio",
-    "sources": {
-      "streams": [
-        "https://www.radioking.com/play/galaxieradio-belgium-1/356660"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "be",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rogh2hROegJRw1",
     "name": "Opsinjoor Volksradio",
     "sources": {
@@ -1377,8 +1353,8 @@
     "name": "Q-Allstars",
     "sources": {
       "streams": [
-        "https://streams.radio.dpgmedia.cloud/redirect/qbe_allstars/mp3",
-        "https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac"
+        "https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac",
+        "https://streams.radio.dpgmedia.cloud/redirect/qbe_allstars/mp3"
       ]
     },
     "languages": [
@@ -1392,8 +1368,8 @@
     "name": "Q-Foute Radio",
     "sources": {
       "streams": [
-        "https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3",
-        "https://icecast-qmusicbe-cdp.triple-it.nl/q-foute-radio.aac"
+        "https://icecast-qmusicbe-cdp.triple-it.nl/q-foute-radio.aac",
+        "https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3"
       ]
     },
     "languages": [
@@ -1408,20 +1384,6 @@
     "sources": {
       "streams": [
         "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "be",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KlJiMDCXLrgsuL",
-    "name": "Radio 1 - De Lage Landenlijst",
-    "sources": {
-      "streams": [
-        "https://icecast.vrtcdn.be/radio1_lagelanden-high.mp3"
       ]
     },
     "languages": [
@@ -1631,8 +1593,9 @@
     "name": "Radio Campus Bruxelles",
     "sources": {
       "streams": [
-        "https://www.radiocampus.be/stream/stream.aacplus",
-        "https://www.radiocampus.be/stream/stream_hi.ogg"
+        "https://streamer.radiocampus.be/stream.mp3",
+        "https://www.radiocampus.be/stream/stream_hi.ogg",
+        "https://www.radiocampus.be/stream/stream.aacplus"
       ]
     },
     "languages": [
@@ -1674,8 +1637,8 @@
     "name": "Radio Contact",
     "sources": {
       "streams": [
-        "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-192.mp3",
-        "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3"
+        "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3",
+        "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-192.mp3"
       ]
     },
     "languages": [
@@ -1717,8 +1680,8 @@
     "name": "Radio Internazionale",
     "sources": {
       "streams": [
-        "https://str01.fluidstream.net/fluid06.mp3",
-        "https://ice07.fluidstream.net:8080/fluid713.aac"
+        "https://ice07.fluidstream.net:8080/fluid713.aac",
+        "https://str01.fluidstream.net/fluid06.mp3"
       ]
     },
     "languages": [
@@ -1889,8 +1852,8 @@
     "name": "Radio Opsinjoor",
     "sources": {
       "streams": [
-        "https://mooiradio.live-streams.nl/",
-        "https://icecast.movemedia.be/opsinjoor"
+        "https://icecast.movemedia.be/opsinjoor",
+        "https://mooiradio.live-streams.nl/"
       ]
     },
     "languages": [
@@ -2382,7 +2345,8 @@
     "name": "Slow Radio",
     "sources": {
       "streams": [
-        "https://stream2.slowradio.com/"
+        "https://stream2.slowradio.com/",
+        "https://stream3.slowradio.com/"
       ]
     },
     "languages": [
@@ -2396,9 +2360,9 @@
     "name": "Studio Brussel",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/stubru.aac",
         "https://icecast.vrtcdn.be/stubru-high.mp3",
-        "https://icecast.vrtcdn.be/stubru-mid.mp3"
+        "https://icecast.vrtcdn.be/stubru-mid.mp3",
+        "https://icecast.vrtcdn.be/stubru.aac"
       ]
     },
     "languages": [
@@ -2440,8 +2404,8 @@
     "name": "Studio Brussel UNTZ",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/stubru_untz.aac",
-        "https://icecast.vrtcdn.be/stubru_untz-high.mp3"
+        "https://icecast.vrtcdn.be/stubru_untz-high.mp3",
+        "https://icecast.vrtcdn.be/stubru_untz.aac"
       ]
     },
     "languages": [
@@ -2455,8 +2419,8 @@
     "name": "Studio Brussel Vuurland",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/stubru_tgs.aac",
-        "https://icecast.vrtcdn.be/stubru_tgs-high.mp3"
+        "https://icecast.vrtcdn.be/stubru_tgs-high.mp3",
+        "https://icecast.vrtcdn.be/stubru_tgs.aac"
       ]
     },
     "languages": [
@@ -2682,8 +2646,8 @@
     "sources": {
       "streams": [
         "https://icecast.vrtcdn.be/radio1-high.mp3",
-        "https://f8e0a3fc90d142e68cd424a56b220f0d.mediatailor.us-east-1.amazonaws.com/v1/manifest/7c1b669ef36eb1e845184b6345b06cd264fc4eb7/5bzs1cW9_vrt-audio-only-v1/d65e4279-e3bc-4151-af02-02ffe699135d/0.m3u8",
-        "https://icecast.vrtcdn.be/radio1-mid.mp3"
+        "https://icecast.vrtcdn.be/radio1-mid.mp3",
+        "https://icecast.vrtcdn.be/radio1.aac"
       ]
     },
     "languages": [
@@ -2792,20 +2756,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "eB4Uxx7yeHI9ob",
-    "name": "We Are Various",
-    "sources": {
-      "streams": [
-        "https://azuracast.wearevarious.com/listen/we_are_various/live.mp3"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "be",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GeRBCVEOt55ZPT",
     "name": "Willy",
     "sources": {
@@ -2824,9 +2774,9 @@
     "name": "Willy Class X",
     "sources": {
       "streams": [
-        "https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/mp3",
         "https://icecast-qmusicbe-cdp.triple-it.nl/willy-class-x.aac",
-        "https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/aac"
+        "https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/aac",
+        "https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/mp3"
       ]
     },
     "languages": [

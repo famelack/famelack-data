@@ -227,6 +227,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "kWrH1ukBBaJG6b",
+    "name": "City Rádió",
+    "sources": {
+      "streams": [
+        "https://live.city-radio.ro:8800/;"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "HQ5Cz35KdjpcDC",
     "name": "Club Radio",
     "sources": {
@@ -362,6 +376,22 @@
     "sources": {
       "streams": [
         "https://radio.duxradio.ro:8002/stream"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yWgbaWTP5y7IEd",
+    "name": "EBS Radio",
+    "sources": {
+      "streams": [
+        "https://ebsradio.ddns.net/listen/live/live128.mp3",
+        "https://ebsradio.ddns.net/listen/live/live320.aac",
+        "https://ebsradio.ddns.net/listen/live/live96.aac"
       ]
     },
     "languages": [
@@ -1123,20 +1153,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FuDJI15KDoGgfN",
-    "name": "Radio Anișoara",
-    "sources": {
-      "streams": [
-        "https://live.radioanisoara.ro:8080/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "utJDx7dnkxsRSu",
     "name": "Radio Aquila",
     "sources": {
@@ -1491,20 +1507,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FjIrk9DKQ8J5Fg",
-    "name": "Radio Cuvântul Vieții",
-    "sources": {
-      "streams": [
-        "https://ssl.asculta.live:8288/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uODhL75lQFVYcy",
     "name": "Radio DA",
     "sources": {
@@ -1720,8 +1722,8 @@
     "name": "Radio Filadelfia",
     "sources": {
       "streams": [
-        "https://live.radiofiladelfia.ro/filadelfia_128.aac",
-        "https://asculta.radiofiladelfia.ro:7000/stream_128.mp3"
+        "https://asculta.radiofiladelfia.ro:7000/stream_128.mp3",
+        "https://live.radiofiladelfia.ro/filadelfia_128.aac"
       ]
     },
     "languages": [
@@ -1789,6 +1791,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "y1bTqGFJWMhLnC",
+    "name": "Rádió GaGa Csíkszék",
+    "sources": {
+      "streams": [
+        "https://a3.my-control-panel.com:6700/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wJn0qeJjYKPEh2",
+    "name": "Rádió GaGa Gyergyószék",
+    "sources": {
+      "streams": [
+        "https://a3.my-control-panel.com:6690/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "tKDSQ8sg7g7sEf",
     "name": "Rádió GaGa Háromszék",
     "sources": {
@@ -1817,15 +1847,15 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dcsEE6Nqpivp14",
-    "name": "Radio GMusic Colinde",
+    "nanoid": "hmVTSA64S2clR9",
+    "name": "Rádió GaGa Udvarhelyszék",
     "sources": {
       "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmcolinde/stream"
+        "https://a3.my-control-panel.com:6680/radio.mp3"
       ]
     },
     "languages": [
-      "ron"
+      "hun"
     ],
     "country": "ro",
     "isGeoBlocked": false
@@ -1864,76 +1894,6 @@
     "sources": {
       "streams": [
         "https://play.webradio-hosting.com:8002/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CO6d6KSy8T9bIu",
-    "name": "Radio GMusic Retro",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmretro/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XlcOr8cQrAYdpj",
-    "name": "Radio GMusic Rock",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmrock/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7mHUIt5OcPORKe",
-    "name": "Radio GMusic Soft",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmsoft/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Aq5fdBl4ajFyOe",
-    "name": "Radio GMusic Trap",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmtrap/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "c4SKHHMj0xZvzD",
-    "name": "Radio Goldies",
-    "sources": {
-      "streams": [
-        "https://s10.streamingcloud.online/stream/13664"
       ]
     },
     "languages": [
@@ -1990,20 +1950,6 @@
     "sources": {
       "streams": [
         "https://ssl.radios.show:8026/;"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "oyWsCDBBv5rbMA",
-    "name": "Radio Kibuț",
-    "sources": {
-      "streams": [
-        "https://www.radioking.com/play/radiokibut"
       ]
     },
     "languages": [
@@ -2173,6 +2119,20 @@
     "sources": {
       "streams": [
         "https://s103.radiolize.com:8020/radio.mp3"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B5mApUj33Pg5xa",
+    "name": "Radio Mediaș 725",
+    "sources": {
+      "streams": [
+        "https://mediasfm.eushells.ro:8082/;stream.nsv"
       ]
     },
     "languages": [
@@ -3031,8 +2991,8 @@
     "name": "Radio Turda",
     "sources": {
       "streams": [
-        "https://live.aftech.ro/radio/8010/radio.mp3",
-        "https://live.aftech.ro/listen/radio_turda/radio.mp3"
+        "https://live.aftech.ro/listen/radio_turda/radio.mp3",
+        "https://live.aftech.ro/radio/8010/radio.mp3"
       ]
     },
     "languages": [
@@ -3074,8 +3034,7 @@
     "name": "Radio Unique",
     "sources": {
       "streams": [
-        "https://listen.radiounique.ro:8106/live",
-        "https://listen.radiounique.ro:8106/stream"
+        "https://listen.radiounique.ro:8106/live"
       ]
     },
     "languages": [
@@ -3118,20 +3077,6 @@
     "sources": {
       "streams": [
         "https://c34.radioboss.fm:8175/autodj"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "C02cE4h3U5Vo2A",
-    "name": "Radio Victory Art",
-    "sources": {
-      "streams": [
-        "https://sonic.xservere.net/8150/stream"
       ]
     },
     "languages": [
@@ -3202,8 +3147,8 @@
     "name": "Radio Vocea Speranței",
     "sources": {
       "streams": [
-        "https://live.rvs.ro/playhq",
-        "https://live.rvs.ro/play"
+        "https://live.rvs.ro/play",
+        "https://live.rvs.ro/playhq"
       ]
     },
     "languages": [
@@ -3568,8 +3513,8 @@
     "name": "Sport Total FM",
     "sources": {
       "streams": [
-        "https://livesptfm.com/SPTFM/Live/playlist.m3u8",
-        "https://livesptfm.com/SPTFM/Live/chunklist.m3u8"
+        "https://livesptfm.com/SPTFM/Live/chunklist.m3u8",
+        "https://livesptfm.com/SPTFM/Live/playlist.m3u8"
       ]
     },
     "languages": [
@@ -3724,8 +3669,8 @@
     "name": "Supersonic Radio",
     "sources": {
       "streams": [
-        "https://s5.radio.co/s08e5c5875/listen",
-        "https://radiotrucker.com/en/play/supersonic-radio"
+        "https://radiotrucker.com/en/play/supersonic-radio",
+        "https://s5.radio.co/s08e5c5875/listen"
       ]
     },
     "languages": [
@@ -3787,21 +3732,6 @@
     },
     "languages": [
       "hun"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "CTKJDc5fm1M6FI",
-    "name": "Terra FM",
-    "sources": {
-      "streams": [
-        "https://stream.terrafm.ro/stream",
-        "https://cloud.radiosonicpanel.ro/8020/stream"
-      ]
-    },
-    "languages": [
-      "ron"
     ],
     "country": "ro",
     "isGeoBlocked": false

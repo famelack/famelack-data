@@ -243,9 +243,9 @@
     "name": "RTHK Putonghua Channel",
     "sources": {
       "streams": [
-        "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8",
+        "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8",
         "https://rthkradiopth-live.akamaized.net/hls/live/2040082/radiopth/master.m3u8",
-        "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/index_56_a-p.m3u8"
+        "https://rthkaudio6-lh.akamaihd.net/i/radiopth_1@355869/master.m3u8"
       ]
     },
     "languages": [
@@ -289,9 +289,9 @@
     "name": "RTHK Radio 2",
     "sources": {
       "streams": [
+        "https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8",
         "https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/index_64_a.m3u8",
-        "https://stm2.rthk.hk/radio2",
-        "https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8"
+        "https://stm2.rthk.hk/radio2"
       ]
     },
     "languages": [
@@ -382,8 +382,8 @@
     "sources": {
       "streams": [
         "https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/index_56_a-p.m3u8",
-        "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8",
-        "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8"
+        "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8",
+        "https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/master.m3u8"
       ]
     },
     "languages": [
@@ -435,20 +435,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lTxzPbZIv26t4Q",
-    "name": "Shenzhen Traffic Radio",
-    "sources": {
-      "streams": [
-        "https://lhttp-hw.qtfm.cn/live/1272/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "hk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "EvDrJGRQQgXiMN",
     "name": "Taishan Radio",
     "sources": {
@@ -468,20 +454,6 @@
     "sources": {
       "streams": [
         "https://lhttp-hw.qtfm.cn/live/1274/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "hk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xycKL1PQULinJd",
-    "name": "Zhuhai Environmental & Economic Radio",
-    "sources": {
-      "streams": [
-        "https://lhttp-hw.qtfm.cn/live/1275/64k.mp3"
       ]
     },
     "languages": [

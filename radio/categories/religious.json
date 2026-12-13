@@ -442,39 +442,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RPprxq4gbTRbQz",
-    "name": "95.5 Hallelujah",
-    "sources": {
-      "streams": [
-        "https://n03b-e2.revma.ihrhls.com/zc1253"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "sStHunQmrM1Llp",
     "name": "95.5 Hallelujah FM",
     "sources": {
       "streams": [
         "https://stream.revma.ihrhls.com/zc1253"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "k8ErYTSpJVfHRN",
-    "name": "95.7 Hallelujah",
-    "sources": {
-      "streams": [
-        "https://n29b-e2.revma.ihrhls.com/zc2137"
       ]
     },
     "languages": [
@@ -567,20 +539,6 @@
       "tgl"
     ],
     "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ATtXTLPFEIF1EF",
-    "name": "104.3 Hallelujah",
-    "sources": {
-      "streams": [
-        "https://n10b-e2.revma.ihrhls.com/zc4892"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -800,7 +758,8 @@
     "name": "Abiding Radio - Instrumental",
     "sources": {
       "streams": [
-        "https://streams.abidingradio.com:7800/1"
+        "https://streams.abidingradio.com:7800/1",
+        "https://www.abidingradio.org/radio/instrumental"
       ]
     },
     "languages": [
@@ -939,20 +898,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "erQlIJG7iHcPgv",
-    "name": "Afrobeats Gospel Radio",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/zyd9stmdlnlvv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ng",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uHfBVgePbWlXhl",
     "name": "Agios Damianos 92.5",
     "sources": {
@@ -1042,8 +987,8 @@
     "name": "Akra Radyo",
     "sources": {
       "streams": [
-        "https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8",
-        "https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8"
+        "https://cdn3.akradyo.net/akracanli2/_definst_/livestream_aac/playlist.m3u8",
+        "https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1150,21 +1095,6 @@
       "ell"
     ],
     "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "uBKgMtqoMOsPTT",
-    "name": "Alkarma TV Australia",
-    "sources": {
-      "streams": [
-        "https://5b622f07944df.streamlock.net/alkarmatv.com/alkarmaau.smil/chunklist_w377932823_b1628000_slar.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
-      "eng"
-    ],
-    "country": "au",
     "isGeoBlocked": false
   },
   {
@@ -1786,8 +1716,8 @@
     "name": "BBN English",
     "sources": {
       "streams": [
-        "https://streams.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f",
-        "https://audio-edge-ey5nr.ams.s.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f"
+        "https://audio-edge-ey5nr.ams.s.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f",
+        "https://streams.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f"
       ]
     },
     "languages": [
@@ -1801,9 +1731,9 @@
     "name": "BBN Español",
     "sources": {
       "streams": [
+        "https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
         "https://audio-edge-es6pf.mia.g.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
-        "https://streams.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
-        "https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f"
+        "https://streams.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f"
       ]
     },
     "languages": [
@@ -1862,7 +1792,7 @@
       "streams": [
         "https://audio-edge-3mayu.fra.h.radiomast.io/ce298b32-8776-4192-9900-092f44b63e7f",
         "https://audio-edge-cmc51.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860",
-        "https://audio-edge-kef8b.ams.s.radiomast.io/a622d414-52a6-4426-b3b8-ed2a4dbb704b"
+        "https://audio-edge-ey5nr.ams.s.radiomast.io/1f7e18dd-42dc-4869-9785-a9800456b9e3"
       ]
     },
     "languages": [
@@ -2468,21 +2398,6 @@
       "heb"
     ],
     "country": "il",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Zi5szpdn80V8qr",
-    "name": "Bright FM 91.9",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/wx5hopniqfvtv"
-      ]
-    },
-    "languages": [
-      "eng",
-      "tgl"
-    ],
-    "country": "ph",
     "isGeoBlocked": false
   },
   {
@@ -3315,9 +3230,9 @@
     "name": "Christian Talk FM",
     "sources": {
       "streams": [
-        "https://n12.radiojar.com/cm4by4kt2ceuv",
         "https://ample.radiojar.com/cm4by4kt2ceuv",
-        "https://n07.radiojar.com/cm4by4kt2ceuv"
+        "https://n07.radiojar.com/cm4by4kt2ceuv",
+        "https://n12.radiojar.com/cm4by4kt2ceuv"
       ]
     },
     "languages": [
@@ -3401,8 +3316,8 @@
     "name": "ChristianRock.Net",
     "sources": {
       "streams": [
-        "https://listen.christianrock.net/stream/11",
-        "https://listen.christianrock.net/stream/1"
+        "https://listen.christianrock.net/stream/1",
+        "https://listen.christianrock.net/stream/11"
       ]
     },
     "languages": [
@@ -3432,8 +3347,8 @@
     "sources": {
       "streams": [
         "https://icecast.walmradio.com:8443/christmas",
-        "https://walmradio.com:8443/christmas",
-        "https://icecast.walmradio.com:8443/christmas_opus"
+        "https://icecast.walmradio.com:8443/christmas_opus",
+        "https://walmradio.com:8443/christmas"
       ]
     },
     "languages": [
@@ -3575,20 +3490,6 @@
     "sources": {
       "streams": [
         "https://ucbmedia.streamguys1.com/tbay951/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RtkYEcWvxYqmz3",
-    "name": "CJRI 104.5",
-    "sources": {
-      "streams": [
-        "https://us3.streamingpulse.com/ssl/cjriradio"
       ]
     },
     "languages": [
@@ -3897,8 +3798,22 @@
     "name": "CRM 92.4",
     "sources": {
       "streams": [
-        "https://crm924worship.stream.laut.fm/crm924_worship",
-        "https://crm924.stream.laut.fm/crm924"
+        "https://crm924.stream.laut.fm/crm924",
+        "https://crm924worship.stream.laut.fm/crm924_worship"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GfnsAtwO28uvyj",
+    "name": "CRM 92.4 Worship",
+    "sources": {
+      "streams": [
+        "https://crm924_worship.stream.laut.fm/crm924_worship"
       ]
     },
     "languages": [
@@ -4003,6 +3918,21 @@
       "spa"
     ],
     "country": "uy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xsBR9Md004GGkg",
+    "name": "Da'watul Musthofa FM",
+    "sources": {
+      "streams": [
+        "https://stream.radiodakwahmustofa.com:8724/damu"
+      ]
+    },
+    "languages": [
+      "ind",
+      "jav"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -4406,8 +4336,8 @@
     "name": "Diyanet Radyo",
     "sources": {
       "streams": [
-        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/mt.m3u8",
-        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8"
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8",
+        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/mt.m3u8"
       ]
     },
     "languages": [
@@ -4421,8 +4351,8 @@
     "name": "Diyanet Risalet Radyo",
     "sources": {
       "streams": [
-        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/mt.m3u8",
-        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8"
+        "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8",
+        "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/mt.m3u8"
       ]
     },
     "languages": [
@@ -4457,34 +4387,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kjLaYHCPfqSMPn",
-    "name": "Domi Radio",
-    "sources": {
-      "streams": [
-        "https://domimedia.org/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ng",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7rSSQTmDflfFjL",
-    "name": "Dominica Catholic Radio",
-    "sources": {
-      "streams": [
-        "https://cdn.comeseetv.com:8010/dominicacatholicradio"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "dm",
     "isGeoBlocked": false
   },
   {
@@ -4618,8 +4520,8 @@
     "name": "DWG Radio - Deutsch",
     "sources": {
       "streams": [
-        "https://server23644.streamplus.de/listen.pls/",
-        "https://server23644.streamplus.de/;"
+        "https://server23644.streamplus.de/;",
+        "https://server23644.streamplus.de/listen.pls/"
       ]
     },
     "languages": [
@@ -4633,8 +4535,8 @@
     "name": "DWG Radio - Lyra",
     "sources": {
       "streams": [
-        "https://server34599.streamplus.de/;stream.mp3",
-        "https://server34599.streamplus.de/stream.mp3"
+        "https://server34599.streamplus.de/stream.mp3",
+        "https://server34599.streamplus.de/;stream.mp3"
       ]
     },
     "languages": [
@@ -4769,6 +4671,20 @@
       "eng"
     ],
     "country": "na",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZGpdpFQk8DmF5s",
+    "name": "Ek Vatheon",
+    "sources": {
+      "streams": [
+        "https://ekvatheon.gr/radio-resource/high"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
     "isGeoBlocked": false
   },
   {
@@ -5006,9 +4922,9 @@
     "name": "ERF Jess",
     "sources": {
       "streams": [
-        "https://stream.erfjess.de/erf-1068/mp3-128?ar-distributor=ffa5",
+        "https://stream.erf.de/erfjess.mp3",
         "https://stream.erfjess.de/erf-1068/aac-64?ar-distributor=ffa5",
-        "https://stream.erf.de/erfjess.mp3"
+        "https://stream.erfjess.de/erf-1068/mp3-128?ar-distributor=ffa5"
       ]
     },
     "languages": [
@@ -5022,8 +4938,8 @@
     "name": "ERF Plus",
     "sources": {
       "streams": [
-        "https://stream.erfplus.de/erf-1a64/mp3-128?ar-distributor=ffa5",
-        "https://stream.erfplus.de/erf-1a64/aac-64?ar-distributor=ffa5"
+        "https://stream.erfplus.de/erf-1a64/aac-64?ar-distributor=ffa5",
+        "https://stream.erfplus.de/erf-1a64/mp3-128?ar-distributor=ffa5"
       ]
     },
     "languages": [
@@ -5356,20 +5272,6 @@
       "tgl"
     ],
     "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "P5ArMuKHcC15vb",
-    "name": "Exaltación FM",
-    "sources": {
-      "streams": [
-        "https://exaltacionfm.net:8070/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -6025,6 +5927,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IZwwhBhcAKtBE5",
+    "name": "Good News Radio",
+    "sources": {
+      "streams": [
+        "https://node-01.zeno.fm/km203bn6qnruv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "5CQvGxccLaFf4Q",
     "name": "Good Shepherd Catholic Radio",
     "sources": {
@@ -6039,27 +5955,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IakfUlexXX3OWW",
-    "name": "Gospel 107.1 FM",
-    "sources": {
-      "streams": [
-        "https://c25.radioboss.fm:8186/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "bs",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pKMKSXc4joEfV6",
     "name": "Gospel 900 WGOK",
     "sources": {
       "streams": [
-        "https://29313.live.streamtheworld.com/WGOKAM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WGOKAM_SC",
         "https://18153.live.streamtheworld.com/WGOKAM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WGOKAM_SC"
+        "https://26193.live.streamtheworld.com/WGOKAM_SC"
       ]
     },
     "languages": [
@@ -6422,20 +6324,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "1wFsczKSFkichr",
-    "name": "Hacker por Cristo Network",
-    "sources": {
-      "streams": [
-        "https://radio.forensedigital.gt:8010/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "gt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "mICJxbw3uELfCx",
     "name": "Halaal Media",
     "sources": {
@@ -6469,7 +6357,6 @@
     "name": "Hallelujah 910 (WZMG)",
     "sources": {
       "streams": [
-        "https://n28b-e2.revma.ihrhls.com/zc6770",
         "https://stream.revma.ihrhls.com/zc6770"
       ]
     },
@@ -6484,7 +6371,6 @@
     "name": "Hallelujah 940 (WYLD)",
     "sources": {
       "streams": [
-        "https://n11b-e2.revma.ihrhls.com/zc3964",
         "https://stream.revma.ihrhls.com/zc3964"
       ]
     },
@@ -6556,7 +6442,6 @@
     "name": "Harvesters FM",
     "sources": {
       "streams": [
-        "https://harvestersciog.radioca.st/CIOG",
         "https://harvestersfm.radioca.st/NB"
       ]
     },
@@ -6596,20 +6481,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TuBwfs9QLZqS6d",
-    "name": "Heart Xmas",
-    "sources": {
-      "streams": [
-        "https://media-ssl.musicradio.com/HeartXmas"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ug",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kfBOwQF8vlMCXr",
     "name": "Heartline FM Tangerang",
     "sources": {
@@ -6642,7 +6513,6 @@
     "name": "Heaven 600 (WCAO)",
     "sources": {
       "streams": [
-        "https://n1eb-e2.revma.ihrhls.com/zc1069",
         "https://stream.revma.ihrhls.com/zc1069"
       ]
     },
@@ -7036,21 +6906,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "J6M0vFcOO8gd8A",
-    "name": "Hope FM",
-    "sources": {
-      "streams": [
-        "https://a.tunzilla.com/http://s1.voscast.com:9978/live"
-      ]
-    },
-    "languages": [
-      "eng",
-      "pis"
-    ],
-    "country": "sb",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "S9Rq6LkOFanuZZ",
     "name": "Hope FM",
     "sources": {
@@ -7380,7 +7235,6 @@
     "name": "Inspiration 1390 (WGRB)",
     "sources": {
       "streams": [
-        "https://n07b-e2.revma.ihrhls.com/zc845",
         "https://stream.revma.ihrhls.com/zc845"
       ]
     },
@@ -7446,6 +7300,36 @@
       "spa"
     ],
     "country": "al",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2L2ZVqp0ro3b9J",
+    "name": "IRIB Radio Quran",
+    "sources": {
+      "streams": [
+        "https://s4.cdn3.iranseda.ir/liveedge/radio-quran/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "fas"
+    ],
+    "country": "ir",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9J83okK6IWTImV",
+    "name": "IRIB Radio Talavat",
+    "sources": {
+      "streams": [
+        "https://s2.cdn3.iranseda.ir/liveedge/radio-talavat/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "fas"
+    ],
+    "country": "ir",
     "isGeoBlocked": false
   },
   {
@@ -7539,8 +7423,8 @@
     "name": "Jazz Radio Gospel",
     "sources": {
       "streams": [
-        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3",
-        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac"
+        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-64.aac",
+        "https://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3"
       ]
     },
     "languages": [
@@ -8036,20 +7920,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TJhdgPJydp2Pcb",
-    "name": "Kaffeemitgott Radio",
-    "sources": {
-      "streams": [
-        "https://kaffeemitgottradio.stream.laut.fm/kaffeemitgott_radio"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DZTy8NlrRKeGYz",
     "name": "Kairos FM",
     "sources": {
@@ -8296,8 +8166,8 @@
     "name": "Keys for Kids Radio",
     "sources": {
       "streams": [
-        "https://streaming.live365.com/a78246_2",
-        "https://streaming.live365.com/a78246"
+        "https://streaming.live365.com/a78246",
+        "https://streaming.live365.com/a78246_2"
       ]
     },
     "languages": [
@@ -8418,6 +8288,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bybHpOuAAnpRrN",
+    "name": "Kings Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/39h7an0usa0uv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "cm",
     "isGeoBlocked": false
   },
   {
@@ -8676,20 +8560,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6gwdS2o2X20lwT",
-    "name": "KXKS 1190 AM",
-    "sources": {
-      "streams": [
-        "https://ice41.securenetsystems.net/KXKS"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "S7gBbYcGAbYzdG",
     "name": "KYES 1180 AM",
     "sources": {
@@ -8836,8 +8706,8 @@
     "name": "Lancaster Baptist Church",
     "sources": {
       "streams": [
-        "https://n05.radiojar.com/u4w54a159v5tv",
-        "https://n0b.radiojar.com/u4w54a159v5tv"
+        "https://n0b.radiojar.com/u4w54a159v5tv",
+        "https://n05.radiojar.com/u4w54a159v5tv"
       ]
     },
     "languages": [
@@ -9275,9 +9145,9 @@
     "name": "Live Kirtan Sri Harmandir Sahib",
     "sources": {
       "streams": [
+        "https://live.sgpc.net:8443/;nocache=889869",
         "https://radio.sikhnet.com/proxy/channel9/live",
-        "https://live.sgpc.net:8443/;nocache=889896",
-        "https://live.sgpc.net:8443/;nocache=889869"
+        "https://live.sgpc.net:8443/;nocache=889896"
       ]
     },
     "languages": [
@@ -9329,20 +9199,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "7I3nZEtkDE2dmq",
-    "name": "Lord Radio",
-    "sources": {
-      "streams": [
-        "https://lordsradio.radioca.st/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "lk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LEExs8ESzYRAfH",
     "name": "Love 101 FM",
     "sources": {
@@ -9378,8 +9234,8 @@
     "sources": {
       "streams": [
         "https://loveradio.streamingmedia.it/play",
-        "https://loveradio.streamingmedia.it/usa",
-        "https://ais-sa1.streamon.fm/7009_48k.aac"
+        "https://ais-sa1.streamon.fm/7009_48k.aac",
+        "https://loveradio.streamingmedia.it/usa"
       ]
     },
     "languages": [
@@ -9394,8 +9250,8 @@
     "sources": {
       "streams": [
         "https://28853.live.streamtheworld.com/2CVCAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVCAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVC.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVC.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CVCAAC.aac"
       ]
     },
     "languages": [
@@ -9863,8 +9719,8 @@
     "name": "Montserrat Ràdio",
     "sources": {
       "streams": [
-        "https://streaming.enacast.com/radioabadiademontserrat96.mp3",
-        "https://enacast.com/radioabadiademontserrat/streams/HD"
+        "https://enacast.com/radioabadiademontserrat/streams/HD",
+        "https://streaming.enacast.com/radioabadiademontserrat96.mp3"
       ]
     },
     "languages": [
@@ -9998,20 +9854,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eE5LUziR3KduHv",
-    "name": "Muhammad Ayyub Radio",
-    "sources": {
-      "streams": [
-        "https://qurango.net/radio/mohammed_ayyub"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "eg",
     "isGeoBlocked": false
   },
   {
@@ -10674,9 +10516,9 @@
     "name": "Pemptousia FM",
     "sources": {
       "streams": [
+        "https://n0d.radiojar.com/48cz219puzzuv",
         "https://n11.radiojar.com/48cz219puzzuv",
-        "https://stream.radiojar.com/48cz219puzzuv",
-        "https://n0d.radiojar.com/48cz219puzzuv"
+        "https://stream.radiojar.com/48cz219puzzuv"
       ]
     },
     "languages": [
@@ -10790,8 +10632,8 @@
     "name": "Phare FM Hits",
     "sources": {
       "streams": [
-        "https://str0.creacast.com/pharefmhits",
-        "https://str0.creacast.com/pharefm_ebene"
+        "https://str0.creacast.com/pharefm_ebene",
+        "https://str0.creacast.com/pharefmhits"
       ]
     },
     "languages": [
@@ -11227,20 +11069,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "cyVqsyyJ9cHfXW",
-    "name": "Quran for the Soul",
-    "sources": {
-      "streams": [
-        "https://islamicbulletin.site:8102/stream"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LkOGevCn5yQ2hh",
     "name": "Quran Muhammad Siddiq Al-Minshawi",
     "sources": {
@@ -11427,8 +11255,8 @@
     "name": "R.SA - Hinhörkanal",
     "sources": {
       "streams": [
-        "https://rsa.streamabc.net/regc-rsasachsenhinhoer1324234-mp3-192-6238970?sABC=6nso1o7s%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1794841471",
-        "https://streams.rsa-sachsen.de/rsa-hinhoer/mp3-128/streams.rsa-sachsen.de"
+        "https://streams.rsa-sachsen.de/rsa-hinhoer/mp3-128/streams.rsa-sachsen.de",
+        "https://rsa.streamabc.net/regc-rsasachsenhinhoer1324234-mp3-192-6238970?sABC=6o1q83qo%230%236rpss038nqr8rq96q0145688375p5296%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797096411"
       ]
     },
     "languages": [
@@ -11878,34 +11706,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "zUEvhwK9pswB2M",
-    "name": "Radio Alta",
-    "sources": {
-      "streams": [
-        "https://transmiss.ion.ovh/listen/alta/radio.mp3"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "ch",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PG45zBtLyWKces",
-    "name": "Radio Amor 91.9 FM",
-    "sources": {
-      "streams": [
-        "https://ss.redradios.net:8021/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gxr1lJ8k3zegrc",
     "name": "Radio Amor 690 AM",
     "sources": {
@@ -12240,20 +12040,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rBDmklGsOlgrWx",
-    "name": "Radio Bendición 95.1 FM",
-    "sources": {
-      "streams": [
-        "https://sp.unoredcdn.net/8054/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -12806,20 +12592,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FjIrk9DKQ8J5Fg",
-    "name": "Radio Cuvântul Vieții",
-    "sources": {
-      "streams": [
-        "https://ssl.asculta.live:8288/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "JwTWOlRs0SDQhx",
     "name": "Radio Dakwah Islam 107.9 FM",
     "sources": {
@@ -12960,20 +12732,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fSV6gvk9NUnlHj",
-    "name": "Radio Ecclesia 89.5",
-    "sources": {
-      "streams": [
-        "https://loki.mental-media.gr:8038/index.html"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "7Q8l6XAuieabcr",
     "name": "Radio Eco de Bendición",
     "sources": {
@@ -13055,6 +12813,20 @@
       "spa"
     ],
     "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HZBiQAWCSPmPAx",
+    "name": "Rádio El Shadday 104.9",
+    "sources": {
+      "streams": [
+        "https://stm15.xcast.com.br:13102/stream"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -13482,8 +13254,8 @@
     "name": "Radio Filadelfia",
     "sources": {
       "streams": [
-        "https://live.radiofiladelfia.ro/filadelfia_128.aac",
-        "https://asculta.radiofiladelfia.ro:7000/stream_128.mp3"
+        "https://asculta.radiofiladelfia.ro:7000/stream_128.mp3",
+        "https://live.radiofiladelfia.ro/filadelfia_128.aac"
       ]
     },
     "languages": [
@@ -13492,20 +13264,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GzZ0fPS22yAIy8",
-    "name": "Radio Fortaleza 107.3 FM",
-    "sources": {
-      "streams": [
-        "https://comunikadostreaming.us:10926/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
     "isGeoBlocked": false
   },
   {
@@ -13576,21 +13334,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "39HCXgttAdWFrx",
-    "name": "Radio Gaskia TV 89.5 FM",
-    "sources": {
-      "streams": [
-        "https://s1.free-shoutcast.com/stream/18478/;"
-      ]
-    },
-    "languages": [
-      "fra",
-      "hau"
-    ],
-    "country": "ne",
     "isGeoBlocked": false
   },
   {
@@ -13676,6 +13419,20 @@
       "spa"
     ],
     "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vn1iRX0IwHVd3x",
+    "name": "Rádio Gospel Hits",
+    "sources": {
+      "streams": [
+        "https://servidor37.brlogic.com:7068/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -13850,21 +13607,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PGYq0AKwMF6omY",
-    "name": "Radio Indah Siar",
-    "sources": {
-      "streams": [
-        "https://az2.radioislam.my.id:8150/;stream.nsv"
-      ]
-    },
-    "languages": [
-      "ara",
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0KpnhX94J9mb7F",
     "name": "Radio Instrumental Gospel",
     "sources": {
@@ -13949,20 +13691,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Vz62Aut7IMe26X",
-    "name": "Radio Juan Pablo II",
-    "sources": {
-      "streams": [
-        "https://dc2.serverse.com:8040/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ni",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "UUbJzzvvj1V17E",
     "name": "Radio Judaïca Strasbourg 102.9 FM",
     "sources": {
@@ -14030,21 +13758,6 @@
       "pol"
     ],
     "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zozr5wmR49Yler",
-    "name": "Radio Khushkhabri",
-    "sources": {
-      "streams": [
-        "https://edge-audio-03-gos2.sharp-stream.com/khushkhabri.mp3"
-      ]
-    },
-    "languages": [
-      "hin",
-      "pan"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -14178,8 +13891,8 @@
     "name": "Radio Lapurdi Irratia",
     "sources": {
       "streams": [
-        "https://stric6.streamakaci.com/radiolapurdi.mp3",
-        "https://direct.lapurdi.net/radio-lapurdi"
+        "https://direct.lapurdi.net/radio-lapurdi",
+        "https://stric6.streamakaci.com/radiolapurdi.mp3"
       ]
     },
     "languages": [
@@ -14194,8 +13907,8 @@
     "name": "Radio Libertad",
     "sources": {
       "streams": [
-        "https://server9.emitironline.com:19482/stream",
-        "https://ice42.securenetsystems.net/KDAE"
+        "https://ice42.securenetsystems.net/KDAE",
+        "https://server9.emitironline.com:19482/stream"
       ]
     },
     "languages": [
@@ -14245,20 +13958,6 @@
       "por"
     ],
     "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Qs1PCOw8usqRn8",
-    "name": "Radio Logos",
-    "sources": {
-      "streams": [
-        "https://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "cy",
     "isGeoBlocked": false
   },
   {
@@ -14645,6 +14344,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vFjnQtUhZHMnjD",
+    "name": "Rádio Marumby 730 AM",
+    "sources": {
+      "streams": [
+        "https://wz4.dnip.com.br/marumbyaac/marumbyaac.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "HYLt9qCgUPRB0i",
     "name": "Radio Mater",
     "sources": {
@@ -14744,21 +14457,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "TKnjR21MuowTSi",
-    "name": "Radio Mosoj Chaski",
-    "sources": {
-      "streams": [
-        "https://xstreamer.galcom.org:8443/Mosoj-Chaski-Radio"
-      ]
-    },
-    "languages": [
-      "que",
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "P4kkHXXpuusCUz",
     "name": "Radio Music Tora VeZimra",
     "sources": {
@@ -14819,14 +14517,30 @@
     "name": "Radio Nichelino Comunità",
     "sources": {
       "streams": [
-        "https://icecast.top-ix.org:80/radionichelino",
-        "https://icecast.top-ix.org/radionichelino"
+        "https://icecast.top-ix.org/radionichelino",
+        "https://icecast.top-ix.org:80/radionichelino"
       ]
     },
     "languages": [
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ePxRzc785Ssrjr",
+    "name": "Radio Nieta",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/c1ftffnyx2quv"
+      ]
+    },
+    "languages": [
+      "bam",
+      "fra",
+      "mal"
+    ],
+    "country": "ml",
     "isGeoBlocked": false
   },
   {
@@ -14982,21 +14696,6 @@
       "pol"
     ],
     "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "M7DpM0T9PbuLci",
-    "name": "Radio Osotua 89.0 FM",
-    "sources": {
-      "streams": [
-        "https://radio.osotualive.space/stream.mp3"
-      ]
-    },
-    "languages": [
-      "eng",
-      "swa"
-    ],
-    "country": "ke",
     "isGeoBlocked": false
   },
   {
@@ -15333,9 +15032,9 @@
     "name": "Radio Quran Cairo",
     "sources": {
       "streams": [
+        "https://n0c.radiojar.com/8s5u5tpdtwzuv",
         "https://n0e.radiojar.com/8s5u5tpdtwzuv",
-        "https://n12.radiojar.com/8s5u5tpdtwzuv",
-        "https://stream.radiojar.com/8s5u5tpdtwzuv"
+        "https://n12.radiojar.com/8s5u5tpdtwzuv"
       ]
     },
     "languages": [
@@ -15718,13 +15417,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "C1zDhur3xvjaTd",
+    "name": "Radio Santa Rosa",
+    "sources": {
+      "streams": [
+        "https://securestream.conectarhosting.com:8136/live"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ytHvKO0gcdRlCR",
     "name": "Radio Santec",
     "sources": {
       "streams": [
+        "https://audio.bild-und-ton.stream:16162/radiosantec-de",
         "https://onairport.live/radioul-de",
-        "https://audio.bild-und-ton.stream:16162/radiosantec-en",
-        "https://audio.bild-und-ton.stream:16162/radiosantec-de"
+        "https://audio.bild-und-ton.stream:16162/radiosantec-en"
       ]
     },
     "languages": [
@@ -15909,6 +15622,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "TebKcEYaYIKRXo",
+    "name": "Rádio SUD",
+    "sources": {
+      "streams": [
+        "https://cast2.hoost.com.br:20158/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IlnQi49wLW4P0b",
     "name": "Rádio Super 100.5 FM",
     "sources": {
@@ -16020,20 +15747,6 @@
       "mal"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3HB1LEGJxqManb",
-    "name": "Rádio Torre",
-    "sources": {
-      "streams": [
-        "https://stm2.aovivodigital.com.br:10642/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -16370,8 +16083,8 @@
     "name": "Radio Vocea Speranței",
     "sources": {
       "streams": [
-        "https://live.rvs.ro/playhq",
-        "https://live.rvs.ro/play"
+        "https://live.rvs.ro/play",
+        "https://live.rvs.ro/playhq"
       ]
     },
     "languages": [
@@ -16760,6 +16473,20 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dBVoqJxYz8hMKQ",
+    "name": "Radyo Alevi Canlar",
+    "sources": {
+      "streams": [
+        "https://alevifm.80.yayin.com.tr/"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
     "isGeoBlocked": false
   },
   {
@@ -17482,8 +17209,8 @@
     "name": "Rhema FM 99.7",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FMAAC.aac"
       ]
     },
     "languages": [
@@ -18291,8 +18018,8 @@
     "name": "SonLife Radio",
     "sources": {
       "streams": [
-        "https://storage.sardius.media/archives/Ea867F3e1F56B06/events/site_5F46D0A41C/playlist-eng.m3u8",
-        "https://live.radio.sonlife.olympusatmedia.com/index.m3u8"
+        "https://live.radio.sonlife.olympusatmedia.com/index.m3u8",
+        "https://storage.sardius.media/archives/Ea867F3e1F56B06/events/site_5F46D0A41C/playlist-eng.m3u8"
       ]
     },
     "languages": [
@@ -18442,6 +18169,20 @@
       "deu"
     ],
     "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HNH6dLAzpXU1ja",
+    "name": "Spirit Online",
+    "sources": {
+      "streams": [
+        "https://radio.spirittoc.com:8060/spirit_online"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -19274,8 +19015,8 @@
     "name": "Trans World Radio Ukraine",
     "sources": {
       "streams": [
-        "https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3",
         "https://iceantstats.eclipse-streaming.co.za/TWR-ukraine.mp3",
+        "https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3",
         "https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/TWR-ukraine_96.m4a"
       ]
     },
@@ -19539,22 +19280,6 @@
       "eng"
     ],
     "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ymiUGh4aHkcDB6",
-    "name": "uMgungundlovu FM 107.6",
-    "sources": {
-      "streams": [
-        "https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8"
-      ]
-    },
-    "languages": [
-      "afr",
-      "eng",
-      "zul"
-    ],
-    "country": "za",
     "isGeoBlocked": false
   },
   {
@@ -20843,8 +20568,8 @@
     "name": "Word FM 88.9",
     "sources": {
       "streams": [
-        "https://ice66.securenetsystems.net/WORDFM2",
-        "https://ice23.securenetsystems.net/WORDFM"
+        "https://ice23.securenetsystems.net/WORDFM",
+        "https://ice66.securenetsystems.net/WORDFM2"
       ]
     },
     "languages": [
@@ -20923,20 +20648,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8n63obP7VGOc8t",
-    "name": "WRPG-DB Pura Gracia",
-    "sources": {
-      "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SAM05AAC459_SC"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pr",
     "isGeoBlocked": false
   },
   {
@@ -21092,20 +20803,6 @@
       "msa"
     ],
     "country": "my",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zzovsICxZ2puzy",
-    "name": "Zayed Radio 97.6 FM",
-    "sources": {
-      "streams": [
-        "https://zayedquran.gov.ae/stream.php"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "ae",
     "isGeoBlocked": false
   },
   {
@@ -21365,8 +21062,8 @@
     "name": "Радио Новая Жизнь",
     "sources": {
       "streams": [
-        "https://nlradio.stream/hifi",
-        "https://nlradio.net/stream/nlradio-low.aac"
+        "https://nlradio.net/stream/nlradio-low.aac",
+        "https://nlradio.stream/hifi"
       ]
     },
     "languages": [
@@ -21521,20 +21218,6 @@
     "sources": {
       "streams": [
         "https://radio.dzvony.org.ua/"
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xhLvMcWdooedA0",
-    "name": "Радіо Канал Благодаті",
-    "sources": {
-      "streams": [
-        "https://noasrv.caster.fm:10001/live"
       ]
     },
     "languages": [
@@ -21723,20 +21406,6 @@
       "ara"
     ],
     "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mpC9sVWnrJxkXt",
-    "name": "إذاعة ميراث الأنبياء (Prophets' Inheritance Radio)",
-    "sources": {
-      "streams": [
-        "https://radio.al7eah.net/8028/;"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "tn",
     "isGeoBlocked": false
   },
   {

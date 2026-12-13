@@ -50,8 +50,8 @@
     "name": "AutoLife Radio",
     "sources": {
       "streams": [
-        "https://radio.autoliferadio.com:8090/radio",
-        "https://radio.autoliferadio.com:8005/radio"
+        "https://radio.autoliferadio.com:8005/radio",
+        "https://radio.autoliferadio.com:8090/radio"
       ]
     },
     "languages": [
@@ -69,6 +69,35 @@
     "sources": {
       "streams": [
         "https://audiostr.atv.az/106.3fm"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Y0yPCgBthqkyj7",
+    "name": "Azerbaycan Radiosu 105 FM",
+    "sources": {
+      "streams": [
+        "https://str.yodacdn.net/radio_respublica/tracks-a1/mono.m3u8",
+        "https://str.yodacdn.net/radio_respublica/video.m3u8"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F3ht4RpQWc6TkA",
+    "name": "Azərbaycan Beynəlxalq Radiosu",
+    "sources": {
+      "streams": [
+        "https://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8"
       ]
     },
     "languages": [
@@ -99,6 +128,20 @@
     "sources": {
       "streams": [
         "https://live.dinle.az/dalgafm"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fy9V5sLKgilnF1",
+    "name": "Day.Az Radio",
+    "sources": {
+      "streams": [
+        "https://radio.day.az:9443/128m"
       ]
     },
     "languages": [

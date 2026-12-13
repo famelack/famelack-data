@@ -304,9 +304,9 @@
     "name": "LISTEN.moe",
     "sources": {
       "streams": [
-        "https://listen.moe/stream",
         "https://listen.moe/fallback",
-        "https://listen.moe/opus"
+        "https://listen.moe/opus",
+        "https://listen.moe/stream"
       ]
     },
     "languages": [
@@ -321,8 +321,8 @@
     "sources": {
       "streams": [
         "https://listen.moe/kpop/fallback",
-        "https://listen.moe/kpop/stream",
-        "https://listen.moe/kpop/opus"
+        "https://listen.moe/kpop/opus",
+        "https://listen.moe/kpop/stream"
       ]
     },
     "languages": [
@@ -336,9 +336,9 @@
     "name": "Miku Radio",
     "sources": {
       "streams": [
+        "https://miku.fm/listen/miku/aac-128",
         "https://miku.fm/listen/miku/aac-320",
-        "https://miku.fm/listen/miku/mp3-320",
-        "https://miku.fm/listen/miku/aac-128"
+        "https://miku.fm/listen/miku/flac"
       ]
     },
     "languages": [
@@ -352,8 +352,8 @@
     "name": "NFRS Radio",
     "sources": {
       "streams": [
-        "https://stream2.rcast.net/70945",
-        "https://securestreams.autopo.st:2592/stream"
+        "https://securestreams.autopo.st:2592/stream",
+        "https://stream2.rcast.net/70945"
       ]
     },
     "languages": [
@@ -536,8 +536,8 @@
     "name": "Shonan Beach FM 78.9",
     "sources": {
       "streams": [
-        "https://shonanbeachfm.out.airtime.pro/shonanbeachfm_c",
-        "https://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a"
+        "https://shonanbeachfm.out.airtime.pro:8000/shonanbeachfm_a",
+        "https://shonanbeachfm.out.airtime.pro/shonanbeachfm_c"
       ]
     },
     "languages": [

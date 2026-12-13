@@ -30,13 +30,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IcpA0ILZ0xJBot",
+    "name": "105.4 Cascais",
+    "sources": {
+      "streams": [
+        "https://play.radioregional.pt:8220/stream/2/;;/stream.mp3"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7IMkkaSHesdBDz",
     "name": "Antena 1",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8",
-        "https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8",
-        "https://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8"
+        "https://radiocast.rtp.pt/antena180a.mp3",
+        "https://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8",
+        "https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -50,8 +64,8 @@
     "name": "Antena 1 Açores",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena1acores80a.mp3"
+        "https://radiocast.rtp.pt/antena1acores80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -93,8 +107,8 @@
     "name": "Antena 1 Madeira",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena1madeira80a.mp3"
+        "https://radiocast.rtp.pt/antena1madeira80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -108,9 +122,9 @@
     "name": "Antena 2",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8",
+        "https://radiocast.rtp.pt/antena280a.mp3",
         "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena280a.mp3"
+        "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -124,8 +138,8 @@
     "name": "Antena 2 Jazzin",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena2jazzin80a.mp3"
+        "https://radiocast.rtp.pt/antena2jazzin80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -139,9 +153,9 @@
     "name": "Antena 2 Ópera",
     "sources": {
       "streams": [
+        "https://radiocast.rtp.pt/antena2opera80a.mp3",
         "https://streaming-live.rtp.pt/liveradio/antena2opera80a/chunklist_DVR.m3u8",
-        "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena2opera80a.mp3"
+        "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -155,9 +169,9 @@
     "name": "Antena 3",
     "sources": {
       "streams": [
+        "https://radiocast.rtp.pt/antena380a.mp3",
         "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8",
-        "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena380a.mp3"
+        "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -171,8 +185,8 @@
     "name": "Antena 3 Madeira",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/antena3madeira80a.mp3"
+        "https://radiocast.rtp.pt/antena3madeira80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -201,6 +215,20 @@
     "sources": {
       "streams": [
         "https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WPuUNLBqoUp0c5",
+    "name": "Cascais FM 105.4",
+    "sources": {
+      "streams": [
+        "https://play.radioregional.pt:8220/stream/2/;/stream.mp3"
       ]
     },
     "languages": [
@@ -1334,8 +1362,8 @@
     "name": "Rádio Zig Zag",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/zigzag80a.mp3"
+        "https://radiocast.rtp.pt/zigzag80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1364,8 +1392,8 @@
     "name": "RDP África",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/rdpafrica80a.mp3"
+        "https://radiocast.rtp.pt/rdpafrica80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1379,8 +1407,8 @@
     "name": "RDP Internacional",
     "sources": {
       "streams": [
-        "https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8",
-        "https://radiocast.rtp.pt/rdpint80a.mp3"
+        "https://radiocast.rtp.pt/rdpint80a.mp3",
+        "https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1436,23 +1464,9 @@
     "name": "RFM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC",
         "https://22593.live.streamtheworld.com/RFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jNI5XjE2D6cpgn",
-    "name": "RFM 00's",
-    "sources": {
-      "streams": [
-        "https://27793.live.streamtheworld.com/LIVESTREAMAAC.aac"
+        "https://23603.live.streamtheworld.com/RFMAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC"
       ]
     },
     "languages": [
@@ -1525,20 +1539,6 @@
       "streams": [
         "https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac",
         "https://27943.live.streamtheworld.com/RFMAAC.aac"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "MZ1hZtE6QjUOSU",
-    "name": "RFM Toca Portugal",
-    "sources": {
-      "streams": [
-        "https://27793.live.streamtheworld.com/RFM_PORTUGALAAC.aac"
       ]
     },
     "languages": [

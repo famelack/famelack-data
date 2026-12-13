@@ -422,6 +422,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "krOe0iR7FcGWIi",
+    "name": "Alô FM 96.7",
+    "sources": {
+      "streams": [
+        "https://wz3.dnip.com.br/energiafmjf1/energiafmjf1.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hIUy7B5swTf5DO",
     "name": "Alpha FM",
     "sources": {
@@ -496,9 +510,9 @@
     "name": "Antena 1",
     "sources": {
       "streams": [
-        "https://antenaone.crossradio.com.br/stream/2;",
         "https://antenaone.crossradio.com.br/stream/1",
-        "https://www.antena1.com.br/stream/stream/1"
+        "https://www.antena1.com.br/stream/stream/1",
+        "https://antenaone.crossradio.com.br/stream/2;"
       ]
     },
     "languages": [
@@ -760,20 +774,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "K8GNZhE3I3aO8d",
-    "name": "BandNews FM Salvador",
-    "sources": {
-      "streams": [
-        "https://server23.srvsh.com.br:7918/live.mp3"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "nlVQATTqBNKkQ4",
     "name": "BandNews FM São Paulo",
     "sources": {
@@ -893,6 +893,20 @@
         "https://cast.radiu.live:9304/stream",
         "https://webradio.amsolution.com.br/radio/8290/boa",
         "https://stream.zeno.fm/svapy9sa7f8uv"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NQp2ypnS25Z9y8",
+    "name": "Boa Vista FM 96.5",
+    "sources": {
+      "streams": [
+        "https://wz3.dnip.com.br/sc_boavi/sc_boavi.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1089,20 +1103,6 @@
     "sources": {
       "streams": [
         "https://27423.live.streamtheworld.com/CBN_SPAAC.aac"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "d3p5uGZafafSeR",
-    "name": "CBN Campinas 99.1",
-    "sources": {
-      "streams": [
-        "https://8214.brasilstream.com.br/stream"
       ]
     },
     "languages": [
@@ -1813,34 +1813,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mfxOr3CADBem38",
-    "name": "Dj Guu Ofc",
-    "sources": {
-      "streams": [
-        "https://jpdofunk3.com.br:8262/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eZhCyYpml3LSwn",
-    "name": "DJ Troia",
-    "sources": {
-      "streams": [
-        "https://jpdofunk3.com.br:8018/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "OhcvtWXJfjCAZ3",
     "name": "Educadora FM 91.7",
     "sources": {
@@ -2084,8 +2056,8 @@
     "name": "FM O Dia 100.5",
     "sources": {
       "streams": [
-        "https://streaming.livespanel.com:20000/live",
-        "https://streaming.livespanel.com:8016/fmodia"
+        "https://streaming.livespanel.com:8016/fmodia",
+        "https://streaming.livespanel.com:20000/live"
       ]
     },
     "languages": [
@@ -2100,6 +2072,20 @@
     "sources": {
       "streams": [
         "https://08.stmip.net:8012/stream"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "swynhZkSPSdC8E",
+    "name": "FM Unitau 107.7",
+    "sources": {
+      "streams": [
+        "https://wz4.dnip.com.br/fmunitau/fmunitau.stream/chunklist_w798344957.m3u8"
       ]
     },
     "languages": [
@@ -2423,8 +2409,8 @@
     "name": "Hunter FM Lo-Fi",
     "sources": {
       "streams": [
-        "https://live.hunter.fm/lofi_normal",
-        "https://live.hunter.fm/lofi_high"
+        "https://live.hunter.fm/lofi_high",
+        "https://live.hunter.fm/lofi_normal"
       ]
     },
     "languages": [
@@ -2646,6 +2632,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2uGYiY1gRZQuKy",
+    "name": "Imparsom FM 100.1",
+    "sources": {
+      "streams": [
+        "https://wz3.dnip.com.br/imparsomhd/imparsomhd.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PTM5mdmGqiUf2k",
+    "name": "Imperial FM 104.5",
+    "sources": {
+      "streams": [
+        "https://elle.martinspier.io/hls/imperial.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IZjRqgNaBkneqh",
     "name": "Instrumentales de Siempre",
     "sources": {
@@ -2748,9 +2762,9 @@
     "name": "JBFM 99.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac",
         "https://26573.live.streamtheworld.com/JBFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac"
       ]
     },
     "languages": [
@@ -2765,6 +2779,20 @@
     "sources": {
       "streams": [
         "https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6Fj2xOWWPHqFrh",
+    "name": "Jovem FM 104.7",
+    "sources": {
+      "streams": [
+        "https://wz3.dnip.com.br/aycomau1/aycomau1.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2849,6 +2877,20 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/c45wbq2us3buv"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c7bJ3AqG2ebaST",
+    "name": "Jovem Pan FM 101.7",
+    "sources": {
+      "streams": [
+        "https://wz5.dnip.com.br/jfloripa/jfloripa.stream/chunklist_w2047482307.m3u8"
       ]
     },
     "languages": [
@@ -3576,20 +3618,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tbXk0KCFNCXy2k",
-    "name": "Mix FM Recife 97.1",
-    "sources": {
-      "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_RECIFE971AAC.aac"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZXCENfZwB2MNf2",
     "name": "Mix FM Rio 102.1",
     "sources": {
@@ -4001,9 +4029,9 @@
     "name": "Novabrasil FM 93.5",
     "sources": {
       "streams": [
-        "https://26563.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC",
-        "https://27403.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC_SC",
+        "https://27323.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC",
+        "https://27573.live.streamtheworld.com/NOVABRASIL_ARACAJUAAC_SC"
       ]
     },
     "languages": [
@@ -5266,6 +5294,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XEKQoLTBZKcpDB",
+    "name": "Rádio Cidade 100.1 FM",
+    "sources": {
+      "streams": [
+        "https://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "33OeBCEAMM0zdr",
     "name": "Rádio Cidade 101.1 FM",
     "sources": {
@@ -5495,20 +5537,6 @@
     "sources": {
       "streams": [
         "https://radio.saopaulo01.com.br:10913/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Ik7Vf9Qy4pHg8c",
-    "name": "Radio CNN",
-    "sources": {
-      "streams": [
-        "https://stm13.voxhd.com.br:7148/;"
       ]
     },
     "languages": [
@@ -5800,20 +5828,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gL1ywd3WD2sFVC",
-    "name": "Rádio do Jhoninho",
-    "sources": {
-      "streams": [
-        "https://radio.joao.tec.br:8443/radio"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vME3ySAM6OUZrL",
     "name": "Radio Dorminhoca",
     "sources": {
@@ -5903,6 +5917,20 @@
     "sources": {
       "streams": [
         "https://s10.maxcast.com.br:8304/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HZBiQAWCSPmPAx",
+    "name": "Rádio El Shadday 104.9",
+    "sources": {
+      "streams": [
+        "https://stm15.xcast.com.br:13102/stream"
       ]
     },
     "languages": [
@@ -6335,6 +6363,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vn1iRX0IwHVd3x",
+    "name": "Rádio Gospel Hits",
+    "sources": {
+      "streams": [
+        "https://servidor37.brlogic.com:7068/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "fE31SIG6ARHbsL",
     "name": "Rádio Grafith",
     "sources": {
@@ -6480,20 +6522,6 @@
     "sources": {
       "streams": [
         "https://live8.livemus.com.br:27142/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vmWTKkyFYGdpIn",
-    "name": "Rádio Interação Music",
-    "sources": {
-      "streams": [
-        "https://stm2.pousadavirtual.com.br:7092/stream"
       ]
     },
     "languages": [
@@ -6957,20 +6985,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9tChSwItk8IPVf",
-    "name": "Rádio Máquina no Rock",
-    "sources": {
-      "streams": [
-        "https://servidor20-4.brlogic.com:8582/live"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "owiup0gXTvNrm1",
     "name": "Rádio Marajá 660 AM",
     "sources": {
@@ -7046,6 +7060,20 @@
     "sources": {
       "streams": [
         "https://stm0.inovativa.net/listen/radiomarinha/radio.mp3"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vFjnQtUhZHMnjD",
+    "name": "Rádio Marumby 730 AM",
+    "sources": {
+      "streams": [
+        "https://wz4.dnip.com.br/marumbyaac/marumbyaac.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -7196,20 +7224,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "f6xNDaJb5m4W16",
-    "name": "Rádio Mineira",
-    "sources": {
-      "streams": [
-        "https://servidor20-1.brlogic.com:7172/live"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qbW8mB3w8vlrnR",
     "name": "Rádio Mistura Certa",
     "sources": {
@@ -7229,20 +7243,6 @@
     "sources": {
       "streams": [
         "https://servidor28.brlogic.com:8032/live"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "VphbRntziQz2qI",
-    "name": "Rádio Multisom Cataguases",
-    "sources": {
-      "streams": [
-        "https://servidor28-3.brlogic.com:8124/live"
       ]
     },
     "languages": [
@@ -7690,20 +7690,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "glrvmWH8Ppuz3B",
-    "name": "Radio Piratininga 1070 AM",
-    "sources": {
-      "streams": [
-        "https://s35.maxcast.com.br:8002/live"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "XOixAM9ZGMtjzn",
     "name": "Rádio Planeta Rei",
     "sources": {
@@ -7835,6 +7821,20 @@
     "sources": {
       "streams": [
         "https://s39.maxcast.com.br:8072/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Brl7OPPGKzWlUD",
+    "name": "Rádio Q FM 97.9",
+    "sources": {
+      "streams": [
+        "https://wz6.dnip.com.br/lfm979/lfm979.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -8223,20 +8223,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3hdAcJGuX3oI5i",
-    "name": "Rádio Serrana Mix",
-    "sources": {
-      "streams": [
-        "https://stream03.dghost.com.br:8260/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "gkYLyaSBHpXOfJ",
     "name": "Rádio Sertaneja",
     "sources": {
@@ -8434,6 +8420,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "TebKcEYaYIKRXo",
+    "name": "Rádio SUD",
+    "sources": {
+      "streams": [
+        "https://cast2.hoost.com.br:20158/live"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IlnQi49wLW4P0b",
     "name": "Rádio Super 100.5 FM",
     "sources": {
@@ -8580,20 +8580,6 @@
     "sources": {
       "streams": [
         "https://cast2.hoost.com.br:20088/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3HB1LEGJxqManb",
-    "name": "Rádio Torre",
-    "sources": {
-      "streams": [
-        "https://stm2.aovivodigital.com.br:10642/stream"
       ]
     },
     "languages": [
@@ -9431,20 +9417,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GWV5Or2pzVqEYI",
-    "name": "Sad Music Radio",
-    "sources": {
-      "streams": [
-        "https://jpdofunk3.com.br:8242/stream"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "GhD6mW2Yr5E6IG",
     "name": "Santa Bárbara FM",
     "sources": {
@@ -9894,6 +9866,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "x56yv6rirdwgp4",
+    "name": "Super FM 104.8",
+    "sources": {
+      "streams": [
+        "https://play.radioregional.pt:8210/stream/2/;/stream.mp3"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ReHHg8M7e2Ogt4",
     "name": "Super Groove Rádio Web",
     "sources": {
@@ -9913,20 +9899,6 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/3xge6g7hhbruv"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cFOPi1Qk4wjKru",
-    "name": "Super Rádio 1150 AM",
-    "sources": {
-      "streams": [
-        "https://streaming.fox.srv.br:8072/stream"
       ]
     },
     "languages": [
@@ -10459,8 +10431,8 @@
     "name": "Verdinha FM 92.5",
     "sources": {
       "streams": [
-        "https://jvcs2dtro0.zoeweb.tv/z18-live/stream/chunklist.m3u8",
-        "https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8"
+        "https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8",
+        "https://jvcs2dtro0.zoeweb.tv/z18-live/stream/chunklist.m3u8"
       ]
     },
     "languages": [

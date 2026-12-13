@@ -385,8 +385,8 @@
     "name": "2CHR FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CHRAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CHR.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CHR.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2CHRAAC.aac"
       ]
     },
     "languages": [
@@ -443,8 +443,8 @@
     "name": "2NUR FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NURFM.mp3",
         "https://28853.live.streamtheworld.com/2NURFM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/2NURFM.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/2NURFMAAC.aac"
       ]
     },
@@ -490,8 +490,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/BUN_4BU.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/BUN_4BUAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/BUN_4BUAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BUN_4BUAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/BUN_4BUAAC.aac"
       ]
     },
     "languages": [
@@ -685,20 +685,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "DzWJpNLr5Yds6o",
-    "name": "89 HIT FM - Eazy FM",
-    "sources": {
-      "streams": [
-        "https://hitfm.ip-streaming.net/eazyfmaacp"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
     "isGeoBlocked": false
   },
   {
@@ -1045,7 +1031,6 @@
     "name": "96.1 The River",
     "sources": {
       "streams": [
-        "https://n16b-e2.revma.ihrhls.com/zc1001",
         "https://stream.revma.ihrhls.com/zc1001"
       ]
     },
@@ -1088,7 +1073,6 @@
     "name": "96.7 KISS FM",
     "sources": {
       "streams": [
-        "https://n26b-e2.revma.ihrhls.com/zc2173",
         "https://stream.revma.ihrhls.com/zc1173",
         "https://stream.revma.ihrhls.com/zc2173"
       ]
@@ -1205,8 +1189,7 @@
     "name": "99.5 The River",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc1433",
-        "https://n37b-e2.revma.ihrhls.com/zc1433"
+        "https://stream.revma.ihrhls.com/zc1433"
       ]
     },
     "languages": [
@@ -1234,7 +1217,6 @@
     "name": "100.3 The Peak",
     "sources": {
       "streams": [
-        "https://n05b-e2.revma.ihrhls.com/zc1389",
         "https://stream.revma.ihrhls.com/zc1389"
       ]
     },
@@ -1249,8 +1231,7 @@
     "name": "100.3 WNIC",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc1153",
-        "https://n29b-e2.revma.ihrhls.com/zc1153"
+        "https://stream.revma.ihrhls.com/zc1153"
       ]
     },
     "languages": [
@@ -1285,20 +1266,6 @@
       "eng"
     ],
     "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hobkNmBS5OMzli",
-    "name": "100.9 The Breeze",
-    "sources": {
-      "streams": [
-        "https://n05b-e2.revma.ihrhls.com/zc6469"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1420,8 +1387,8 @@
     "name": "101.7 The One",
     "sources": {
       "streams": [
-        "https://live.leanstream.co/CKNXFM",
-        "https://blackburn-ais.leanstream.co/CKNXFM"
+        "https://blackburn-ais.leanstream.co/CKNXFM",
+        "https://live.leanstream.co/CKNXFM"
       ]
     },
     "languages": [
@@ -1495,8 +1462,7 @@
     "sources": {
       "streams": [
         "https://stream.revma.ihrhls.com/zc185",
-        "https://n26b-e2.revma.ihrhls.com/zc185",
-        "https://n14b-e2.revma.ihrhls.com/zc185/hls.m3u8"
+        "https://stream.revma.ihrhls.com/zc185/hls.m3u8"
       ]
     },
     "languages": [
@@ -1622,8 +1588,7 @@
     "name": "104.3 MYfm",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc173",
-        "https://n07b-e2.revma.ihrhls.com/zc173"
+        "https://stream.revma.ihrhls.com/zc173"
       ]
     },
     "languages": [
@@ -1764,8 +1729,8 @@
     "name": "107.5 Beach Radio",
     "sources": {
       "streams": [
-        "https://stream.jpbgdigital.com/CJIB.m3u8",
-        "https://redirect.jpbgdigital.com/CJIB.m3u8"
+        "https://redirect.jpbgdigital.com/CJIB.m3u8",
+        "https://stream.jpbgdigital.com/CJIB.m3u8"
       ]
     },
     "languages": [
@@ -1793,8 +1758,8 @@
     "name": "107.5 Kool FM",
     "sources": {
       "streams": [
-        "https://cob.leanstream.co/CKMBFM",
-        "https://cob-ais.leanstream.co/CKMBFM"
+        "https://cob-ais.leanstream.co/CKMBFM",
+        "https://cob.leanstream.co/CKMBFM"
       ]
     },
     "languages": [
@@ -1836,9 +1801,9 @@
     "name": "107.9 The Mix",
     "sources": {
       "streams": [
-        "https://17813.live.streamtheworld.com/WNTRFM_SC",
-        "https://26733.live.streamtheworld.com/WNTRFM_SC",
-        "https://stream.radio.co/s5c993fa61/listen"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WNTRFMAAC.aac",
+        "https://stream.radio.co/s5c993fa61/listen",
+        "https://17813.live.streamtheworld.com/WNTRFM_SC"
       ]
     },
     "languages": [
@@ -2021,8 +1986,8 @@
     "sources": {
       "streams": [
         "https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/mp3",
-        "https://edge05.live-sm.absolutradio.de/absolut-relax",
-        "https://absolut-relax.live-sm.absolutradio.de/absolut-relax"
+        "https://absolut-relax.live-sm.absolutradio.de/absolut-relax",
+        "https://edge05.live-sm.absolutradio.de/absolut-relax"
       ]
     },
     "languages": [
@@ -2162,9 +2127,9 @@
     "name": "Antena 1",
     "sources": {
       "streams": [
-        "https://antenaone.crossradio.com.br/stream/2;",
         "https://antenaone.crossradio.com.br/stream/1",
-        "https://www.antena1.com.br/stream/stream/1"
+        "https://www.antena1.com.br/stream/stream/1",
+        "https://antenaone.crossradio.com.br/stream/2;"
       ]
     },
     "languages": [
@@ -2308,9 +2273,9 @@
     "name": "bay 93.9",
     "sources": {
       "streams": [
-        "https://19273.live.streamtheworld.com/GEE_BAY939_SC",
-        "https://16643.live.streamtheworld.com/GEE_BAY939_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_BAY939.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_BAY939.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_BAY939AAC.aac",
+        "https://16643.live.streamtheworld.com/GEE_BAY939_SC"
       ]
     },
     "languages": [
@@ -2595,9 +2560,8 @@
     "name": "Boom Radio",
     "sources": {
       "streams": [
-        "https://edge-audio-03-gos2.sharp-stream.com/65_boom_radio_live_320",
-        "https://listen-boomradio.sharp-stream.com/65_boom_radio_live_192",
-        "https://listen-boomradio.sharp-stream.com/65_boom_radio_live_128"
+        "https://listen-boomradio.sharp-stream.com/65_boom_radio_live_128",
+        "https://listen-boomradio.sharp-stream.com/65_boom_radio_live_192"
       ]
     },
     "languages": [
@@ -2667,6 +2631,7 @@
     "name": "Calm Radio - Solo Piano",
     "sources": {
       "streams": [
+        "https://streams.calmradio.com:1228/",
         "https://streams.calmradio.com:1228/stream"
       ]
     },
@@ -2681,6 +2646,7 @@
     "name": "Calm Radio - Solo Piano & Guitar",
     "sources": {
       "streams": [
+        "https://streams.calmradio.com:30228/",
         "https://streams.calmradio.com:30228/stream"
       ]
     },
@@ -2709,43 +2675,15 @@
     "name": "Cape Talk",
     "sources": {
       "streams": [
-        "https://22733.live.streamtheworld.com/CAPE_TALK_SC",
-        "https://25533.live.streamtheworld.com/CAPE_TALK_SC",
-        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC"
+        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPE_TALK_SC",
+        "https://25703.live.streamtheworld.com/CAPE_TALK_SC"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fiJ17xxvxLjj5C",
-    "name": "Capital Anthems",
-    "sources": {
-      "streams": [
-        "https://media-ice.musicradio.com/CapitalAnthemsMP3"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "F1nVH3SmmOwh6F",
-    "name": "Capital FM 91.3",
-    "sources": {
-      "streams": [
-        "https://capitalfm.cloudrad.io/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ug",
     "isGeoBlocked": false
   },
   {
@@ -2878,20 +2816,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Y9VDWO6H7okIGN",
-    "name": "Changzhi Traffic Radio",
-    "sources": {
-      "streams": [
-        "https://lhttp.qtfm.cn/live/5021851/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uLgTl1116gnzfL",
     "name": "Chemist Warehouse Remix",
     "sources": {
@@ -2968,8 +2892,8 @@
     "sources": {
       "streams": [
         "https://icecast.walmradio.com:8443/christmas",
-        "https://walmradio.com:8443/christmas",
-        "https://icecast.walmradio.com:8443/christmas_opus"
+        "https://icecast.walmradio.com:8443/christmas_opus",
+        "https://walmradio.com:8443/christmas"
       ]
     },
     "languages": [
@@ -2997,8 +2921,8 @@
     "name": "CITY23",
     "sources": {
       "streams": [
-        "https://edge61.stream.maxfive.com/max5-city23",
-        "https://live.radiomax.technology/city23"
+        "https://live.radiomax.technology/city23",
+        "https://edge61.stream.maxfive.com/max5-city23"
       ]
     },
     "languages": [
@@ -3026,8 +2950,8 @@
     "name": "CJKL 101.5",
     "sources": {
       "streams": [
-        "https://connelly.radioca.st/cjkl",
-        "https://connelly.radioca.st//cjkl"
+        "https://connelly.radioca.st//cjkl",
+        "https://connelly.radioca.st/cjkl"
       ]
     },
     "languages": [
@@ -3140,9 +3064,9 @@
     "name": "Classic Vinyl",
     "sources": {
       "streams": [
-        "https://walmradio.com:8443/classic",
         "https://icecast.walmradio.com:8443/classic",
-        "https://icecast.walmradio.com:8443/classic_opus"
+        "https://icecast.walmradio.com:8443/classic_opus",
+        "https://walmradio.com:8443/classic"
       ]
     },
     "languages": [
@@ -3242,8 +3166,8 @@
     "name": "Country CHOK",
     "sources": {
       "streams": [
-        "https://live.leanstream.co/CHOKAM-MP3",
-        "https://live.leanstream.co/CHOKAM"
+        "https://live.leanstream.co/CHOKAM",
+        "https://live.leanstream.co/CHOKAM-MP3"
       ]
     },
     "languages": [
@@ -3280,20 +3204,6 @@
       "eng"
     ],
     "country": "au",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8Sb1UmZkt9dgFG",
-    "name": "Daqing Music Radio",
-    "sources": {
-      "streams": [
-        "https://lhttp.qtfm.cn/live/20500212/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
     "isGeoBlocked": false
   },
   {
@@ -3344,9 +3254,9 @@
     "name": "Dimensione Suono Soft",
     "sources": {
       "streams": [
-        "https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8",
         "https://icstream.rds.radio/dssc",
-        "https://icstream.rds.radio/dssn"
+        "https://icstream.rds.radio/dssn",
+        "https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8"
       ]
     },
     "languages": [
@@ -3375,9 +3285,9 @@
     "name": "Eagle FM 95.5",
     "sources": {
       "streams": [
-        "https://stream.radiojar.com/yus0r2bghd3vv",
+        "https://n0d.radiojar.com/yus0r2bghd3vv",
         "https://n06.radiojar.com/yus0r2bghd3vv",
-        "https://n0d.radiojar.com/yus0r2bghd3vv"
+        "https://n09.radiojar.com/yus0r2bghd3vv"
       ]
     },
     "languages": [
@@ -3715,6 +3625,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "yWgbaWTP5y7IEd",
+    "name": "EBS Radio",
+    "sources": {
+      "streams": [
+        "https://ebsradio.ddns.net/listen/live/live128.mp3",
+        "https://ebsradio.ddns.net/listen/live/live320.aac",
+        "https://ebsradio.ddns.net/listen/live/live96.aac"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dwMMgsi3cxh96s",
     "name": "Eldorado FM",
     "sources": {
@@ -3741,20 +3667,6 @@
       "tgl"
     ],
     "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7nYTqZcIhsjisu",
-    "name": "Enshi Traffic Music Radio",
-    "sources": {
-      "streams": [
-        "https://lhttp.qtfm.cn/live/5022719/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
     "isGeoBlocked": false
   },
   {
@@ -4131,8 +4043,8 @@
     "name": "Fraser Coast FM 107.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4FCRAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4FCR.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4FCR.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4FCRAAC.aac"
       ]
     },
     "languages": [
@@ -4175,8 +4087,8 @@
     "name": "Galaxy 92 FM",
     "sources": {
       "streams": [
-        "https://netradio.live24.gr/galaxy9292",
-        "https://galaxy.live24.gr/galaxy9292"
+        "https://galaxy.live24.gr/galaxy9292",
+        "https://netradio.live24.gr/galaxy9292"
       ]
     },
     "languages": [
@@ -4217,8 +4129,8 @@
     "name": "Gem FM 95.1",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4GEMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4GEM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4GEM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4GEMAAC.aac"
       ]
     },
     "languages": [
@@ -4261,8 +4173,8 @@
     "name": "GOLD 104.3",
     "sources": {
       "streams": [
-        "https://ais-arn.streamguys1.com/au_004/playlist.m3u8",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043.mp3",
+        "https://ais-arn.streamguys1.com/au_004_icy",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_GOLD1043AAC.aac"
       ]
     },
@@ -4306,8 +4218,8 @@
     "name": "GotRadio - Guitar Genius",
     "sources": {
       "streams": [
-        "https://pureplay.cdnstream1.com/6018_128.mp3",
-        "https://pureplay.cdnstream1.com/6018_64.aac"
+        "https://pureplay.cdnstream1.com/6018_64.aac",
+        "https://pureplay.cdnstream1.com/6018_128.mp3"
       ]
     },
     "languages": [
@@ -4933,8 +4845,8 @@
     "name": "Humboldt 101",
     "sources": {
       "streams": [
-        "https://ais-sa2.cdnstream1.com/2188_128.mp3",
-        "https://ais-sa2.cdnstream1.com/2188_64.aac"
+        "https://ais-sa2.cdnstream1.com/2188_64.aac",
+        "https://ais-sa2.cdnstream1.com/2188_128.mp3"
       ]
     },
     "languages": [
@@ -4962,8 +4874,8 @@
     "name": "i98FM",
     "sources": {
       "streams": [
-        "https://ice10.securenetsystems.net/I98FM",
-        "https://i98fm.com.au/livestream"
+        "https://i98fm.com.au/livestream",
+        "https://ice10.securenetsystems.net/I98FM"
       ]
     },
     "languages": [
@@ -5051,7 +4963,7 @@
       "streams": [
         "https://live.jacarandafm.com/jacarandahigh.mp3",
         "https://edge.iono.fm/xice/jacarandafm_live_high.aac",
-        "https://live.jacarandafm.com/jacarandalow.aac"
+        "https://edge.iono.fm/xice/jacarandafm_live_medium.aac"
       ]
     },
     "languages": [
@@ -5136,8 +5048,8 @@
     "name": "Joya 93.7 FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC.aac"
       ]
     },
     "languages": [
@@ -5207,7 +5119,7 @@
     "name": "K103 Portland",
     "sources": {
       "streams": [
-        "https://n08b-e2.revma.ihrhls.com/zc1957"
+        "https://n26a-e2.revma.ihrhls.com/zc1957"
       ]
     },
     "languages": [
@@ -5235,8 +5147,8 @@
     "name": "Kaya 959",
     "sources": {
       "streams": [
-        "https://edge.iono.fm/xice/82_medium.aac",
-        "https://edge.iono.fm/xhls/82_high.m3u8"
+        "https://edge.iono.fm/xhls/82_high.m3u8",
+        "https://edge.iono.fm/xice/82_medium.aac"
       ]
     },
     "languages": [
@@ -5279,8 +5191,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_973FM.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_973FMAAC.aac",
-        "https://ais-arn.streamguys1.com/au_011_icy"
+        "https://ais-arn.streamguys1.com/au_011_icy",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_973FMAAC.aac"
       ]
     },
     "languages": [
@@ -5295,8 +5207,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023AAC.aac",
-        "https://ais-arn.streamguys1.com/au_003_icy"
+        "https://ais-arn.streamguys1.com/au_003_icy",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1023AAC.aac"
       ]
     },
     "languages": [
@@ -5338,8 +5250,8 @@
     "name": "Kiss 97.7 FM",
     "sources": {
       "streams": [
-        "https://webprod.sipse.com.mx:8080/kissfm",
-        "https://cast4.my-control-panel.com/proxy/televis4/kiss977"
+        "https://cast4.my-control-panel.com/proxy/televis4/kiss977",
+        "https://webprod.sipse.com.mx:8080/kissfm"
       ]
     },
     "languages": [
@@ -5353,7 +5265,6 @@
     "name": "KISS 98.1",
     "sources": {
       "streams": [
-        "https://n03b-e2.revma.ihrhls.com/zc2585",
         "https://stream.revma.ihrhls.com/zc2585"
       ]
     },
@@ -5411,8 +5322,8 @@
     "name": "KiSS 102.3",
     "sources": {
       "streams": [
-        "https://rogers-hls.leanstream.co/rogers/win1023.stream/playlist.m3u8",
-        "https://rogers-hls.leanstream.co/rogers/win1023.stream/48k/playlist.m3u8"
+        "https://rogers-hls.leanstream.co/rogers/win1023.stream/48k/playlist.m3u8",
+        "https://rogers-hls.leanstream.co/rogers/win1023.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -5426,9 +5337,9 @@
     "name": "KJOY 99.3",
     "sources": {
       "streams": [
-        "https://14623.live.streamtheworld.com/KJOYFM_SC",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/KJOYFM_SC",
-        "https://17643.live.streamtheworld.com/KJOYFM_SC"
+        "https://14623.live.streamtheworld.com/KJOYFM_SC",
+        "https://18533.live.streamtheworld.com/KJOYFM_SC"
       ]
     },
     "languages": [
@@ -5442,8 +5353,8 @@
     "name": "Klassik Radio - Friends @ Home",
     "sources": {
       "streams": [
-        "https://stream.klassikradio.de/friendshome/mp3-128",
-        "https://stream.klassikradio.de/friendshome/aac-64/stream.klassikradio.de"
+        "https://stream.klassikradio.de/friendshome/aac-64/stream.klassikradio.de",
+        "https://stream.klassikradio.de/friendshome/mp3-128"
       ]
     },
     "languages": [
@@ -5471,7 +5382,6 @@
     "name": "KOST 103.5",
     "sources": {
       "streams": [
-        "https://n1eb-e2.revma.ihrhls.com/zc193",
         "https://stream.revma.ihrhls.com/zc193"
       ]
     },
@@ -5486,8 +5396,8 @@
     "name": "KOZT",
     "sources": {
       "streams": [
-        "https://prod-3-92-193-219.amperwave.net/caradio-koztfmaac-ibc3?session-id=f744b6d5ae8efbbebd0c65b77401973b",
-        "https://prod-35-153-101-19.amperwave.net/caradio-koztfmaac-ibc3?session-id=f744b6d5ae8efbbebd0c65b77401973b"
+        "https://prod-100-58-162-93.amperwave.net/caradio-koztfmaac-ibc3?session-id=4155805babf5a089672e97875fb4e8fa",
+        "https://prod-44-202-150-193.amperwave.net/caradio-koztfmaac-ibc3?session-id=4155805babf5a089672e97875fb4e8fa"
       ]
     },
     "languages": [
@@ -5872,22 +5782,8 @@
     "name": "Love FM 90.1",
     "sources": {
       "streams": [
-        "https://ss1.audiorama.com.mx:6650/stream",
-        "https://ss1.audiorama.com.mx:6650/;stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wuZkX7bP0QzaPP",
-    "name": "Love FM 96.1",
-    "sources": {
-      "streams": [
-        "https://ss1.audiorama.com.mx:6684/stream"
+        "https://ss1.audiorama.com.mx:6650/;stream",
+        "https://ss1.audiorama.com.mx:6650/stream"
       ]
     },
     "languages": [
@@ -5901,9 +5797,9 @@
     "name": "Love FM 101.5",
     "sources": {
       "streams": [
+        "https://ss1.audiorama.com.mx:6632/;stream",
         "https://ss1.audiorama.com.mx:6632/lovefm",
-        "https://ss1.audiorama.com.mx:6632/stream",
-        "https://ss1.audiorama.com.mx:6632/;stream"
+        "https://ss1.audiorama.com.mx:6632/stream"
       ]
     },
     "languages": [
@@ -5932,8 +5828,8 @@
     "sources": {
       "streams": [
         "https://loveradio.streamingmedia.it/play",
-        "https://loveradio.streamingmedia.it/usa",
-        "https://ais-sa1.streamon.fm/7009_48k.aac"
+        "https://ais-sa1.streamon.fm/7009_48k.aac",
+        "https://loveradio.streamingmedia.it/usa"
       ]
     },
     "languages": [
@@ -6131,8 +6027,7 @@
     "name": "Magic 107.7",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc597",
-        "https://n02b-e2.revma.ihrhls.com/zc597"
+        "https://stream.revma.ihrhls.com/zc597"
       ]
     },
     "languages": [
@@ -6216,7 +6111,6 @@
     "name": "Majic 95.9",
     "sources": {
       "streams": [
-        "https://n2db-e2.revma.ihrhls.com/zc3313",
         "https://stream.revma.ihrhls.com/zc3313"
       ]
     },
@@ -6341,20 +6235,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NuAPB7ODJ8jFu2",
-    "name": "Melodies For Your Soul",
-    "sources": {
-      "streams": [
-        "https://streaming.live365.com/a11546"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rAGbLpG31JLmUS",
     "name": "Metropolitana FM Light",
     "sources": {
@@ -6429,7 +6309,6 @@
     "name": "Mix 92.3",
     "sources": {
       "streams": [
-        "https://n05b-e2.revma.ihrhls.com/zc1149",
         "https://stream.revma.ihrhls.com/zc1149"
       ]
     },
@@ -6458,8 +6337,7 @@
     "name": "Mix 93.1",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc1101",
-        "https://n06b-e2.revma.ihrhls.com/zc1101"
+        "https://stream.revma.ihrhls.com/zc1101"
       ]
     },
     "languages": [
@@ -6473,8 +6351,8 @@
     "name": "Mix 96.7",
     "sources": {
       "streams": [
-        "https://live.leanstream.co/CHYRFM",
-        "https://goldenwest.leanstream.co/CILTFM"
+        "https://goldenwest.leanstream.co/CILTFM",
+        "https://live.leanstream.co/CHYRFM"
       ]
     },
     "languages": [
@@ -6502,7 +6380,6 @@
     "name": "Mix 98.9",
     "sources": {
       "streams": [
-        "https://n11b-e2.revma.ihrhls.com/zc2772/hls.m3u8",
         "https://stream.revma.ihrhls.com/zc2772/hls.m3u8"
       ]
     },
@@ -6575,8 +6452,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1063.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1063AAC.aac",
-        "https://ais-arn.streamguys1.com/au_006/playlist.m3u8"
+        "https://ais-arn.streamguys1.com/au_006/playlist.m3u8",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_MIX1063AAC.aac"
       ]
     },
     "languages": [
@@ -6735,8 +6612,8 @@
     "name": "My 92.1",
     "sources": {
       "streams": [
-        "https://chmx.streamon.fm/stream/CHMX-64k.aac",
-        "https://ais-sa1.streamon.fm/7257_64k.aac"
+        "https://ais-sa1.streamon.fm/7257_64k.aac",
+        "https://chmx.streamon.fm/stream/CHMX-64k.aac"
       ]
     },
     "languages": [
@@ -6750,7 +6627,6 @@
     "name": "My 92.9",
     "sources": {
       "streams": [
-        "https://n3cb-e2.revma.ihrhls.com/zc65",
         "https://stream.revma.ihrhls.com/zc65"
       ]
     },
@@ -6807,8 +6683,8 @@
     "name": "Nation Easy Radio",
     "sources": {
       "streams": [
-        "https://listen-nation.sharp-stream.com/breezyradiouk.mp3",
-        "https://listen-nation.sharp-stream.com/breeze_soton.mp3"
+        "https://listen-nation.sharp-stream.com/breeze_soton.mp3",
+        "https://listen-nation.sharp-stream.com/breezyradiouk.mp3"
       ]
     },
     "languages": [
@@ -6907,8 +6783,8 @@
     "name": "NoiseBox Radio",
     "sources": {
       "streams": [
-        "https://stream.radiojar.com/n1bs4ekbvuhvv",
-        "https://n11.radiojar.com/n1bs4ekbvuhvv"
+        "https://n11.radiojar.com/n1bs4ekbvuhvv",
+        "https://stream.radiojar.com/n1bs4ekbvuhvv"
       ]
     },
     "languages": [
@@ -6936,6 +6812,7 @@
     "name": "Nostalgie Extra",
     "sources": {
       "streams": [
+        "https://22193.live.streamtheworld.com/NOSTALGIEWAFEXTRA.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3"
       ]
     },
@@ -6950,8 +6827,8 @@
     "name": "Nova 91.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_919_AAC320.aac",
         "https://23203.live.streamtheworld.com/NOVA_919_AAC48.aac"
       ]
     },
@@ -6966,8 +6843,8 @@
     "name": "Nova 93.7",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC128.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_937_AAC48.aac"
       ]
     },
@@ -6982,8 +6859,8 @@
     "name": "Nova 96.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_969_AAC48.aac"
       ]
     },
@@ -6998,9 +6875,9 @@
     "name": "Nova 100",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC128.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC48.aac"
       ]
     },
     "languages": [
@@ -7014,9 +6891,9 @@
     "name": "Nova 106.9",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC128.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC320.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC128.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_1069_AAC48.aac"
       ]
     },
     "languages": [
@@ -7030,7 +6907,6 @@
     "name": "Now 105.1",
     "sources": {
       "streams": [
-        "https://n2fb-e2.revma.ihrhls.com/zc913",
         "https://stream.revma.ihrhls.com/zc913"
       ]
     },
@@ -7060,7 +6936,7 @@
     "sources": {
       "streams": [
         "https://18213.live.streamtheworld.com/CJLM_FM_SC",
-        "https://18303.live.streamtheworld.com/CJLM_FM_SC"
+        "https://26313.live.streamtheworld.com/CJLM_FM_SC"
       ]
     },
     "languages": [
@@ -7145,8 +7021,8 @@
     "sources": {
       "streams": [
         "https://stream.otvoreni.hr/otvoreni",
-        "https://stream2.otvoreni.hr/otvoreni",
-        "https://stream.otvoreni.hr/stream48"
+        "https://stream.otvoreni.hr/stream48",
+        "https://stream2.otvoreni.hr/otvoreni"
       ]
     },
     "languages": [
@@ -7333,7 +7209,6 @@
     "name": "Power 102.1",
     "sources": {
       "streams": [
-        "https://n1eb-e2.revma.ihrhls.com/zc3196",
         "https://stream.revma.ihrhls.com/zc3196"
       ]
     },
@@ -7393,8 +7268,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100.mp3",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_POWER100AAC.aac"
       ]
     },
     "languages": [
@@ -7422,7 +7297,6 @@
     "name": "Q 101.9",
     "sources": {
       "streams": [
-        "https://n2fb-e2.revma.ihrhls.com/zc2341",
         "https://stream.revma.ihrhls.com/zc2341"
       ]
     },
@@ -7494,8 +7368,8 @@
     "name": "R101",
     "sources": {
       "streams": [
-        "https://icecast.unitedradio.it/r101_mp3",
         "https://icecast.unitedradio.it/r101",
+        "https://icecast.unitedradio.it/r101_mp3",
         "https://icy.unitedradio.it/R101_558.aac"
       ]
     },
@@ -7907,8 +7781,8 @@
     "name": "Radio Company Easy",
     "sources": {
       "streams": [
-        "https://str01.fluidstream.net/ceasy.aac",
-        "https://ice02.fluidstream.net/ceasy.aac"
+        "https://ice02.fluidstream.net/ceasy.aac",
+        "https://str01.fluidstream.net/ceasy.aac"
       ]
     },
     "languages": [
@@ -7965,9 +7839,9 @@
     "name": "Radio Dulce",
     "sources": {
       "streams": [
-        "https://stream.zeno.fm/dzvavezs85ouv",
         "https://stream.zeno.fm/3yv0enxnp7zuv",
-        "https://stream.zeno.fm/bx6zuwssrnjvv"
+        "https://stream.zeno.fm/bx6zuwssrnjvv",
+        "https://stream.zeno.fm/dzvavezs85ouv"
       ]
     },
     "languages": [
@@ -8172,20 +8046,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "7mHUIt5OcPORKe",
-    "name": "Radio GMusic Soft",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/rgmsoft/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
     "isGeoBlocked": false
   },
   {
@@ -8463,8 +8323,8 @@
     "name": "Radio Mantova",
     "sources": {
       "streams": [
-        "https://stream5.xdevel.com/audio2s976126-1034/stream/icecast.audio",
-        "https://onair20.xdevel.com/proxy/radiomantova"
+        "https://onair20.xdevel.com/proxy/radiomantova",
+        "https://stream5.xdevel.com/audio2s976126-1034/stream/icecast.audio"
       ]
     },
     "languages": [
@@ -8521,8 +8381,8 @@
     "sources": {
       "streams": [
         "https://montecarlo.hostingradio.ru/montecarlo96.aacp",
-        "https://montecarlo.hostingradio.ru/montecarlo128.mp3",
-        "https://radio.mediacdn.ru/shanson_omsk.mp3"
+        "https://radio.mediacdn.ru/shanson_omsk.mp3",
+        "https://montecarlo.hostingradio.ru/montecarlo128.mp3"
       ]
     },
     "languages": [
@@ -8595,20 +8455,6 @@
     "sources": {
       "streams": [
         "https://online-1.gkvr.ru:8000/mc_rnd_64.aac"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "a5Zfs4JXb4avT4",
-    "name": "Radio Monte Carlo 107.5 FM",
-    "sources": {
-      "streams": [
-        "https://broadcast.osetiafm.ru/mc.mp3"
       ]
     },
     "languages": [
@@ -9113,9 +8959,9 @@
     "name": "Radiowave NZ",
     "sources": {
       "streams": [
+        "https://stream.radiowavenz.com/stream",
         "https://stream.radiowavenz.com/stream-aac",
-        "https://stream.radiowavenz.com/stream-aac-low",
-        "https://stream.radiowavenz.com/stream"
+        "https://stream.radiowavenz.com/stream-aac-low"
       ]
     },
     "languages": [
@@ -9144,8 +8990,8 @@
     "name": "RAM Power",
     "sources": {
       "streams": [
-        "https://stream.ram.radio/audio/ram.stream_aac64/chunklist.m3u8",
-        "https://icstream.rds.radio/RAM256"
+        "https://icstream.rds.radio/RAM256",
+        "https://stream.ram.radio/audio/ram.stream_aac64/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -9230,9 +9076,9 @@
     "name": "RDS Relax",
     "sources": {
       "streams": [
-        "https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8",
         "https://icstream.rds.radio/DS2",
-        "https://icstream.rds.radio/rdsrelax"
+        "https://icstream.rds.radio/rdsrelax",
+        "https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8"
       ]
     },
     "languages": [
@@ -9431,8 +9277,8 @@
     "name": "Rose City FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SDBAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SDB.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SDB.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SDBAAC.aac"
       ]
     },
     "languages": [
@@ -9700,9 +9546,9 @@
     "name": "Smooth 80s",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC.aac"
       ]
     },
     "languages": [
@@ -9788,9 +9634,9 @@
     "name": "Smooth FM 91.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915.mp3",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC48.aac"
       ]
     },
     "languages": [
@@ -9805,7 +9651,7 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC48.aac"
       ]
     },
@@ -9820,9 +9666,9 @@
     "name": "Smooth FM Adelaide",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC48.aac"
       ]
     },
     "languages": [
@@ -9836,8 +9682,8 @@
     "name": "Smooth FM Brisbane",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC128.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC48.aac"
       ]
     },
@@ -9852,9 +9698,9 @@
     "name": "Smooth FM Perth",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC48.aac"
       ]
     },
     "languages": [
@@ -9869,8 +9715,8 @@
     "sources": {
       "streams": [
         "https://edge3.peta.live365.net/b75154_128mp3",
-        "https://jking.cdnstream1.com/b75154_128mp3",
-        "https://streaming.live365.com/b75154_128mp3"
+        "https://streaming.live365.com/b75154_128mp3",
+        "https://jking.cdnstream1.com/b75154_128mp3"
       ]
     },
     "languages": [
@@ -9984,9 +9830,9 @@
     "name": "Smooth Relax",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC.aac"
       ]
     },
     "languages": [
@@ -10010,13 +9856,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vmVBEkTEYlk6Vj",
+    "name": "Smooth Sailing Radio",
+    "sources": {
+      "streams": [
+        "https://s44.myradiostream.com/9144/listen.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "JqdmY4RdDpLcjw",
     "name": "SmoothLounge.com",
     "sources": {
       "streams": [
-        "https://smoothjazz.cdnstream1.com/2586_256.mp3",
-        "https://smoothjazz.cdnstream1.com/2586_320.mp3",
-        "https://smoothjazz.cdnstream1.com/2586_128.mp3"
+        "https://smoothjazz.cdnstream1.com/2586_64.aac",
+        "https://smoothjazz.cdnstream1.com/2586_128.mp3",
+        "https://smoothjazz.cdnstream1.com/2586_256.mp3"
       ]
     },
     "languages": [
@@ -10030,9 +9890,9 @@
     "name": "SomaFM: Illinois Street Lounge",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/illstreet-128-aac",
-        "https://ice6.somafm.com/illstreet-128-aac",
-        "https://ice2.somafm.com/illstreet-128-mp3"
+        "https://ice4.somafm.com/illstreet-128-mp3",
+        "https://ice6.somafm.com/illstreet-128-mp3",
+        "https://ice4.somafm.com/illstreet-128-aac"
       ]
     },
     "languages": [
@@ -10046,9 +9906,9 @@
     "name": "SomaFM: Left Coast 70s",
     "sources": {
       "streams": [
-        "https://ice2.somafm.com/seventies-128-aac",
-        "https://ice2.somafm.com/seventies-128-mp3",
-        "https://ice6.somafm.com/seventies-128-aac"
+        "https://ice4.somafm.com/seventies-128-mp3",
+        "https://ice6.somafm.com/seventies-128-mp3",
+        "https://ice4.somafm.com/seventies-128-aac"
       ]
     },
     "languages": [
@@ -10178,7 +10038,6 @@
     "name": "Star 94.1",
     "sources": {
       "streams": [
-        "https://n04b-e2.revma.ihrhls.com/zc253",
         "https://stream.revma.ihrhls.com/zc253"
       ]
     },
@@ -10293,9 +10152,9 @@
     "name": "Star 104.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC320.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC128.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC320.aac",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC48.aac"
       ]
     },
     "languages": [
@@ -10381,8 +10240,8 @@
     "name": "STR - Space Travel Radio",
     "sources": {
       "streams": [
-        "https://spacetravelradio.de:2893/stream/3/",
         "https://spacetravelradio.de:2893/stream/2/",
+        "https://spacetravelradio.de:2893/stream/3/",
         "https://spacetravelradio.de:2893/stream/1/"
       ]
     },
@@ -10411,8 +10270,8 @@
     "name": "Studio Brussel Vuurland",
     "sources": {
       "streams": [
-        "https://icecast.vrtcdn.be/stubru_tgs.aac",
-        "https://icecast.vrtcdn.be/stubru_tgs-high.mp3"
+        "https://icecast.vrtcdn.be/stubru_tgs-high.mp3",
+        "https://icecast.vrtcdn.be/stubru_tgs.aac"
       ]
     },
     "languages": [
@@ -10470,7 +10329,6 @@
     "name": "Sunny 94.7",
     "sources": {
       "streams": [
-        "https://n3fb-e2.revma.ihrhls.com/zc3390",
         "https://stream.revma.ihrhls.com/zc3390"
       ]
     },
@@ -10499,7 +10357,6 @@
     "name": "Sunny 99.1",
     "sources": {
       "streams": [
-        "https://n1ab-e2.revma.ihrhls.com/zc2273",
         "https://stream.revma.ihrhls.com/zc2273"
       ]
     },
@@ -10514,7 +10371,6 @@
     "name": "Sunny 99.9",
     "sources": {
       "streams": [
-        "https://n2db-e2.revma.ihrhls.com/zc3188",
         "https://stream.revma.ihrhls.com/zc3188"
       ]
     },
@@ -10529,8 +10385,7 @@
     "name": "Sunny 106.5",
     "sources": {
       "streams": [
-        "https://stream.revma.ihrhls.com/zc1341",
-        "https://n31b-e2.revma.ihrhls.com/zc1341"
+        "https://stream.revma.ihrhls.com/zc1341"
       ]
     },
     "languages": [
@@ -10559,8 +10414,8 @@
     "sources": {
       "streams": [
         "https://23153.live.streamtheworld.com/4SFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM.mp3"
       ]
     },
     "languages": [
@@ -10630,7 +10485,7 @@
     "name": "The Breeze",
     "sources": {
       "streams": [
-        "https://n2eb-e2.revma.ihrhls.com/zc8143"
+        "https://n0ca-e2.revma.ihrhls.com/zc8143"
       ]
     },
     "languages": [
@@ -10903,8 +10758,8 @@
     "name": "Triple H 96.5 FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHHAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHH.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHH.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/3HHHAAC.aac"
       ]
     },
     "languages": [
@@ -11032,7 +10887,7 @@
     "sources": {
       "streams": [
         "https://18213.live.streamtheworld.com/CFDA_FM_SC",
-        "https://26313.live.streamtheworld.com/CFDA_FM_SC"
+        "https://18303.live.streamtheworld.com/CFDA_FM_SC"
       ]
     },
     "languages": [
@@ -11046,8 +10901,8 @@
     "name": "Viva 105.3",
     "sources": {
       "streams": [
-        "https://14223.live.streamtheworld.com/CHRM_FM_SC",
-        "https://18303.live.streamtheworld.com/CHRM_FM_SC"
+        "https://18303.live.streamtheworld.com/CHRM_FM_SC",
+        "https://26313.live.streamtheworld.com/CHRM_FM_SC"
       ]
     },
     "languages": [
@@ -11061,8 +10916,8 @@
     "name": "Viva FM",
     "sources": {
       "streams": [
-        "https://18213.live.streamtheworld.com/CHOA_FM_SC",
-        "https://26313.live.streamtheworld.com/CHOA_FM_SC"
+        "https://14223.live.streamtheworld.com/CHOA_FM_SC",
+        "https://18213.live.streamtheworld.com/CHOA_FM_SC"
       ]
     },
     "languages": [
@@ -11160,8 +11015,8 @@
     "name": "Wave FM 96.5",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FMAAC.aac",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FM.mp3"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FM.mp3",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WOL_WAVE_FMAAC.aac"
       ]
     },
     "languages": [
@@ -11214,20 +11069,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dWdc1os6u5bOan",
-    "name": "Weicheng City Voice 100.8 FM",
-    "sources": {
-      "streams": [
-        "https://lhttp.qtfm.cn/live/20211696/64k.mp3"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5lBDrUc4vxIaQB",
     "name": "Welwyn Hatfield Radio",
     "sources": {
@@ -11253,21 +11094,6 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QvULR3FA3V9VTl",
-    "name": "WFLZ 93.3",
-    "sources": {
-      "streams": [
-        "https://n1bb-e2.revma.ihrhls.com/zc681",
-        "https://n39b-e2.revma.ihrhls.com/zc681"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -11303,8 +11129,8 @@
     "name": "WION 1430 AM",
     "sources": {
       "streams": [
-        "https://streaming.live365.com/a83993",
-        "https://music.satelliteguys.us/WION"
+        "https://music.satelliteguys.us/WION",
+        "https://streaming.live365.com/a83993"
       ]
     },
     "languages": [
@@ -11444,29 +11270,14 @@
     "name": "Z104",
     "sources": {
       "streams": [
-        "https://n38b-e2.revma.ihrhls.com/zc3506",
-        "https://stream.revma.ihrhls.com/zc3506",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/WWIZFMAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/WWIZFMAAC_SC",
+        "https://stream.revma.ihrhls.com/zc3506"
       ]
     },
     "languages": [
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fNWh5BEmPXACle",
-    "name": "Zer Radio 1320 AM",
-    "sources": {
-      "streams": [
-        "https://cast.zuperdns.net/8032/stream"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
     "isGeoBlocked": false
   },
   {

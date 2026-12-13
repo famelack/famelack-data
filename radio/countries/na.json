@@ -43,6 +43,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "nMMJ4TECjQCWoA",
+    "name": "Energy 100 FM",
+    "sources": {
+      "streams": [
+        "https://s2.stationplaylist.com:7094/listen.aac"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "na",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "JZ6x6kPAcG72Wb",
     "name": "Fresh FM",
     "sources": {
@@ -161,8 +175,8 @@
     "name": "Radiowave",
     "sources": {
       "streams": [
-        "https://edge.iono.fm/xice/194_medium.aac",
-        "https://edge.iono.fm/xhls/194_high.m3u8"
+        "https://edge.iono.fm/xhls/194_high.m3u8",
+        "https://edge.iono.fm/xice/194_medium.aac"
       ]
     },
     "languages": [

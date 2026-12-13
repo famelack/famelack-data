@@ -46,9 +46,9 @@
     "name": "5MBS 99.9 FM",
     "sources": {
       "streams": [
-        "https://stream01.sigile.net/5mbs-128-mp3",
+        "https://stream.sigile.net/5mbs-64-aac",
         "https://stream.sigile.net/5mbs-128-mp3",
-        "https://stream.sigile.net/5mbs-64-aac"
+        "https://stream01.sigile.net/5mbs-128-mp3"
       ]
     },
     "languages": [
@@ -213,21 +213,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vfVWjR1FdlRSJi",
-    "name": "Arctic Outpost Radio",
-    "sources": {
-      "streams": [
-        "https://radio.streemlion.com:3715/stream"
-      ]
-    },
-    "languages": [
-      "eng",
-      "nor"
-    ],
-    "country": "no",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rqNPzQIcqFMnTM",
     "name": "Arrow Bluesbox",
     "sources": {
@@ -332,8 +317,7 @@
     "name": "Blues Music Fan Radio",
     "sources": {
       "streams": [
-        "https://orbit.citrus3.com:8052/stream",
-        "https://ais-sa2.cdnstream1.com/1992_128.mp3"
+        "https://orbit.citrus3.com:8052/stream"
       ]
     },
     "languages": [
@@ -405,8 +389,8 @@
     "name": "BluesWave Radio",
     "sources": {
       "streams": [
-        "https://blueswave.radio:8100/hifiblues",
         "https://blueswave.radio:8000/blueswave",
+        "https://blueswave.radio:8100/hifiblues",
         "https://blueswave.radio:8100/icyblues"
       ]
     },
@@ -422,8 +406,8 @@
     "name": "Bottle o' Groove",
     "sources": {
       "streams": [
-        "https://n06.radiojar.com/n8buhxbsk9duv",
-        "https://n0a.radiojar.com/n8buhxbsk9duv"
+        "https://n0a.radiojar.com/n8buhxbsk9duv",
+        "https://n06.radiojar.com/n8buhxbsk9duv"
       ]
     },
     "languages": [
@@ -479,7 +463,7 @@
     "name": "CBC Music Atlantic",
     "sources": {
       "streams": [
-        "https://17813.live.streamtheworld.com/CBH_CBC_SC",
+        "https://26183.live.streamtheworld.com/CBH_CBC_SC",
         "https://26733.live.streamtheworld.com/CBH_CBC_SC",
         "https://cbcradiolive.akamaized.net/hls/live/2041055/ES_R2AHF/master.m3u8"
       ]
@@ -510,8 +494,8 @@
     "name": "CBC Radio One Calgary",
     "sources": {
       "streams": [
+        "https://27033.live.streamtheworld.com/CBR1FM_CBC.mp3",
         "https://22983.live.streamtheworld.com/CBR1FM_CBC_SC",
-        "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
         "https://27033.live.streamtheworld.com/CBR1FM_CBC_SC"
       ]
     },
@@ -669,8 +653,8 @@
     "name": "Exclusively Bonnie Raitt",
     "sources": {
       "streams": [
-        "https://streaming.exclusive.radio/er/bonnieraitt/icecast.audio",
-        "https://2.mystreaming.net/er/bonnieraitt/icecast.audio"
+        "https://2.mystreaming.net/er/bonnieraitt/icecast.audio",
+        "https://streaming.exclusive.radio/er/bonnieraitt/icecast.audio"
       ]
     },
     "languages": [
@@ -727,8 +711,8 @@
     "name": "Exclusively Tom Waits",
     "sources": {
       "streams": [
-        "https://streaming.exclusive.radio/er/tomwaits/icecast.audio",
-        "https://nl4.mystreaming.net/er/tomwaits/icecast.audio"
+        "https://nl4.mystreaming.net/er/tomwaits/icecast.audio",
+        "https://streaming.exclusive.radio/er/tomwaits/icecast.audio"
       ]
     },
     "languages": [
@@ -742,9 +726,9 @@
     "name": "FluxFM - XJAZZ",
     "sources": {
       "streams": [
-        "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663",
-        "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663?sABC=6nso1516%230%236rpss038nqr8rq96q0145688375p5296%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1794839830",
-        "https://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412"
+        "https://fluxfm.streamabc.net/flx-xjazz-aacplus-64-9057824",
+        "https://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412",
+        "https://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663"
       ]
     },
     "languages": [
@@ -800,8 +784,8 @@
     "name": "Gritty Rock Radio",
     "sources": {
       "streams": [
-        "https://listen.radioking.com/radio/10713/stream/224413",
         "https://listen.radioking.com/radio/10713/stream/21674",
+        "https://listen.radioking.com/radio/10713/stream/224413",
         "https://www.radioking.com/play/gritty-rock"
       ]
     },
@@ -838,20 +822,6 @@
       "fin"
     ],
     "country": "fi",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rebMTc9EgLpskJ",
-    "name": "HeadWax Radio",
-    "sources": {
-      "streams": [
-        "https://headwaxradio.radioca.st/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ie",
     "isGeoBlocked": false
   },
   {
@@ -1156,8 +1126,8 @@
     "name": "KMHD Jazz Radio",
     "sources": {
       "streams": [
-        "https://api.spreaker.com/v2/episodes/57033473/play.mp3",
-        "https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8"
+        "https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8",
+        "https://api.spreaker.com/v2/episodes/57033473/play.mp3"
       ]
     },
     "languages": [
@@ -1199,9 +1169,9 @@
     "name": "KOFA Border Radio",
     "sources": {
       "streams": [
-        "https://18443.live.streamtheworld.com/KAWCAM_SC",
-        "https://19253.live.streamtheworld.com/KAWCAM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCAM_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/KAWCAM_SC",
+        "https://18363.live.streamtheworld.com/KAWCAM_SC",
+        "https://18443.live.streamtheworld.com/KAWCAM_SC"
       ]
     },
     "languages": [
@@ -1287,8 +1257,8 @@
     "name": "LifeGate Radio Blues",
     "sources": {
       "streams": [
-        "https://stream6.xdevel.com/audio3s975809-440/stream/icecast.audio",
-        "https://router.xdevel.com/audio3s975809-348/stream/icecast.audio"
+        "https://router.xdevel.com/audio3s975809-348/stream/icecast.audio",
+        "https://stream6.xdevel.com/audio3s975809-440/stream/icecast.audio"
       ]
     },
     "languages": [
@@ -1685,8 +1655,8 @@
     "sources": {
       "streams": [
         "https://regiocast.streamabc.net/regc-radiobobblues6003375-mp3-192-4052902",
-        "https://streams.radiobob.de/blues/mp3-192/homepage",
-        "https://streams.radiobob.de/blues/mp3-192/mediaplayer"
+        "https://streams.radiobob.de/blues/aac-64/streams.radiobob.de",
+        "https://streams.radiobob.de/blues/mp3-192/homepage"
       ]
     },
     "languages": [
@@ -1701,8 +1671,8 @@
     "sources": {
       "streams": [
         "https://regiocast.streamabc.net/regc-boblivenational-mp3-192-4076554",
-        "https://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/bob-classicrock/mp3-192/homepage"
+        "https://streams.radiobob.de/bob-classicrock/aac-64/mediaplayer",
+        "https://streams.radiobob.de/bob-classicrock/mp3-128/mediaplayer"
       ]
     },
     "languages": [
@@ -1716,9 +1686,9 @@
     "name": "RADIO BOB! Southern Rock",
     "sources": {
       "streams": [
-        "https://streams.radiobob.de/southernrock/mp3-192/mediaplayer",
-        "https://streams.radiobob.de/southernrock/mp3-192/streams.radiobob.de",
-        "https://streams.radiobob.de/southernrock/aac-64/streams.radiobob.de"
+        "https://streams.radiobob.de/southernrock/aac-64/mediaplayer",
+        "https://streams.radiobob.de/southernrock/aac-64/streams.radiobob.de",
+        "https://streams.radiobob.de/southernrock/mp3-192/mediaplayer"
       ]
     },
     "languages": [
@@ -2054,20 +2024,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fVQcY5oJDQkYk0",
-    "name": "Rock & Blues Radio",
-    "sources": {
-      "streams": [
-        "https://tls-chrome.live24.gr/3253"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "tg1pWBhJb5XDuC",
     "name": "Rock & Folk Radio",
     "sources": {
@@ -2088,7 +2044,7 @@
       "streams": [
         "https://s8-webradio.rockantenne.de/hair-metal/stream/mp3",
         "https://s9-webradio.rockantenne.de/blues-rock/stream/mp3",
-        "https://stream.rockantenne.de/hair-metal/stream/mp3"
+        "https://stream.rockantenne.de/blues-rock/stream/mp3"
       ]
     },
     "languages": [
@@ -2186,8 +2142,8 @@
     "name": "Supersonic Radio",
     "sources": {
       "streams": [
-        "https://s5.radio.co/s08e5c5875/listen",
-        "https://radiotrucker.com/en/play/supersonic-radio"
+        "https://radiotrucker.com/en/play/supersonic-radio",
+        "https://s5.radio.co/s08e5c5875/listen"
       ]
     },
     "languages": [
@@ -2411,8 +2367,8 @@
     "name": "WUSF 89.7 FM",
     "sources": {
       "streams": [
-        "https://wusf.streamguys1.com/wusf-web",
-        "https://streaming.wusf.fm/wusf"
+        "https://streaming.wusf.fm/wusf",
+        "https://wusf.streamguys1.com/wusf-web"
       ]
     },
     "languages": [
@@ -2426,9 +2382,9 @@
     "name": "WWOZ 90.7 FM",
     "sources": {
       "streams": [
-        "https://wwoz-sc.streamguys1.com/wwoz-lo.mp3",
         "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
-        "https://www.wwoz.org/listen/hi"
+        "https://www.wwoz.org/listen/hi",
+        "https://wwoz-sc.streamguys1.com/wwoz-lo.mp3"
       ]
     },
     "languages": [

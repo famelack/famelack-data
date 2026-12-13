@@ -144,8 +144,8 @@
     "name": "Radio Cadena YSKL 104.1 FM",
     "sources": {
       "streams": [
-        "https://media.dominiocreativo.com:8000/stream/1/",
-        "https://media.dominiocreativo.com:8000/radioyskl"
+        "https://media.dominiocreativo.com:8000/radioyskl",
+        "https://media.dominiocreativo.com:8000/stream/1/"
       ]
     },
     "languages": [
@@ -272,6 +272,20 @@
     "sources": {
       "streams": [
         "https://centova.playerfullhd.com/proxy/brfrtxcf/stream"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jffKcGDg8rDKNR",
+    "name": "Radio Mil 80 101.7 FM",
+    "sources": {
+      "streams": [
+        "https://radio.videct.com/8002/stream"
       ]
     },
     "languages": [

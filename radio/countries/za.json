@@ -19,8 +19,8 @@
     "sources": {
       "streams": [
         "https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_192AAC.aac",
-        "https://27743.live.streamtheworld.com/FM702_SC",
-        "https://22183.live.streamtheworld.com/FM702_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FM702_SC",
+        "https://23543.live.streamtheworld.com/FM702_SC"
       ]
     },
     "languages": [
@@ -49,9 +49,9 @@
     "name": "947",
     "sources": {
       "streams": [
-        "https://25533.live.streamtheworld.com/FM947_SC",
-        "https://27913.live.streamtheworld.com/FM947_SC",
-        "https://22663.live.streamtheworld.com/FM947AAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FM947_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/FM947AAC_SC",
+        "https://21633.live.streamtheworld.com/FM947_SC"
       ]
     },
     "languages": [
@@ -70,24 +70,6 @@
     },
     "languages": [
       "eng"
-    ],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KdjVgYVbuA2IH0",
-    "name": "Aganang FM Radio",
-    "sources": {
-      "streams": [
-        "https://streaming.fabrik.fm/aganangfm/echocast/audio/low/index.m3u8"
-      ]
-    },
-    "languages": [
-      "afr",
-      "eng",
-      "sot",
-      "tsn",
-      "xho"
     ],
     "country": "za",
     "isGeoBlocked": false
@@ -186,8 +168,8 @@
     "name": "BOX Chillwave",
     "sources": {
       "streams": [
-        "https://play.streamafrica.net/chillwave",
-        "https://boxradio-edge-00.streamafrica.net/chillwave"
+        "https://boxradio-edge-00.streamafrica.net/chillwave",
+        "https://play.streamafrica.net/chillwave"
       ]
     },
     "languages": [],
@@ -227,9 +209,9 @@
     "name": "Cape Talk",
     "sources": {
       "streams": [
-        "https://22733.live.streamtheworld.com/CAPE_TALK_SC",
-        "https://25533.live.streamtheworld.com/CAPE_TALK_SC",
-        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC"
+        "https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/CAPE_TALK_SC",
+        "https://25703.live.streamtheworld.com/CAPE_TALK_SC"
       ]
     },
     "languages": [
@@ -402,8 +384,8 @@
     "sources": {
       "streams": [
         "https://live.ecr.co.za/ecrhigh.mp3",
-        "https://live.ecr.co.za/ecrlow.aac",
-        "https://edge.iono.fm/xice/ecr_live_medium.aac"
+        "https://edge.iono.fm/xice/ecr_live_medium.aac",
+        "https://live.ecr.co.za/ecrlow.aac"
       ]
     },
     "languages": [
@@ -646,7 +628,7 @@
       "streams": [
         "https://live.jacarandafm.com/jacarandahigh.mp3",
         "https://edge.iono.fm/xice/jacarandafm_live_high.aac",
-        "https://live.jacarandafm.com/jacarandalow.aac"
+        "https://edge.iono.fm/xice/jacarandafm_live_medium.aac"
       ]
     },
     "languages": [
@@ -673,8 +655,8 @@
     "name": "Jozi FM",
     "sources": {
       "streams": [
-        "https://edge.iono.fm/xice/51_high.aac",
-        "https://edge.iono.fm/xhls/51_high.m3u8"
+        "https://edge.iono.fm/xhls/51_high.m3u8",
+        "https://edge.iono.fm/xice/51_high.aac"
       ]
     },
     "languages": [
@@ -721,8 +703,8 @@
     "name": "Kaya 959",
     "sources": {
       "streams": [
-        "https://edge.iono.fm/xice/82_medium.aac",
-        "https://edge.iono.fm/xhls/82_high.m3u8"
+        "https://edge.iono.fm/xhls/82_high.m3u8",
+        "https://edge.iono.fm/xice/82_medium.aac"
       ]
     },
     "languages": [
@@ -857,8 +839,8 @@
     "name": "Magic 828",
     "sources": {
       "streams": [
-        "https://streaming.fabrik.fm/magic828/echocast/audio/low/index.m3u8",
-        "https://streaming.fabrik.fm/magic828/echocast/audio/high/index.m3u8"
+        "https://streaming.fabrik.fm/magic828/echocast/audio/high/index.m3u8",
+        "https://streaming.fabrik.fm/magic828/echocast/audio/low/index.m3u8"
       ]
     },
     "languages": [
@@ -905,18 +887,6 @@
     "languages": [
       "eng"
     ],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "JZtPhJH01I4sDk",
-    "name": "Merafong 360 Online Radio",
-    "sources": {
-      "streams": [
-        "https://sv2.famcast.co.za/stream/merafong"
-      ]
-    },
-    "languages": [],
     "country": "za",
     "isGeoBlocked": false
   },
@@ -1642,7 +1612,6 @@
     "name": "Thobela FM",
     "sources": {
       "streams": [
-        "https://22183.live.streamtheworld.com/THOBELAAAC.aac",
         "https://playerservices.streamtheworld.com/api/livestream-redirect/THOBELAAAC.aac"
       ]
     },
@@ -1730,22 +1699,6 @@
       ]
     },
     "languages": [],
-    "country": "za",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ymiUGh4aHkcDB6",
-    "name": "uMgungundlovu FM 107.6",
-    "sources": {
-      "streams": [
-        "https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8"
-      ]
-    },
-    "languages": [
-      "afr",
-      "eng",
-      "zul"
-    ],
     "country": "za",
     "isGeoBlocked": false
   },

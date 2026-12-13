@@ -18,8 +18,8 @@
     "name": "95bFM",
     "sources": {
       "streams": [
-        "https://streams.95bfm.com/stream128",
         "https://streams.95bfm.com/stream95",
+        "https://streams.95bfm.com/stream128",
         "https://streams.95bfm.com/stream112"
       ]
     },
@@ -218,8 +218,8 @@
     "name": "Coast Access Radio 104.7 FM",
     "sources": {
       "streams": [
-        "https://live.accessmedia.nz/Coast.stream/playlist.m3u8",
-        "https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8"
+        "https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8",
+        "https://live.accessmedia.nz/Coast.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -261,8 +261,8 @@
     "name": "East FM",
     "sources": {
       "streams": [
-        "https://listen.eastfm.nz/stream.aac",
-        "https://listen.eastfm.nz/stream-aac-64"
+        "https://listen.eastfm.nz/stream-aac-64",
+        "https://listen.eastfm.nz/stream.aac"
       ]
     },
     "languages": [
@@ -600,7 +600,22 @@
     "name": "Mushroom Escape",
     "sources": {
       "streams": [
-        "https://cast3.my-control-panel.com/proxy/jonatha1/escape"
+        "https://cast3.my-control-panel.com/proxy/jonatha1/escape",
+        "https://listen.mushroomfm.com/escape-plain"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "86bQYXRswVdApG",
+    "name": "Mushroom FM",
+    "sources": {
+      "streams": [
+        "https://listen.mushroomfm.com/live-plain"
       ]
     },
     "languages": [
@@ -657,8 +672,8 @@
     "name": "Niu FM",
     "sources": {
       "streams": [
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC",
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC"
       ]
     },
     "languages": [
@@ -743,8 +758,8 @@
     "name": "Planet FM 104.6",
     "sources": {
       "streams": [
-        "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8",
-        "https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8"
+        "https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8",
+        "https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8"
       ]
     },
     "languages": [
@@ -772,9 +787,9 @@
     "name": "Radio 531pi",
     "sources": {
       "streams": [
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC",
         "https://14923.live.streamtheworld.com/531PI_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/531PI_SC",
-        "https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC"
+        "https://playerservices.streamtheworld.com/api/livestream-redirect/531PI_SC"
       ]
     },
     "languages": [
@@ -1021,9 +1036,9 @@
     "name": "Radiowave NZ",
     "sources": {
       "streams": [
+        "https://stream.radiowavenz.com/stream",
         "https://stream.radiowavenz.com/stream-aac",
-        "https://stream.radiowavenz.com/stream-aac-low",
-        "https://stream.radiowavenz.com/stream"
+        "https://stream.radiowavenz.com/stream-aac-low"
       ]
     },
     "languages": [

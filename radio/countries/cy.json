@@ -50,7 +50,21 @@
       ]
     },
     "languages": [
-      "ell"
+      "tur"
+    ],
+    "country": "cy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ngIcsgzwf6UaBe",
+    "name": "CCN European Chinese Platform",
+    "sources": {
+      "streams": [
+        "https://cdn.istoikona.com/ccnrtv/live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
     ],
     "country": "cy",
     "isGeoBlocked": false
@@ -170,39 +184,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "SqtZTNsPUYmqHK",
-    "name": "Mix4.me",
-    "sources": {
-      "streams": [
-        "https://s9.webradio-hosting.com/proxy/mix4me/stream"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "cy",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vS30GuPruLmrcS",
     "name": "NJOY Radio",
     "sources": {
       "streams": [
         "https://stream.radiojar.com/mg7kftnzka3vv"
-      ]
-    },
-    "languages": [
-      "ell"
-    ],
-    "country": "cy",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Qs1PCOw8usqRn8",
-    "name": "Radio Logos",
-    "sources": {
-      "streams": [
-        "https://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio"
       ]
     },
     "languages": [
@@ -384,8 +370,8 @@
     "name": "Super Sport FM",
     "sources": {
       "streams": [
-        "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio",
-        "https://sportfm-cyprus.live24.gr/sportfm-cyprus"
+        "https://sportfm-cyprus.live24.gr/sportfm-cyprus",
+        "https://r1.cloudskep.com/radio3/supersportfm/icecast.audio"
       ]
     },
     "languages": [
