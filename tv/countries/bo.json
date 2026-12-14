@@ -242,7 +242,8 @@
     "name": "Gigavision",
     "sources": {
       "streams": [
-        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8"
+        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
+        "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8"
       ]
     },
     "languages": [
@@ -323,39 +324,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "57bKTzdeByQ32v",
-    "name": "MegaTV Yacuiba",
-    "sources": {
-      "streams": [
-        "https://edge.enhdtv.com/8220/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "YIKke4PY7wnkdl",
     "name": "Palenque TV",
     "sources": {
       "streams": [
         "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Q1DpAyjLmeLL9v",
-    "name": "PI MEDIA TV",
-    "sources": {
-      "streams": [
-        "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8"
       ]
     },
     "languages": [
@@ -384,6 +357,20 @@
     "sources": {
       "streams": [
         "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dDn4lSZg9HGccz",
+    "name": "RA Television",
+    "sources": {
+      "streams": [
+        "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8"
       ]
     },
     "languages": [
@@ -567,7 +554,8 @@
     "name": "SPC Canal 15",
     "sources": {
       "streams": [
-        "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+        "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8"
       ]
     },
     "languages": [
@@ -723,6 +711,20 @@
     "sources": {
       "streams": [
         "https://edge.enhdtv.com/8192/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "580N8G9as2TK8o",
+    "name": "Unitel Cochabamba",
+    "sources": {
+      "streams": [
+        "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8"
       ]
     },
     "languages": [

@@ -833,20 +833,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "19bVQttgqOEZ2W",
-    "name": "NHL AntenaPlay",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Xb6sSVxIqQCLnS",
     "name": "Nostalgia TV",
     "sources": {
@@ -1035,6 +1021,20 @@
     "sources": {
       "streams": [
         "https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bUaFKYa76wVfhc",
+    "name": "Sangeorz TV",
+    "sources": {
+      "streams": [
+        "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1"
       ]
     },
     "languages": [

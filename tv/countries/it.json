@@ -496,20 +496,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6jBz2q9Am2AqOo",
-    "name": "DI.TV 80",
-    "sources": {
-      "streams": [
-        "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "wGsd3AGeVCjyY0",
     "name": "Discovery Channel",
     "sources": {
@@ -967,6 +953,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "GVTfU86YlWYBhq",
+    "name": "Lazio Style Channel",
+    "sources": {
+      "streams": [
+        "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "QUgozEv0vZrkjK",
     "name": "Lira TV",
     "sources": {
@@ -1136,20 +1136,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "x90xuovG7tI1UK",
-    "name": "NTN",
-    "sources": {
-      "streams": [
-        "https://stream4.xdevel.com/video0s975955-782/stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vep0J58HudEoW3",
     "name": "Odeon 24",
     "sources": {
@@ -1225,20 +1211,6 @@
     "sources": {
       "streams": [
         "https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ita"
-    ],
-    "country": "it",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "goJdBBUxKzhIiT",
-    "name": "Paradise TV",
-    "sources": {
-      "streams": [
-        "https://tsw.streamingwebtv24.it:1936/paradisetv/paradisetv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1764,6 +1736,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XwfwM3hHZd68rJ",
+    "name": "Rai Yoyo",
+    "sources": {
+      "streams": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "BiaE6FLHkK4W70",
     "name": "Real Time",
     "sources": {
@@ -2106,6 +2092,7 @@
     "name": "Sportitalia Solocalcio",
     "sources": {
       "streams": [
+        "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
         "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8"
       ]
     },
