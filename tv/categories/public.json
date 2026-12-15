@@ -77,14 +77,16 @@
     "name": "3CatInfo",
     "sources": {
       "streams": [
-        "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+        "https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+        "https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+        "https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
       ]
     },
     "languages": [
       "cat"
     ],
     "country": "es",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "xk5yIuyyO46fZW",
@@ -194,7 +196,8 @@
     "name": "Clan",
     "sources": {
       "streams": [
-        "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8"
+        "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620"
       ]
     },
     "languages": [
@@ -348,12 +351,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pV0og9AjUUraI8",
+    "name": "La 1",
+    "sources": {
+      "streams": [
+        "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "pIMH6WPwb6VNHf",
     "name": "SX3",
     "sources": {
       "streams": [
         "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
-        "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8"
+        "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8",
+        "https://directes-tv-es.3catdirectes.cat/live-content/super3-hls/master.m3u8"
       ]
     },
     "languages": [

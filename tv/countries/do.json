@@ -1052,20 +1052,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VrEjjCopAu2TsV",
-    "name": "La Voz de Maria",
-    "sources": {
-      "streams": [
-        "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1E6yornrvUYytl",
     "name": "Laguna TV",
     "sources": {
@@ -1563,6 +1549,20 @@
     "sources": {
       "streams": [
         "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bgq91Sv8p4pP0P",
+    "name": "San Isidro TV",
+    "sources": {
+      "streams": [
+        "https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2305,7 +2305,8 @@
     "name": "Valle Nuevo TV",
     "sources": {
       "streams": [
-        "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8"
+        "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8",
+        "https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8"
       ]
     },
     "languages": [

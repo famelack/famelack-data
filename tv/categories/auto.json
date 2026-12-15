@@ -60,20 +60,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Gq4mY3pzS19BJ0",
-    "name": "City Eden AutoGid",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/47515/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AJP8r9gOLSUx6e",
     "name": "Discovery Turbo",
     "sources": {
@@ -102,8 +88,22 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "OJm4gLQet2dZtx",
+    "name": "Discovery Turbo Latin America Brazil",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "s448MaodqY7W1p",
-    "name": "Discovery Turbo Latin America",
+    "name": "Discovery Turbo Latin America Panregional",
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/dturbo/index.m3u8"

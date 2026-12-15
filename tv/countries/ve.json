@@ -212,20 +212,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "L2vaUyfehZpjxw",
-    "name": "Inter TV",
-    "sources": {
-      "streams": [
-        "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uShK1SgZwLoTJ4",
     "name": "Isla TV",
     "sources": {
@@ -639,21 +625,8 @@
     "name": "TVes",
     "sources": {
       "streams": [
+        "https://cdnbarinas.tvzamora.com/tves/index.m3u8",
         "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "XdOMLij5yy08uC",
-    "name": "TVM para ti",
-    "sources": {
-      "streams": [
-        "https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8"
       ]
     },
     "languages": [
@@ -738,6 +711,20 @@
     "sources": {
       "streams": [
         "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jGyvvOdQNwPbIz",
+    "name": "Venezolana de Television",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/vtv/index.m3u8"
       ]
     },
     "languages": [
