@@ -554,8 +554,9 @@
     "name": "Bhojpuri Cinema",
     "sources": {
       "streams": [
-        "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8",
-        "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8"
+        "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
+        "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
+        "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8"
       ]
     },
     "languages": [
@@ -682,7 +683,8 @@
     "name": "Cine Friki",
     "sources": {
       "streams": [
-        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
+        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+        "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -866,8 +868,7 @@
     "name": "Cosmos Tv",
     "sources": {
       "streams": [
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
       ]
     },
     "languages": [
@@ -1468,6 +1469,21 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "8jimwkiBX0Z3GC",
+    "name": "HBO Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
+        "https://streaming.onnethn.com/HBO/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "VqT6cq65P7qpeT",
     "name": "HBO Mundi",
     "sources": {
@@ -1510,11 +1526,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "oNYe2BSjQcCnsI",
+    "name": "HBO Signature Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qr5SJlcRAJmYsA",
     "name": "HBO Xtreme Latin America",
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "a5GAssbldyRmsm",
+    "name": "HBO+ Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
       ]
     },
     "languages": [
@@ -1563,20 +1607,6 @@
       "rus"
     ],
     "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tD1CNioAcMdOEa",
-    "name": "IBM Soul TV",
-    "sources": {
-      "streams": [
-        "https://playtv4k.live/live/ibmsoultv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "gn",
     "isGeoBlocked": false
   },
   {

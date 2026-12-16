@@ -89,20 +89,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "WIJGRCAI2VVlhv",
-    "name": "7TV Andalucia",
-    "sources": {
-      "streams": [
-        "https://especial7tv.gestec-video.com/hls/regional.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "yi1CmBGBE1ucEf",
     "name": "7TV Bahia",
     "sources": {
@@ -857,7 +843,8 @@
     "name": "Cine Friki",
     "sources": {
       "streams": [
-        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8"
+        "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+        "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1072,20 +1059,6 @@
     "sources": {
       "streams": [
         "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "IgIhtSlDnhWcsL",
-    "name": "El Futuro En tu Mano",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/gZtc15Wd4nI"
       ]
     },
     "languages": [
@@ -1323,20 +1296,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "waVMWHYlkj0xMU",
-    "name": "Hamaika Telebista",
-    "sources": {
-      "streams": [
-        "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "RjKOHS1V7q1DJZ",
     "name": "Historia",
     "sources": {
@@ -1444,6 +1403,20 @@
     },
     "languages": [
       "ron"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aWUdvngHDj9fCb",
+    "name": "Logos TV Kids",
+    "sources": {
+      "streams": [
+        "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -2703,20 +2676,6 @@
     },
     "languages": [
       "cat"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "svQH6mZLcft5Hd",
-    "name": "Xaloa Telebista",
-    "sources": {
-      "streams": [
-        "https://streaming.mediacast.pro/live/xaloa/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eus"
     ],
     "country": "es",
     "isGeoBlocked": false
