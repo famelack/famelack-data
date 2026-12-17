@@ -168,6 +168,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WEXI1KMxGeNuak",
+    "name": "Band RS",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "nQCeLKMFKRdDlu",
     "name": "Band Sports",
     "sources": {
@@ -473,8 +487,11 @@
     "nanoid": "DqexB6yaP4LscU",
     "name": "CNN Brasil",
     "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
+      ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/xAGNXPL7ajg"
+        "https://www.youtube-nocookie.com/embed/-nsoYIRRhcY"
       ]
     },
     "languages": [
@@ -710,6 +727,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9XbbeVg1n5OqoY",
+    "name": "DreamWorks Channel Latin America Brazil",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "uBGBZ1tmmDfH55",
     "name": "Elemental Channel",
     "sources": {
@@ -804,6 +835,20 @@
     },
     "languages": [
       "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LwuXZMrWCojeSy",
+    "name": "FashionTV",
+    "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
     ],
     "country": "br",
     "isGeoBlocked": false
@@ -996,7 +1041,22 @@
     "name": "History",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
         "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LibEmLeog5q1Cm",
+    "name": "History 2 Latin America Brazil",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8"
       ]
     },
     "languages": [
@@ -1191,21 +1251,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dlSxOcHpkY3viD",
-    "name": "NickOnline Bob Esponja",
-    "sources": {
-      "streams": [
-        "https://bob.x1co.com.br/hls/stream.m3u8",
-        "https://bob.x1colegal.com/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "kuBm514WWhIzx5",
     "name": "NTV",
     "sources": {
@@ -1238,7 +1283,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/3raS7Td0rD8"
+        "https://www.youtube-nocookie.com/embed/UVaW72S7GgY"
       ]
     },
     "languages": [
@@ -1266,7 +1311,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6LXfVZm9atg"
+        "https://www.youtube-nocookie.com/embed/_hWuPjEUD90"
       ]
     },
     "languages": [
@@ -1365,10 +1410,25 @@
     "name": "Record News",
     "sources": {
       "streams": [
-        "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
+        "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+        "https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/nekSTLKg9Wc"
+        "https://www.youtube-nocookie.com/embed/88SDK4dITFY"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OBDd57YpdSCacm",
+    "name": "RecordTV Sao Paulo",
+    "sources": {
+      "streams": [
+        "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
       ]
     },
     "languages": [
@@ -1551,7 +1611,7 @@
     "name": "Santa Cruz Feira Digital",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/iKkaQJkUv7w"
+        "https://www.youtube-nocookie.com/embed/qXxInHjOdng"
       ]
     },
     "languages": [
@@ -1623,7 +1683,7 @@
     "name": "SBT Rio",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8Xbu1c8kR0U"
+        "https://www.youtube-nocookie.com/embed/GGHAcuaIfKk"
       ]
     },
     "languages": [
@@ -1637,7 +1697,7 @@
     "name": "SBT RS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IYdaFeNej_g"
+        "https://www.youtube-nocookie.com/embed/PNA7cZG9ui4"
       ]
     },
     "languages": [
@@ -1801,6 +1861,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vb5UmL3kI10ppP",
+    "name": "Tooncast Brasil",
+    "sources": {
+      "streams": [
+        "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ULyYWUZcwIJmqd",
     "name": "Tooncast Brazil",
     "sources": {
@@ -1902,11 +1976,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pP6SnedE0hiHpP",
+    "name": "TV Arapuan",
+    "sources": {
+      "streams": [
+        "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "qIar6axvqjptwG",
     "name": "TV Assembleia Minas Gerais",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HR4F1PZ_Azk"
+        "https://www.youtube-nocookie.com/embed/Ud9UsccE_PY"
       ]
     },
     "languages": [
@@ -1920,6 +2008,7 @@
     "name": "TV Brasil",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
         "https://tvbrasil-stream.ebc.com.br/index.m3u8"
       ]
     },
@@ -2017,6 +2106,9 @@
     "nanoid": "eNtixsVkVoQMqL",
     "name": "TV Cancao Nova",
     "sources": {
+      "streams": [
+        "https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/37tiRQro854"
       ]
@@ -2146,6 +2238,7 @@
     "name": "TV Globo Sao Paulo",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
         "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8"
       ]
     },
@@ -2398,7 +2491,7 @@
     "name": "TV Tambaú",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Bz1z9fqq9zA"
+        "https://www.youtube-nocookie.com/embed/cGyR1yC5Hu4"
       ]
     },
     "languages": [
