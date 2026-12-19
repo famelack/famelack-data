@@ -631,20 +631,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DS99eDY5bUGp15",
-    "name": "Crime District",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "4TFbQdQIR6USV5",
     "name": "DBM TV",
     "sources": {
@@ -2154,7 +2140,7 @@
       "streams": [
         "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8",
         "https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8",
-        "https://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8"
+        "https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2357,6 +2343,20 @@
     "sources": {
       "streams": [
         "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vfl8587p5Rbn09",
+    "name": "viaTelePaese",
+    "sources": {
+      "streams": [
+        "https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8"
       ]
     },
     "languages": [

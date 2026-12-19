@@ -43,20 +43,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aM75JGWBPQWWgI",
-    "name": "Canal 11 TuTV",
-    "sources": {
-      "streams": [
-        "https://stream.giostreaming.app/canal11/canal11.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "sv",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "mhF9kMjqHvyiE9",
     "name": "Canal TRV",
     "sources": {
@@ -215,6 +201,7 @@
     "name": "TL+ Santa Ana",
     "sources": {
       "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ]
     },

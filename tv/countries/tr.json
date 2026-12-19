@@ -103,7 +103,7 @@
         "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DwFLd1Mg0eE"
+        "https://www.youtube-nocookie.com/embed/w2UJlPU9DRo"
       ]
     },
     "languages": [
@@ -252,7 +252,7 @@
       "tur"
     ],
     "country": "tr",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "t1RycxudRtQfEw",
@@ -274,7 +274,8 @@
     "sources": {
       "streams": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/HAgaEC2CMyM"
@@ -1457,6 +1458,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "1XTuK8yl6RBDGO",
+    "name": "Line TV",
+    "sources": {
+      "streams": [
+        "https://edge2.taksimbilisim.com/linetv/bant1/playlist.m3u8",
+        "https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "VOTDSHArm72ENB",
     "name": "Luys TV",
     "sources": {
@@ -1604,6 +1620,21 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/eXUdwggJhLU"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rXzETOXt9hjdyU",
+    "name": "NOW",
+    "sources": {
+      "streams": [
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
       ]
     },
     "languages": [
@@ -1955,20 +1986,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "1GHn7hBwkPvtBl",
-    "name": "Sonmez TV",
-    "sources": {
-      "streams": [
-        "https://sonmeztv.ozelip.com.tr:3826/live/sonmeztvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "dnDnH0o46ue2tm",
     "name": "SÖZCÜ Televizyonu",
     "sources": {
@@ -2044,20 +2061,6 @@
     "sources": {
       "streams": [
         "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5GoagSnDbPwxmH",
-    "name": "Tele 1",
-    "sources": {
-      "streams": [
-        "https://tele1-live.ercdn.net/tele1/tele1.m3u8"
       ]
     },
     "languages": [

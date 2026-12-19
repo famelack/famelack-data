@@ -116,6 +116,7 @@
     "name": "ADA TV",
     "sources": {
       "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
         "https://v4.tustreaming.cl/adatvchile/index.m3u8"
       ]
     },
@@ -337,6 +338,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vrn45RY7y1zcD6",
+    "name": "Canal Chilote",
+    "sources": {
+      "streams": [
+        "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GF8ZEeIOAVHYJF",
     "name": "Canal ISB",
     "sources": {
@@ -426,7 +441,7 @@
     "name": "ChileVision",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/v-jHypmbhKQ"
+        "https://www.youtube-nocookie.com/embed/U_DMH55OvXM"
       ]
     },
     "languages": [
@@ -762,6 +777,7 @@
     "name": "EPA! TV",
     "sources": {
       "streams": [
+        "https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8",
         "https://v4.tustreaming.cl/edusauriotv/index.m3u8"
       ]
     },
@@ -1184,7 +1200,7 @@
     "name": "Meganoticias",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dxAtT_2kfz4"
+        "https://www.youtube-nocookie.com/embed/PM6qjmuI79s"
       ]
     },
     "languages": [
@@ -1583,6 +1599,20 @@
     "sources": {
       "streams": [
         "https://v2.tustreaming.cl/fantasiatv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4Ct6exF1rK9BzH",
+    "name": "Radio Frecuencia Uno",
+    "sources": {
+      "streams": [
+        "https://v1.tustreaming.cl/frecuencia1tv/index.m3u8"
       ]
     },
     "languages": [

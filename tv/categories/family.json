@@ -116,20 +116,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "ggcf2Kivh7SJo6",
-    "name": "HBO Family",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "EfMysIwBQHxW6i",
     "name": "HBO Family Latin America",
     "sources": {
@@ -263,6 +249,7 @@
     "name": "TL+ Santa Ana",
     "sources": {
       "streams": [
+        "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
         "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
       ]
     },

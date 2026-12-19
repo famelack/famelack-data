@@ -508,20 +508,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "xsu2W2g5LISeXP",
-    "name": "AXN",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "E69efmXbpavMgE",
     "name": "AXN Latin America Andes",
     "sources": {
@@ -793,20 +779,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EjhhA0QyzMkn1V",
-    "name": "Cinemax",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ks0hiTpGZVcka8",
     "name": "Cinemax Latin America",
     "sources": {
@@ -833,132 +805,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gUswhqxHZdKrP1",
-    "name": "City Eden KinoAction",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/41333/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "n4R8lzuArvLNkC",
-    "name": "City Eden KinoArt",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/38398/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Wc02nSZr6VuoIF",
-    "name": "City Eden KinoAsia",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/34393/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8Ucx5FG7ngDLh5",
-    "name": "City Eden KinoDetektiv",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/41327/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "FQwfx6NTcjE41o",
-    "name": "City Eden KinoDrama",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/45269/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zzxh5uo44jq1FL",
-    "name": "City Eden KinoFantastika",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/45268/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xjnk7dNYRv7edj",
-    "name": "City Eden KinoKlassika",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/34185/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "N0XF0zTYtjf6Vc",
-    "name": "City Eden KinoKomediya",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/41331/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hYJqIp24qMnNqd",
-    "name": "City Eden KinoMistika",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/40783/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -1348,6 +1194,63 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "md1Pio1eL1QRca",
+    "name": "FreeTV Movies Action",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NafLoOvrqTkaf5",
+    "name": "FreeTV Movies Comedy",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pSm7Ut04mUICdP",
+    "name": "FreeTV Movies Drama",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PEsecP5NySnU50",
+    "name": "FreeTV Movies Family",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "yyLnM250L7SPom",
     "name": "FreeTV Movies Feel Good",
     "sources": {
@@ -1358,6 +1261,62 @@
     "languages": [
       "eng",
       "fra",
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tiX6EMot8Vwwfu",
+    "name": "FreeTV Movies Horror",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8h7iQ6KIkj4eQh",
+    "name": "FreeTV Movies Israeli",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Uxet0lcz4ygi6f",
+    "name": "FreeTV Movies Romantic",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dCEs0cHSM7c1ZQ",
+    "name": "FreeTV Movies Thriller",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
       "heb"
     ],
     "country": "il",
@@ -1554,34 +1513,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NdLw1IV6HU5JnG",
-    "name": "HBO",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0sOBSYqOibKRGI",
-    "name": "HBO 2",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jMajOHWjzDHSSI",
     "name": "HBO 2 Latin America",
     "sources": {
@@ -1609,48 +1540,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "VqT6cq65P7qpeT",
-    "name": "HBO Mundi",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iGMBvXCWe5lyNL",
-    "name": "HBO Pop",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "J2Ech4upBVO8N3",
-    "name": "HBO Signature",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "oNYe2BSjQcCnsI",
@@ -2792,6 +2681,7 @@
     "name": "Sony Movies Latin America",
     "sources": {
       "streams": [
+        "https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8",
         "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8"
       ]
     },
@@ -3022,7 +2912,7 @@
     "name": "TokuSHOUTsu: Jackie Chan Movie Marathon",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/buSj4x0vW04"
+        "https://www.youtube-nocookie.com/embed/bfVUsF5-tOE"
       ]
     },
     "languages": [
@@ -3030,6 +2920,21 @@
     ],
     "country": "us",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XIhnTuyqp4T8sg",
+    "name": "Tribeca Channel",
+    "sources": {
+      "streams": [
+        "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8",
+        "https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "q642f1lR53cD10",
@@ -3072,20 +2977,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AA0hxVqugc101s",
-    "name": "Warner Channel Brazil",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
     "isGeoBlocked": false
   },
   {

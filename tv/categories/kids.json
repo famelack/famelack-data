@@ -88,20 +88,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EgspbzPRaIJYXi",
-    "name": "ADO TV",
-    "sources": {
-      "streams": [
-        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "bj",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AeG4E88wj1aN3z",
     "name": "Afarin TV",
     "sources": {
@@ -156,6 +142,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u3e2QnD2aCB4I5",
+    "name": "Arutz HaKochavim",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
     "isGeoBlocked": false
   },
   {
@@ -330,7 +330,8 @@
     "name": "Benin TV Junior",
     "sources": {
       "streams": [
-        "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8"
+        "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
       ]
     },
     "languages": [
@@ -480,6 +481,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "bOhMEpvHNwuNr8",
+    "name": "Caillou",
+    "sources": {
+      "streams": [
+        "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Ejzd7w3qnd3CEH",
     "name": "Camp Spoopy",
     "sources": {
@@ -600,7 +615,7 @@
     "name": "Cartoon Network Latin America Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
+        "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
         "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
         "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8"
       ]
@@ -714,7 +729,7 @@
     "name": "Cartoonito Latin America Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
+        "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
       ]
     },
     "languages": [
@@ -749,6 +764,20 @@
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OrgQw5NnGfhd8H",
+    "name": "Chinola TV",
+    "sources": {
+      "streams": [
+        "https://streamtv.wnetwork.app/chinolatv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -841,7 +870,7 @@
     "name": "Discovery Kids Latin America Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
+        "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1372,6 +1401,20 @@
       "fra"
     ],
     "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EDJsRoJArkwgcL",
+    "name": "Jetix",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/JBun-vkE01Q"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -2147,7 +2190,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UVaW72S7GgY"
+        "https://www.youtube-nocookie.com/embed/PVx4hI5jRtw"
       ]
     },
     "languages": [
@@ -2518,7 +2561,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kxeB3ShVcJw"
+        "https://www.youtube-nocookie.com/embed/hFMNw20wabY"
       ]
     },
     "languages": [
@@ -2532,7 +2575,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/jMrU-Pw6vPQ"
+        "https://www.youtube-nocookie.com/embed/LSgKcybdXt8"
       ]
     },
     "languages": [
@@ -2719,7 +2762,7 @@
     "name": "Tooncast Brazil",
     "sources": {
       "streams": [
-        "https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8"
+        "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2970,20 +3013,6 @@
       "msa"
     ],
     "country": "my",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jVGzMarZT5lAy3",
-    "name": "Urban Kids",
-    "sources": {
-      "streams": [
-        "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
     "isGeoBlocked": false
   },
   {

@@ -1,24 +1,11 @@
 [
   {
-    "nanoid": "EgspbzPRaIJYXi",
-    "name": "ADO TV",
-    "sources": {
-      "streams": [
-        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "bj",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "XPSohPSu5iyVDk",
     "name": "Benin TV Junior",
     "sources": {
       "streams": [
-        "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8"
+        "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+        "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8"
       ]
     },
     "languages": [
@@ -33,6 +20,20 @@
     "sources": {
       "streams": [
         "https://tv.daabaaru.bj/hls/live.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "bj",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4QTLUHu3b93nSr",
+    "name": "Digital Channel",
+    "sources": {
+      "streams": [
+        "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8"
       ]
     },
     "languages": [
