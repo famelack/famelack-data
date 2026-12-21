@@ -42,7 +42,7 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dRgjZbfo8uQDfK",
@@ -227,20 +227,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "fruS79xWb73ha2",
-    "name": "Barney the Dinosaur",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/NAOFLZhYtYg"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "oYDC5ZqjGmEBIk",
     "name": "Botflix Kids",
     "sources": {
@@ -302,22 +288,8 @@
     "name": "Cartoon Network East",
     "sources": {
       "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "S22cKhXbKTFWj2",
-    "name": "Cartoon Network HD East",
-    "sources": {
-      "streams": [
-        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
       ]
     },
     "languages": [
@@ -428,6 +400,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "euoqhEvgqL5O6I",
+    "name": "Cartoonito Latin America Mexico",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "5uaACATXkoGQ0l",
     "name": "CONtv: Yu-Gi-Oh! Duel Monsters (Español)",
     "sources": {
@@ -443,7 +429,7 @@
   },
   {
     "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional HD",
+    "name": "Disney Channel Latin America Panregional",
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
@@ -899,7 +885,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/k9VwHW28Omg"
+        "https://www.youtube-nocookie.com/embed/B3LBJVwmjbs"
       ]
     },
     "languages": [

@@ -534,7 +534,8 @@
     "name": "HGTV Latin America Panregional",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8",
+        "https://streaming.onnethn.com/HGTV/index.m3u8"
       ]
     },
     "languages": [
@@ -908,6 +909,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "1odJjFHjiMpnuj",
+    "name": "TLC Latin America Mexico",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/TLC/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "b3blaDnJSOrN5V",

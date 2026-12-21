@@ -32,7 +32,8 @@
     "name": "Animal Planet Latin America",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
+        "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+        "https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8"
       ]
     },
     "languages": [
@@ -453,6 +454,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "qMJB7pGTyoAXHg",
+    "name": "History",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "LibEmLeog5q1Cm",
     "name": "History 2 Latin America Brazil",
     "sources": {
@@ -599,6 +614,44 @@
     ],
     "country": "iq",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lQWrqWxPSBgWUI",
+    "name": "Love Nature",
+    "sources": {
+      "streams": [
+        "https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8",
+        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+        "https://bamus-klowdtv.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "bul",
+      "ces",
+      "eng",
+      "hun",
+      "rus",
+      "spa",
+      "tur",
+      "zho"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "j56bM55OvfqWlx",
+    "name": "Love Nature 4K",
+    "sources": {
+      "streams": [
+        "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "ron"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "ECyw9lmqQ9xfIM",
@@ -901,20 +954,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "C9r0nQTewOjHW3",
-    "name": "RL PRO TV",
-    "sources": {
-      "streams": [
-        "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "cd",
     "isGeoBlocked": false
   },
   {

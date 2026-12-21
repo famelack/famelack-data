@@ -585,22 +585,8 @@
     "name": "Cartoon Network East",
     "sources": {
       "streams": [
+        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "S22cKhXbKTFWj2",
-    "name": "Cartoon Network HD East",
-    "sources": {
-      "streams": [
-        "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
       ]
     },
     "languages": [
@@ -736,6 +722,20 @@
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "euoqhEvgqL5O6I",
+    "name": "Cartoonito Latin America Mexico",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -895,7 +895,7 @@
   },
   {
     "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional HD",
+    "name": "Disney Channel Latin America Panregional",
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
@@ -1466,7 +1466,7 @@
     "name": "Kids Land: Urdu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aeJdYkUvQ6k"
+        "https://www.youtube-nocookie.com/embed/lHxe1rDy0vs"
       ]
     },
     "languages": [
@@ -1588,20 +1588,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "e5EXvO8ucfhlsQ",
-    "name": "Leo Si Penjaga Alam",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/p1TyHORaAl4"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -2190,7 +2176,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PVx4hI5jRtw"
+        "https://www.youtube-nocookie.com/embed/_uNWDifZ1dg"
       ]
     },
     "languages": [
@@ -2352,20 +2338,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "GzjkBwRPP1x8dy",
-    "name": "Reino Infantil",
-    "sources": {
-      "streams": [
-        "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "mz",
     "isGeoBlocked": false
   },
   {
@@ -2561,7 +2533,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hFMNw20wabY"
+        "https://www.youtube-nocookie.com/embed/gNAw4-Kiegw"
       ]
     },
     "languages": [
@@ -2575,7 +2547,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/LSgKcybdXt8"
+        "https://www.youtube-nocookie.com/embed/OTnapgZiNRg"
       ]
     },
     "languages": [

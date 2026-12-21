@@ -309,6 +309,7 @@
     "name": "Belarus-5",
     "sources": {
       "streams": [
+        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
         "https://streaming.thestream.cyou/live/7001.m3u8"
       ]
     },
@@ -500,8 +501,7 @@
     "name": "Dong Nai TV 2",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=255",
-        "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8"
+        "https://freem3u.xyz/api/live/play.m3u8?vid=255"
       ]
     },
     "languages": [
@@ -1084,21 +1084,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "wry8kPUipkC3Ee",
-    "name": "KTV Sport",
-    "sources": {
-      "streams": [
-        "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara",
-      "eng"
-    ],
-    "country": "kw",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "u6GFOdoySx8qXc",
     "name": "KTV Sport Plus",
     "sources": {
@@ -1419,7 +1404,6 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
-        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -2007,6 +1991,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "YEo5pMJhqTVYEQ",
+    "name": "Talent TV",
+    "sources": {
+      "streams": [
+        "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "rMoRf8GmgTzF1C",
     "name": "TAP Sports",
     "sources": {
@@ -2026,8 +2024,7 @@
     "sources": {
       "streams": [
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8",
-        "https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8"
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2051,6 +2048,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "CogDGXOfoZLTPT",
+    "name": "The Cowboy Channel Canada",
+    "sources": {
+      "streams": [
+        "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "vtSycR8Kbn52EY",
@@ -2087,7 +2098,7 @@
       "streams": [
         "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8",
         "https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8",
-        "https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8"
+        "https://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2137,20 +2148,6 @@
       "spa"
     ],
     "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "46bhWZVm1EdjmB",
-    "name": "TV Cartago Digital",
-    "sources": {
-      "streams": [
-        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
     "isGeoBlocked": false
   },
   {
@@ -2328,7 +2325,7 @@
     "name": "WCW",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/27jKyxEDr1k"
+        "https://www.youtube-nocookie.com/embed/34fM2oQgyd4"
       ]
     },
     "languages": [
@@ -2430,7 +2427,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_p1nuZLOFR8"
+        "https://www.youtube-nocookie.com/embed/8J3GmIHEdAo"
       ]
     },
     "languages": [
