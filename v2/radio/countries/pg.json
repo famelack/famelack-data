@@ -1,0 +1,254 @@
+[
+  {
+    "nanoid": "IuuNNdlmnvCnFo",
+    "name": "FM100 Papua New Guinea",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.fm100.com.pg/;"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5crAVSeME87wsA",
+    "name": "Friends FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/qys48zc1x68uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/qys48zc1x68uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rJwFfC54pO8i9i",
+    "name": "Laif FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams3.vision.org.au/png.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uFUkAXBzu70GrW",
+    "name": "Legend FM 101.1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/4ke2h79kmbpwv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R4t0dAWY2ZLcq7",
+    "name": "Life FM Bougainville",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams3.vision.org.au/bougainville.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "m8tcWzGrl8jbsV",
+    "name": "Life Worship",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams3.vision.org.au/worshipap.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3MaMsdFYrYRwxv",
+    "name": "Nau FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/ae7zr39kmbpwv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "M8Q0vEMZpyM7aN",
+    "name": "NBC National Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://natradio.nbc.com.pg/listen/nbcnationalradio/nbc.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "tpi"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dsqHH0tjtsCmZ8",
+    "name": "Radio Maria Papua New Guinea",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://dreamsiteradiocp2.com/proxy/rmpapua2?mp=/stream"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8HzU0B3ZbNYOhm",
+    "name": "Tribe FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://natradio.nbc.com.pg/listen/tribe_fm/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Un67Ddb3WloXgu",
+    "name": "Voice of Revival Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/nh6npnwi87yvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/nh6npnwi87yvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "tpi"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aWzo4HHPebh2Ws",
+    "name": "Wantok Radio Light",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kinect.com.pg/listen/wrl/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/wrl/radio.mp3",
+              "streamUrl": "https://radio.kinect.com.pg/listen/wrl/radio.mp3",
+              "endpoint": "https://radio.kinect.com.pg/api/nowplaying_static/wrl.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "tpi"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Haelh3MirdX8kn",
+    "name": "Yumi FM 93.1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/n5vb288kmbpwv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tpi"
+    ],
+    "country": "pg",
+    "isGeoBlocked": false
+  }
+]

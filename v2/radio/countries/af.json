@@ -1,0 +1,114 @@
+[
+  {
+    "nanoid": "GSasE2ANTnxBEu",
+    "name": "Ambient Space Meditation Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://immortalharmony.out.airtime.pro:8000/immortalharmony_a",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "12u2jEAEmz9dyj",
+    "name": "Ariana FM 93.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radio.co/sa3345aaa8/listen"
+        }
+      ]
+    },
+    "languages": [
+      "fas",
+      "pus"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0lGwsWkiMgDuya",
+    "name": "Enikass Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/9e880vgncd0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/9e880vgncd0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "pus"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YPW3DFNxwXFFJ3",
+    "name": "Radio Jawanan",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.radio.co/s3a13a855f/listen"
+        }
+      ]
+    },
+    "languages": [
+      "fas"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oCPQWKF2JrrktA",
+    "name": "Radio Srood",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiosrood.com/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fas",
+      "pus"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dft1aoxs5ESU5m",
+    "name": "Salam Watandar",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s10.myradiostream.com/:12238/;"
+        }
+      ]
+    },
+    "languages": [
+      "fas",
+      "pus"
+    ],
+    "country": "af",
+    "isGeoBlocked": false
+  }
+]

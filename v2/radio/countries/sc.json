@@ -1,0 +1,104 @@
+[
+  {
+    "nanoid": "xF2I9gbGxPHjXK",
+    "name": "Inside Seychelles",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radio.co/sb947e1883/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sb947e1883/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u1K6fbqh2sNRHS",
+    "name": "Pure907",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.voscast.com:10815/stream"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xF3tR0qPHfliOz",
+    "name": "Radiosesel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a8.asurahosting.com:8310/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://a8.asurahosting.com:8310/status-json.xsl",
+              "mount": "/radio.mp3",
+              "streamUrl": "https://a8.asurahosting.com:8310/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "crs"
+    ],
+    "country": "sc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lZeyFeQXTrxW5e",
+    "name": "Radyo Sesel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.fabrik.fm/radyo-sesel/echocast/audio/low/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "crs",
+      "eng",
+      "fra"
+    ],
+    "country": "sc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jaDOnpaOtS6RQD",
+    "name": "SBC Paradise FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8"
+        },
+        {
+          "url": "https://streaming.fabrik.fm/paradise-fm/echocast/audio/low/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "srd"
+    ],
+    "country": "sc",
+    "isGeoBlocked": false
+  }
+]

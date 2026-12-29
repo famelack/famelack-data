@@ -1,0 +1,85 @@
+[
+  {
+    "nanoid": "26ew1rLbtl7dIN",
+    "name": "Polynésie La 1ère",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://polynesie.ice.infomaniak.ch/polynesie-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "pf",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zR1JwwGs2dzDHK",
+    "name": "Radio 1 Tahiti",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio1.pf:8443/radio1"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "pf",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ebnkCKAN0LfFO1",
+    "name": "Radio HITI FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n0a.radiojar.com/u0yz7p0mb.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/u0yz7p0mb/now_playing/"
+            }
+          }
+        },
+        {
+          "url": "https://n01.radiojar.com/u0yz7p0mb.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/u0yz7p0mb/now_playing/"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra",
+      "tah"
+    ],
+    "country": "pf",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sUfAp1rITlHuBc",
+    "name": "Tiare FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.tiarefm.pf:8443/tiarefm"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "pf",
+    "isGeoBlocked": false
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "nanoid": "EGd2rm7Nlkc8Pi",
+    "name": "Cherry FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cherry.akiyaresearch.com:444/stream/89"
+        },
+        {
+          "url": "https://cherry.akiyaresearch.com:444/stream/89/;"
+        }
+      ]
+    },
+    "languages": [
+      "mya"
+    ],
+    "country": "mm",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nu7Cc1W4gsgDxx",
+    "name": "DWG Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://server32349.streamplus.de/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mya"
+    ],
+    "country": "mm",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FQdAs9EBtGBwJ3",
+    "name": "Mandalay FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge.mixlr.com/channel/nmtev"
+        }
+      ]
+    },
+    "languages": [
+      "mya"
+    ],
+    "country": "mm",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xEwGMWZEk2Drcn",
+    "name": "Padamyar FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-153.zeno.fm/og9btsnj00tuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/og9btsnj00tuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mya"
+    ],
+    "country": "mm",
+    "isGeoBlocked": false
+  }
+]

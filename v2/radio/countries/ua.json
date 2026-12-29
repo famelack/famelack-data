@@ -1,0 +1,2839 @@
+[
+  {
+    "nanoid": "1rHdtmZCdKlVUc",
+    "name": "109 FM Ukraine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://solid48.streamupsolutions.com/proxy/cfujtbgw/109fm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DwiYuBzB535jC5",
+    "name": "ABN Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.andrew-lviv.net/abn128"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XPJGtNWKIwkoOX",
+    "name": "Blues & Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bluesrock.stream.laut.fm/bluesrock",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/bluesrock/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VLQNCRMXsCvqYg",
+    "name": "Brokenbeats",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.brokenbeats.net/tune",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cMc6GzZfUV3vJS",
+    "name": "Coma FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radio.co/s4360dbc20/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s4360dbc20/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NrMpRlETrQxke6",
+    "name": "DJFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.fex.net/djfm_x",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VEgcJqQ72yDZHi",
+    "name": "Europa Plus Ukraine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s5.radioforge.com:7908/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MuQHW4bz5BFIJN",
+    "name": "FM Галичина (Galychyna)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream320.galychyna.fm/WebSite"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ap08MN2XWymZwq",
+    "name": "Fresh Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.freshrock.net/128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.freshrock.net/320.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.freshrock.net/24.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d65bPtAOlSdVVa",
+    "name": "Kharkiv Surf Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-172.zeno.fm/td4yedynbwzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/td4yedynbwzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "362vN0hIzSeEHS",
+    "name": "Kiss FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.kissfm.ua/KissFM_HD"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CFTKMTuMACOR9W",
+    "name": "Kiss FM 106.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.kissfm.ua/KissFM"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8uUy62BDJXvrRs",
+    "name": "Kiss FM Deep",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.kissfm.ua/KissFM_Deep",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.kissfm.ua/KissFM_Deep_Live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aq5uZPjOX1gJLI",
+    "name": "Kiss FM Digital",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.kissfm.ua/KissFM_Digital",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.kissfm.ua/KissFM_Digital_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QH4W4IERW2L6f4",
+    "name": "Kiss FM Ukrainian",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.kissfm.ua/KissFM_Ukr",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.kissfm.ua/KissFM_Ukr_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tj11Q730NOevFL",
+    "name": "Liqui Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ug59eq099yzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ug59eq099yzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VG7oH7hjmlGsvb",
+    "name": "LogicRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://logicworld.ru/icecast/live.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YtOi7tT3RtFjp7",
+    "name": "Lounge FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/chillout320",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://cast.mediaonline.net.ua/loungefm320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ukoBc04LIQYJC5",
+    "name": "Lounge FM Acoustic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/acoustic320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kcbphyymMb18VF",
+    "name": "Lounge FM Terrace",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/terrace320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4UDVLCSsX9fNEw",
+    "name": "Magic Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.brg.ua/business_main_public_mp3_hq",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8d7DiKrlHbXel1",
+    "name": "Megapolis FM 105.2",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/kryvyi_rih/radio.mp3",
+              "streamUrl": "https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3",
+              "endpoint": "https://cast.megapolis.fm/api/nowplaying/kryvyi_rih"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FLzTaL4PbPWEhk",
+    "name": "MFM Station",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.mfm.ua/online128",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.mfm.ua/status-json.xsl",
+              "mount": "/online128",
+              "streamUrl": "https://radio.mfm.ua/online128"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dZYoDSoKHN3aJx",
+    "name": "NRJ Ukraine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/nrj320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mAfKYCqqravyWX",
+    "name": "Play FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.play-fm.ru:8001/playfm"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3ZqBWjJcKjRj4c",
+    "name": "Power FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.brg.ua/powerfm_main_public_mp3_hq",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FDmYdgeYYdY80k",
+    "name": "Radio Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioplayer.ua/RadioGold",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1ITk6VLFQ59CJw",
+    "name": "Radio Jazz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz"
+        },
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz_Gold",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz_Light",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EMgeNV0XU5EKHY",
+    "name": "Radio Jazz Christmas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz_Christmas_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vcLoTNkDiMXGYB",
+    "name": "Radio Jazz Cover",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz_Cover_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L58tR7aDjcfifE",
+    "name": "Radio Jazz Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiojazz.ua/RadioJazz_Gold",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "136Pee5MYpSNhJ",
+    "name": "Radio KMusic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/z9x8zy7747zuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/z9x8zy7747zuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DFtDaAExRU9vhB",
+    "name": "Radio KMusic Мегахіт",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/jkatjk36u8zvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/jkatjk36u8zvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1Q2t8oH3DrqaR4",
+    "name": "Radio Relax",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiorelax.ua/RadioRelax"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WeZKeSyajovRGD",
+    "name": "Radio Relax Christmas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiorelax.ua/RadioRelax_Christmas_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kUQorGlryEDTaJ",
+    "name": "Radio Relax Instrumental",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiorelax.ua/RadioRelax_Instrumental_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tj3x2Pq7qvopGf",
+    "name": "Radio Relax International",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiorelax.ua/RadioRelax_Int",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PTBLMZ8ChCVOwx",
+    "name": "Radio ROKS",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS"
+        },
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_HD"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WfLW153KFgKxba",
+    "name": "Radio ROKS - Ballads",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_Ballads",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_Ballads_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kfSmYuqdN36G5f",
+    "name": "Radio ROKS - Classic Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_ClassicRock_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NwHpGsXRiwUoJI",
+    "name": "Radio ROKS - Hard'n'Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_HardnHeavy_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VS4BoQrgK5OG47",
+    "name": "Radio ROKS - New Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_NewRock_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BP5dUIgtzKr6gk",
+    "name": "Radio ROKS - Український рок",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_Ukr_HD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8T8XXiTA9IIwQw",
+    "name": "Radio Social",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.social.net.ua/live.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qXKbeaEzgjtTQ4",
+    "name": "Radio Svoboda (Радіо Свобода)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n04.radiojar.com/hcrb063nn3quv"
+        }
+      ]
+    },
+    "languages": [
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Js0NAIIXCxNKNd",
+    "name": "Radio Syaivo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.ntktv.ua/syaivo.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.ntktv.ua/syaivo.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HpwiXboNDNPRGN",
+    "name": "Radio X.ON",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.x-on.com.ua:8443/x-on-aacp-64.aac"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zJIm2czh1nX6WQ",
+    "name": "RadiVo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radivo.thx8te.kh.ua/listen/radivo/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radivo/radio.mp3",
+              "streamUrl": "https://radivo.thx8te.kh.ua/listen/radivo/radio.mp3",
+              "endpoint": "https://radivo.thx8te.kh.ua/api/nowplaying/radivo"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RSTlYibX2MMEbh",
+    "name": "Replay News",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://replaynewsuk.ice.infomaniak.ch/replaynewsuk-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TFo0ZWNUfBIgbF",
+    "name": "RMP MUSIC COM LTD",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rmpmusicradio.online/stream320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a3RV363JGCGrp5",
+    "name": "Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/r6o4xljca6cvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/r6o4xljca6cvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UXnQmoPekiVfkv",
+    "name": "RockRadio UA (РокРадіо UA)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockradioua.online:8433/rock_256",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DKI2LAISvIj66j",
+    "name": "Seven Rays Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://7rays.stream.laut.fm/7rays",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/7rays/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "egT4Z2i1ZGLXeg",
+    "name": "Silhouette Phonk FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/71ntub27u18uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/71ntub27u18uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "klMz648LUyS9qw",
+    "name": "Smart Zeros",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s61.radiolize.com//radio//8000//radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fXrfl3AftGtOls",
+    "name": "STYLE FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://myradio24.org/station",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OVFMIZcBk68cXF",
+    "name": "Sun FM - Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec5.yesstreaming.net:3650/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://ec5.yesstreaming.net:3650/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://ec5.yesstreaming.net:3650/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gzt6j5duenjVsl",
+    "name": "Svoboda.FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/623869/stream/686722",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JfPDM8xXVlg60M",
+    "name": "Trance Is Star Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen7.myradio24.com/tisradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://myradio24.org/tisradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LA3cTyHveSTr8C",
+    "name": "Trans World Radio Ukraine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://iceantstats.eclipse-streaming.co.za/TWR-ukraine.mp3"
+        },
+        {
+          "url": "https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/radio.mp3"
+        },
+        {
+          "url": "https://radio.eclipse-streaming.co.za/listen/transworldradioukraine/TWR-ukraine_96.m4a"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z3NIwvfvBc9y9x",
+    "name": "True Black Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://trueblackmetalradio.com:666/radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://trueblackmetalradio.com:8000/radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C8X1GBzvAcitGL",
+    "name": "URC Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/sdff2fd6a8/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sdff2fd6a8/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MtedMKteGzDZ3y",
+    "name": "Yantarne FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://complex.in.ua/yantarne",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eCU3wRN0HZVsAx",
+    "name": "Авторадіо (Avtoradio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/avtoradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://cast.mediaonline.net.ua/avtoradio320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eCATXBiabFuuta",
+    "name": "Армія FM (Army FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.armyfm.com.ua:8443/ArmyFM"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RYJ6cFiuwuZq25",
+    "name": "Балта FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://podilske.com:8013/online",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9HVGiQyBrHDUnj",
+    "name": "Бліц-FM (Blitz FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.blits-fm.ua/aac32",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.blits-fm.ua/stream64"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y0Ek4ULQBzRGxL",
+    "name": "Буковинська Хвиля (Bukovynska Hvylia)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://100.cv.ua:8443/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "74XNvHooqr4tcv",
+    "name": "Вільне Радіо (Vilne Radio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://complex.in.ua/live"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MXJ3Wa44dAzzlD",
+    "name": "Всемирное Одесское Радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen6.myradio24.com/odesradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l0nocB6v07qG6M",
+    "name": "Громадське радіо (Hromadske Radio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hromadske.radio/radio_https_upstream"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vnPlsYWO2gbN7e",
+    "name": "Гуляй Радіо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioplayer.ua/GuliayRadio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qxj3ds28UHRxIL",
+    "name": "Єдині Новини",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online-news.radioplayer.ua/RadioNews"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a6ZXJACc9TazWH",
+    "name": "Захід FM+ (Zahid FM+)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.zfm.com.ua:8443/zfm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HB75bklufWuTvx",
+    "name": "Інформатор FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://main.inf.fm:8101/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "M1gHxIFsmT74Tn",
+    "name": "Київ FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cdn.vsnw.net:8943/kyiv_fm_128k"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KeBm4hbMl72KfD",
+    "name": "Люкс FM (Lux FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.luxnet.ua/lux",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast.luxnet.ua/luxlviv"
+        },
+        {
+          "url": "https://icecastdc.luxnet.ua/lux_mp3_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WtkNb8UkpSAPsy",
+    "name": "Мелодія FM (Melodia FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.melodiafm.ua/MelodiaFM"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mndCbwC5TMFfPH",
+    "name": "Мелодія FM Disco",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.melodiafm.ua/MelodiaFM_Disco",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.melodiafm.ua/MelodiaFM_Disco_Live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vuo7bAd919RN23",
+    "name": "Мелодія FM International",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.melodiafm.ua/MelodiaFM_Int_Live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "95QPW9dhUEf8St",
+    "name": "Мелодія FM Romantic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.melodiafm.ua/MelodiaFM_Romantic_Live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ek3jOASTxl0wMp",
+    "name": "Наше Радіо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.nasheradio.ua/NasheRadio_HD"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W7rxMYu93OoAQf",
+    "name": "Наше Радіо (Nashe Radio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.nasheradio.ua/NasheRadio"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XGYO1NYxklH29b",
+    "name": "Перше міське радіо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.1tv.od.ua/radio/stream/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2fqleeYeHxcIAk",
+    "name": "Подільське Радіо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://podilske.com:8013/p-radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hhiKtgg4HkzMUh",
+    "name": "Прямий FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/prmfm320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YR94lnJta5Kvey",
+    "name": "Радіо C4",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.c4.com.ua:8443/320"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QtoZT5ZyJWW4Ju",
+    "name": "Радіо MAXIMUM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.luxnet.ua/radio24",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecastdc.luxnet.ua/maximum_mp3_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sduiCNtZb2hBZh",
+    "name": "Радіо Nostalgie",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecastlv.luxnet.ua/nostalgi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2MyHwVd5zRZszq",
+    "name": "Радіо NovaLine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.novaline.net.ua/Novaline_320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qRTwJ1m2PjxPxa",
+    "name": "Радіо Аверс",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.avers.pp.ua/hls_radio/efir.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eiJvfij95qo2wC",
+    "name": "Радіо Байрактар",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiobayraktar.ua/RadioBayraktar_HD"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bslHy6VrOMNHHC",
+    "name": "Радіо БАЙРАКТАР (Radio Bayraktar)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radiobayraktar.ua/RadioBayraktar"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L4f0wRd8wfIo04",
+    "name": "Радіо Богуслав (Radio Bohuslav)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://complex.in.ua/b320"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lTlpiDN4HncVco",
+    "name": "Радіо Ґарта",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockradioua.online:8433/metal_256",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6cRWO9T22AEYRy",
+    "name": "Радіо Голос Надії",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.radio.co/s052c88338/low",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s052c88338/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BzWpWF1U4y0LdA",
+    "name": "Радіо Дзвони",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.dzvony.org.ua/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iRuGtWExCx7Tx5",
+    "name": "Радіо Західний полюс",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.z-polus.info/hq",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.z-polus.info/mobilehq",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.z-polus.info/mobile",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jc4qWotmzHdczR",
+    "name": "Радіо Інді.UA",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioplayer.ua/RadioIndieUA",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gzser0rVj3IPnT",
+    "name": "Радіо Київстар Chill & Lounge",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/chill/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mK2VqpwkgSsof7",
+    "name": "Радіо Київстар Electro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/elektro/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bNfuXxGLTvT0ak",
+    "name": "Радіо Київстар Golden Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/gold/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hg39JoOHP4Pn0U",
+    "name": "Радіо Київстар Happy Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/sport/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Kbufl3GLlI7rZh",
+    "name": "Радіо Київстар Made in Ukraine",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/ukraine/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "v5A9gvCoTSpjkc",
+    "name": "Радіо Київстар Retro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/retromusic/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mMG51MB9qRdJk8",
+    "name": "Радіо Київстар Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/rock/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EN76f8HQ5vpOOQ",
+    "name": "Радіо Київстар Top Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/tophits/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EOVTEem5zzskQ6",
+    "name": "Радіо Київстар Urban",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/rap/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u70tYgVKf1PV2t",
+    "name": "Радіо Київстар World Charts",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kyivstar.ua/stream/worldchart/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2EvfAad3EsRhLc",
+    "name": "Радіо Кривбас",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://onair.kryvbas.fm/RadioKryvbas",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dblOrytZoQGDEr",
+    "name": "Радіо Мегаполіс",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.megapolis.fm/listen/kamyanske/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/kamyanske/radio.mp3",
+              "streamUrl": "https://cast.megapolis.fm/listen/kamyanske/radio.mp3",
+              "endpoint": "https://cast.megapolis.fm/api/nowplaying_static/kamyanske.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P7RHyPIFZVkSpd",
+    "name": "Радіо Ми Україна",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/wau320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1BQhWMLNO8kS6v",
+    "name": "Радіо Місто над Бугом",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.mistonadbugom.com.ua/radiomistonadbugom",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eqxpliZ0cFM7xV",
+    "name": "Радіо Навала",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://myradio24.org/9857"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wfDjZuBLf5Q2mK",
+    "name": "Радіо Накипіло",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostream.nakypilo.ua/full",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NcjHKXvM5ciRN4",
+    "name": "Радіо НВ (Radio NV)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online-radio.nv.ua/radionv.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "rus",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "J6jwJKwfSUAQlX",
+    "name": "Радіо Нове Життя",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.novezhitya.net:8000/nlradio_ua-hi.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gPbC2dIaskIvTu",
+    "name": "Радіо Новий День",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/4rv8rzsdyjttv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/4rv8rzsdyjttv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L7xhpxI5DgBvm4",
+    "name": "Радіо П'ятниця",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.mediaonline.net.ua/radiopyatnica320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fyj0RdAPiE7fkQ",
+    "name": "Радіо Перше",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio1.com.ua/liveradio64"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WfufwHn8228wZR",
+    "name": "Радіо ПТРК",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://service.ptrk.tv:8443/PTRK"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C4fmo2uQhyfYq5",
+    "name": "Радіо РАІ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.rai.ua:9000/rai"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B9MjwWB8VBHUA3",
+    "name": "Радіо Рейд",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a9.asurahosting.com:7390/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iFd2gimhjpoWkD",
+    "name": "Радіо Сільпо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radio.silpo.ua/silpo",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O0bJL0M3DRjfw5",
+    "name": "Радіо Смак",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ipradio.net:8443/radiosmak",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uqm4PdTEYvCsFu",
+    "name": "Радіо ТРЕК (Radio Trek)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.radiotrek.rv.ua:8433/MP3_320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gOn7pENVDPturW",
+    "name": "Радіо Хартія",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a9.asurahosting.com/listen/radio_khartia/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_khartia/radio.mp3",
+              "streamUrl": "https://a9.asurahosting.com/listen/radio_khartia/radio.mp3",
+              "endpoint": "https://a9.asurahosting.com/api/nowplaying/radio_khartia"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X9O2qTzSSP8Or8",
+    "name": "Радіо Шлягер",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.brg.ua/shanson_main_public_mp3_hq",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OP3xChIQIWsiX8",
+    "name": "Світле радіо (Svitle Radio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.svitle.org/hls/svitle/default.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cq4Vz7R9hflMzh",
+    "name": "Світле радіо Еммануїл (Svitle Radio)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.svitle.org/hls/svitle/aac_hifi.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oV85EQX27Ky0Dw",
+    "name": "Севастополь FM (Sevastopol FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://air.volna.top/SFM",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "18Kw742b2eNqz3",
+    "name": "Слобожанське ФМ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://globalic.stream:1810/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nJi33hyrkVIIOT",
+    "name": "Стильне радіо ПЕРЕЦ FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.perec.fm/radio-stilnoe",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.perec.fm/status-json.xsl",
+              "mount": "/radio-stilnoe",
+              "streamUrl": "https://radio.perec.fm/radio-stilnoe"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4U7ffCufBPsLxz",
+    "name": "Сфера-ФМ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio"
+        },
+        {
+          "url": "https://cdn-br2.live-tv.cloud/sferarvFM/320k/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0v4CMJx3O4Ld8Q",
+    "name": "Твоє Радіо",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://complex.in.ua/tvoeRadio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2tMBE2hpOLzR0F",
+    "name": "ТІМ-FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tim-fm.tim.ua/mp3"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NNH2Y2potnU13Z",
+    "name": "Українське радіо - Радіоточка",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.ukr.radio/ur5-mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KWmapzoW6vyP6o",
+    "name": "Хіт FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.hitfm.ua/HitFM_HD"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Pf7Ymw5XZFLAX9",
+    "name": "Хіт FM (Hit FM)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.hitfm.ua/HitFM"
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6LGGue63rOYovh",
+    "name": "Хіт FM Best",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.hitfm.ua/HitFM_Best",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://online.hitfm.ua/HitFM_Best_Live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sGyTSMw3tj6e9O",
+    "name": "Хіт FM Modern Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.hitfm.ua/HitFM_Top",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iaJkYsHvXvvjSn",
+    "name": "Хіт FM Українські хіти",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.hitfm.ua/HitFM_Ukr",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "k4BrNwfdh7Tviz",
+    "name": "Явір FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://complex.in.ua/Yavir",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://complex.in.ua/Yavir320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  }
+]

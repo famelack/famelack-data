@@ -1,0 +1,448 @@
+[
+  {
+    "nanoid": "JsUUEXLzQuNBzw",
+    "name": "Bestcoast FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radio.co/sea5dddd6b/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sea5dddd6b/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nqBvVyI1HDP5Or",
+    "name": "Classic Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cp11.serverse.com/proxy/classic/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uRihRdB0bOnj1d",
+    "name": "Fahada FM Sinhala",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gROh9Ec1J6yccd",
+    "name": "Fahada FM Tamil",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fahada-tv.aktharcrash.workers.dev/fahada-fm.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cpGWGR07Raylf5",
+    "name": "Free FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-49.zeno.fm/1tcs4fbw7rquv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/1tcs4fbw7rquv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zd4GHwLcUdTPb3",
+    "name": "Gold FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.lotustechnologieslk.net:2020/stream/goldfmgarden"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4fCx9ywo2gJBLS",
+    "name": "Golden Maple Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s46.myradiostream.com:11156/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eFPKUWYInRfmwZ",
+    "name": "Hiru FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden"
+        },
+        {
+          "url": "https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kb6gNtjbQmsZdb",
+    "name": "Kothmale FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s11.myradiostream.com:25116/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8AGUh2RmSVgRpY",
+    "name": "Laksara",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9STaYBvaNwUAeX",
+    "name": "Life 87.8",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://srv02.onlineradio.voaplus.com/lite878"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YWOEJOQoTJhmyS",
+    "name": "Lite 87.8",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lite878.com/wp-content/uploads/2020/12/spotifydown.com-Better-Place-From-TROLLS-Band-Together.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "snMPhSFOYoVNyN",
+    "name": "Neth FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cp11.serverse.com/proxy/nethfm/stream"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1IyHpEmvsKd3eq",
+    "name": "Radio Plus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://altair.streamerr.co/stream/8036",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oKvSiKx8D67zE5",
+    "name": "Radio Plus Hitz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://altair.streamerr.co/stream/8054",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Q4QMRw3Uo9lOC4",
+    "name": "Rangiri Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rangiri.radioca.st/stream"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j6kW1RSi2qX9Mm",
+    "name": "Real Radio 97.1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://srv02.onlineradio.voaplus.com/realfm"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ikktOdYS7Y2w0s",
+    "name": "Sitha FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://shaincast.caster.fm:48148/listen.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yhdhWrEg2l5QMT",
+    "name": "Siyatha FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://srv01.onlineradio.voaplus.com/siyathafm"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LRs2glVUso7M2f",
+    "name": "Star FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.starfm.lk:12025/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Me6AL8AdzhPmcU",
+    "name": "Sun FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SX7xtKpDgeRjN2",
+    "name": "Tamil Eelam Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/c6mgmtfg8e9uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/c6mgmtfg8e9uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SqG3ikUfaIFsLg",
+    "name": "Tamil National Service",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-32.zeno.fm/xekhrn4zetzuv"
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zqw4aPUqjED9oT",
+    "name": "Wellon Radio Cafe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://wellonradio.out.airtime.pro/wellonradio_a"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hxbp3gRBsoXZwL",
+    "name": "Y FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mbc.thestreamtech.com:7032/"
+        },
+        {
+          "url": "https://mbc.thestreamtech.com:7032/index.html"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  }
+]

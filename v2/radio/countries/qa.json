@@ -1,0 +1,75 @@
+[
+  {
+    "nanoid": "NFoBg6V7WOsaZQ",
+    "name": "Al Araby Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "qa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QJzD1uEd78Y1q8",
+    "name": "Al Jazeera Arabic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8"
+        },
+        {
+          "url": "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8"
+        },
+        {
+          "url": "https://live-hls-web-aja.getaj.net/AJA/06.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "qa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rP1T51VOQCVt0Q",
+    "name": "Al Jazeera English",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8"
+        },
+        {
+          "url": "https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "qa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F2RiffpCmzqIyl",
+    "name": "Qabayan Radio 94.3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c2.radioboss.fm:8478/live"
+        }
+      ]
+    },
+    "languages": [
+      "tgl"
+    ],
+    "country": "qa",
+    "isGeoBlocked": false
+  }
+]

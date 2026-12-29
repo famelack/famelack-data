@@ -1,0 +1,2418 @@
+[
+  {
+    "nanoid": "XMP88wqVNzoQc0",
+    "name": "4Drive Jazz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.streemlion.com:1150/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.streemlion.com:1150/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://radio.streemlion.com:1150/stream"
+            }
+          }
+        },
+        {
+          "url": "https://radio.streemlion.com:4870/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "icUN3EuOLZr3U0",
+    "name": "91FM Rádio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sp0.redeaudio.com/9878/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IcpA0ILZ0xJBot",
+    "name": "105.4 Cascais",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play.radioregional.pt:8220/stream/2/;;/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7IMkkaSHesdBDz",
+    "name": "Antena 1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena180a.mp3"
+        },
+        {
+          "url": "https://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JnaHEPp4CEnIMO",
+    "name": "Antena 1 Açores",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena1acores80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wuydkn8dVNijHt",
+    "name": "Antena 1 Fado",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena1fado80a.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FJwhcrdwirg4oa",
+    "name": "Antena 1 Lusitânia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/lusitania80a.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aea3v36taaW7RF",
+    "name": "Antena 1 Madeira",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena1madeira80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pVeiCYxbXzsYN7",
+    "name": "Antena 2",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena280a.mp3"
+        },
+        {
+          "url": "https://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hg5DuNQ6YQ8rog",
+    "name": "Antena 2 Jazzin",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena2jazzin80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C6zcqPlORTPZQN",
+    "name": "Antena 2 Ópera",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena2opera80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena2opera80a/chunklist_DVR.m3u8"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pxjEfE1dugyap9",
+    "name": "Antena 3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena380a.mp3"
+        },
+        {
+          "url": "https://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iKIhmAFFz824vi",
+    "name": "Antena 3 Madeira",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/antena3madeira80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8elyTqykHXKLF5",
+    "name": "Batida FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/batidafm.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://batida.fm/nowplaying.xml",
+              "radio": "Batida FM"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "il1AJhrpVeJZWM",
+    "name": "BBN Rádio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WPuUNLBqoUp0c5",
+    "name": "Cascais FM 105.4",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play.radioregional.pt:8220/stream/2/;/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MxQJkGHsoK3t56",
+    "name": "Cidade FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/cidade.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://cidade.fm/nowplaying.xml",
+              "radio": "Cidade"
+            }
+          }
+        },
+        {
+          "url": "https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Bm5LbUt48DnHFs",
+    "name": "Cidade Hip Hop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PCO5ZHfrS5DQvo",
+    "name": "Clube 106.8 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.serv.pt/8020/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QPn2tVpKblcYKR",
+    "name": "Cool FM Albufeira",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a1.asurahosting.com:9360/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jkSnVUuqIiivag",
+    "name": "Correio da Manhã Rádio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xe0QKj5lJjJDeJ",
+    "name": "Futura - Rádio de Autor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.radio.co/s7e7b6c165/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s7e7b6c165/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9wAIOswhYJfGaI",
+    "name": "Golo FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sp0.redeaudio.com/8154/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NQQUWTTV7TkxKB",
+    "name": "Gongas Rádio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a6.asurahosting.com:7930/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://a6.asurahosting.com:7930/status-json.xsl",
+              "mount": "/radio.mp3",
+              "streamUrl": "https://a6.asurahosting.com:7930/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GHkAziDKCMY6Cu",
+    "name": "Jovembsk",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-42.zeno.fm/ppgb4k7vhqztv",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream-54.zeno.fm/ppgb4k7vhqztv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ppgb4k7vhqztv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ivXct5c1ibX9SR",
+    "name": "Jovembsk Mix",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/4nc1mzdp81xuv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UY9sSAhNNTzMpt",
+    "name": "La French Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://www.radioking.com/play/lfr-portugal",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jyLLpHYfXzQ7cg",
+    "name": "Lusophonica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/dxkmh6hv1f8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/dxkmh6hv1f8uv/now_playing/"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hLVATr5wv6xEDf",
+    "name": "M80 60's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m8060.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_60.xml",
+              "radio": "M80 60's"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3H7giXQRsbzWOE",
+    "name": "M80 70's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m8070.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_70.xml",
+              "radio": "M80 70's"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q6n0jYZ6uX2mkh",
+    "name": "M80 80's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m8080.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_80.xml",
+              "radio": "M80 80's"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CVGB4JQ2nEJMTl",
+    "name": "M80 90's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m8090.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_90.xml",
+              "radio": "M80 90's"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l1VF6XA7reZ06S",
+    "name": "M80 Ballads",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80ballads.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_ballads.xml",
+              "radio": "M80 Ballads"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "837xRKZO8OzizH",
+    "name": "M80 Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80dance.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_dance.xml",
+              "radio": "M80 Dance"
+            },
+            "context": {
+              "suppress": [
+                "M80 Dance"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dduCZu025BRKGL",
+    "name": "M80 Indie",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80indie.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_indie.xml",
+              "radio": "M80 Indie"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GWelh2hVE7JgZR",
+    "name": "M80 Pop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80pop.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_pop.xml",
+              "radio": "M80 Pop"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mZPWLpklBxxFGE",
+    "name": "M80 Portugal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80nacional.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_nacional.xml",
+              "radio": "M80 Nacional"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PFSc1Z5q9bihsY",
+    "name": "M80 Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying.xml",
+              "radio": "M80"
+            }
+          }
+        },
+        {
+          "url": "https://stream-hls.bauermedia.pt/m80.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5dn6sQBIFGixtP",
+    "name": "M80 Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80rock.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_rock.xml",
+              "radio": "M80 Rock"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KsNvStptvxnrX4",
+    "name": "M80 Soul",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m80soul.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_soul.xml",
+              "radio": "M80 Soul"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TVqCHiJQjGWA8g",
+    "name": "Manitu Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.streemlion.com:4515/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "STUVJupnDRMDFw",
+    "name": "Mega Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=MEGA_HITS&numberToFetch=3&eventType=track",
+              "mount": "MEGA_HITS"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wFYVTd3qFAjNUC",
+    "name": "MFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.justweb.pt/8074/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uJfh52c0a5ti7Z",
+    "name": "NiTfm",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sp0.redeaudio.com/8028/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4gLXaCNSvhGdwP",
+    "name": "Noite FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor.noite.pt:9002/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4A7RKAWxAdkZSF",
+    "name": "Porão da Nau Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/rwmao7mxxt8vv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/rwmao7mxxt8vv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TvC9IkacQ2bEar",
+    "name": "Radar 97.8 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://proic1.evspt.com/radar_aac"
+        },
+        {
+          "url": "https://proic1.evspt.com/radar_mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oJnSTQGt0MorXd",
+    "name": "Rádio Alto Minho",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2.yesstreaming.net:3705/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3ewhT1P8x5xMJH",
+    "name": "Rádio Amor Portugal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radioamorportugal.com:8443/rap.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yBKaIBy99GqKNX",
+    "name": "Rádio Bíblia SBB",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor30-4.brlogic.com:7398/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rOiPp2gJiw6741",
+    "name": "Rádio Calheta",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://player.radiocalheta.pt/listen/radiocalheta/live"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "91r1bKe09plEXo",
+    "name": "Rádio Campo Maior",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios2.justweb.pt:8064/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JgxKM0ZpxOulDl",
+    "name": "Rádio Cantinho dos Emigrantes",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast.redewt.net:9825/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mBFaCAG0BusNzG",
+    "name": "Radio CapSao",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://str0.creacast.com/capsao_a"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zABIKC6f9fmQSR",
+    "name": "Rádio Clube de Grândola",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://link.radios.pt/rcg"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zZooQZSiGOm9Hq",
+    "name": "Rádio Comercial",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "urxuhEfRlsN8o5",
+    "name": "Rádio Comercial Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/rcdance.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://radiocomercial.pt/nowplaying_rc_dance.xml",
+              "radio": "RC Dance"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3XuqN1iCdANYSY",
+    "name": "Rádio Comercial Kids",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/rckids.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://radiocomercial.pt/nowplaying_rc_kids.xml",
+              "radio": "RC Kids"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Y7DdthGXDTtc0U",
+    "name": "Rádio Comercial Natal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/rcxmas.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://radiocomercial.pt/nowplaying_rc_natal.xml",
+              "radio": "RC Natal"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "boWOt26TC6q0pa",
+    "name": "Rádio Comercial Portugal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/comercial.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://radiocomercial.pt/nowplaying.xml",
+              "radio": "Rádio Comercial"
+            }
+          }
+        },
+        {
+          "url": "https://stream-icy.bauermedia.pt/rctuga.aac"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PBVcvPuOm4TjHG",
+    "name": "Rádio Comercial Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/rcrock.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://radiocomercial.pt/nowplaying_rc_rock.xml",
+              "radio": "RC Rock"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "svMQmbhzlpFhF9",
+    "name": "Rádio Elvas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios2.justweb.pt:8066/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4AtluSW6REZxma",
+    "name": "Rádio Fado de Coimbra",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8048/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wu4nW8FRzjzLQD",
+    "name": "Rádio Festival",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.serv.pt/8012/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dlsoxAe4b3f6SG",
+    "name": "Rádio Foz do Mondego",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8216/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mr2Wbc8GjvRX5V",
+    "name": "Rádio Freguesia de Belém",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s2.radio.co/s0ddea4a53/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s0ddea4a53/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GgO3SgEtp1eAO8",
+    "name": "Rádio Fronteira",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios2.justweb.pt/8074/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eacoYkmD7Fw410",
+    "name": "Rádio Geice",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2.yesstreaming.net:3275/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hSM9n3wAI8Adxf",
+    "name": "Rádio Lafões",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sp0.redeaudio.com/9304/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sOneH1Q7BX443M",
+    "name": "Rádio Linear",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8184/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://nl.digitalrm.pt:8184/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://nl.digitalrm.pt:8184/stream"
+            },
+            "context": {
+              "suppress": [
+                "R�dio Linear - A R�DIO DE VILA DO CONDE"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dKhWhXECydJbaI",
+    "name": "Rádio Lusitânia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rZo82nFwNJm6hE",
+    "name": "Rádio Maiorca FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8182/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xGr7c7cifd63nC",
+    "name": "Radio Metal On: 80s HNH",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_80s_hnh/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_80s_hnh.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1SnkrJYCREhPdf",
+    "name": "Radio Metal On: The Brutal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_brutal/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_the_brutal.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H7i2CQZB7Ofqne",
+    "name": "Radio Metal On: The Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_heavy/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying/radio_metal_on_the_heavy"
+            }
+          }
+        },
+        {
+          "url": "https://radiometalon.com/radio/8000/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cUcEqkl0tdnY0Y",
+    "name": "Radio Metal On: The Thrasher",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_thrasher/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying/radio_metal_on_the_thrasher"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "K2t8hgBzffkuXy",
+    "name": "Radio Metal On: Toxic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_toxic/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_toxic.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0E40wrQDMGVd32",
+    "name": "Rádio Movimento",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcast.net/61025"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PYSWXWVTGFFGka",
+    "name": "Rádio Natal Caria",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-57.zeno.fm/zb5w8yybqxhvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/zb5w8yybqxhvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rD4cUmJjhpCgSp",
+    "name": "Rádio NoAr",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.justweb.pt/8034/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b5HAHEwbuM3UrV",
+    "name": "Rádio Nova Antena",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios2.justweb.pt:8068/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vCuAv5zurcpTvK",
+    "name": "Rádio Observador",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OBSERVADORAAC&numberToFetch=3&eventType=track",
+              "mount": "OBSERVADORAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hmlHtQxMssmgH5",
+    "name": "Radio Orbital",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2.yesstreaming.net:3025/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XVPPh3yP5MLpu0",
+    "name": "Rádio Oxigénio 102.6 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://proic1.evspt.com/oxigenio_aac"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0WvMSj175Xmooc",
+    "name": "Rádio Palmeira 96.1 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.serv.pt/8018/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sggDQz1qzw6pxF",
+    "name": "Rádio Popular de Soure",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8072/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ac7eAKamZxwKzc",
+    "name": "Rádio Portugal Mais",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sv15.hdradios.net:7432/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ywTfKMs13LyIwZ",
+    "name": "Rádio Regional do Centro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8030/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PrmXwsl8NF1DAK",
+    "name": "Rádio Renascença",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RADIO_RENASCENCAAAC&numberToFetch=3&eventType=track",
+              "mount": "RADIO_RENASCENCAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RADIO_RENASCENCA&numberToFetch=3&eventType=track",
+              "mount": "RADIO_RENASCENCA"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RADIO_RENASCENCA&numberToFetch=3&eventType=track",
+              "mount": "RADIO_RENASCENCA"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GC17JXOExicfnL",
+    "name": "Rádio Sol 103.7 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.serv.pt/8010/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PRroHNj93Oqxri",
+    "name": "Rádio Vizela",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://proxy-audio.ptisp.com:8100/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WvhyQbFw7FfriA",
+    "name": "Rádio Voz do Neiva",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sp0.redeaudio.com/8092/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vD2Ove5S2RRI5a",
+    "name": "Rádio XL FM 92.8",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.justweb.pt/8002/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0xoCnUsPb7grE0",
+    "name": "Rádio Zarco 89.6 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.serv.pt/8014/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "buM7090MIAYYEd",
+    "name": "Rádio Zig Zag",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/zigzag80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lignrGZRftGjYP",
+    "name": "RCP-VAR",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sonic.servsonic.com:7003/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://sonic.servsonic.com/8028/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JEgpaVKwVyUdzm",
+    "name": "RDP África",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/rdpafrica80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ra8Mbdd72x73ul",
+    "name": "RDP Internacional",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocast.rtp.pt/rdpint80a.mp3"
+        },
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lsi7EZLNkf86IF",
+    "name": "Record FM Porto",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nl.digitalrm.pt:8028/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://nl.digitalrm.pt:8028/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://nl.digitalrm.pt:8028/stream"
+            },
+            "context": {
+              "suppress": [
+                "RECORD PORTO - A sua r�dio, a sua m�sica!"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S5qNdZ76Ml2xmW",
+    "name": "Replay News",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://replaynewspt.ice.infomaniak.ch/replaynewspt-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZIa9mAJ7qSmZKX",
+    "name": "Rewind 2000's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://2000.streeemer.com/listen/2000s/radio.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/2000s/radio.aac",
+              "streamUrl": "https://2000.streeemer.com/listen/2000s/radio.aac",
+              "endpoint": "https://2000.streeemer.com/api/nowplaying/2000s"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TqW2YbOKjZsQkK",
+    "name": "RFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://22593.live.streamtheworld.com/RFMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RFMAAC&numberToFetch=3&eventType=track",
+              "mount": "RFMAAC"
+            }
+          }
+        },
+        {
+          "url": "https://23603.live.streamtheworld.com/RFMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RFMAAC&numberToFetch=3&eventType=track",
+              "mount": "RFMAAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RFMAAC&numberToFetch=3&eventType=track",
+              "mount": "RFMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JgX0aHkJsqWihW",
+    "name": "RFM Dance It",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ghbtHv8S0JvyzE",
+    "name": "RFM Jazzy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3o7fSQKSqBeFoV",
+    "name": "RFM Latinas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "por",
+      "spa"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B9eJRjA8Qjhn56",
+    "name": "RFM Novas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://22733.live.streamtheworld.com/RFM_FRESCASAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "udeRld8MAPWNMq",
+    "name": "RFM Oceano Pacífico",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac"
+        },
+        {
+          "url": "https://27943.live.streamtheworld.com/RFMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RFMAAC&numberToFetch=3&eventType=track",
+              "mount": "RFMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qw5vxQk8Ex1dex",
+    "name": "RUC - Rádio Universidade de Coimbra",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.ruc.pt/high",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ynA0dC1s1OfvqG",
+    "name": "Smooth FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-hls.bauermedia.pt/smooth.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KUypKpQpcqq1Zd",
+    "name": "Smooth FM Soul",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/smoothsoul.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://smoothfm.pt/nowplaying_smooth_soul.xml",
+              "radio": "Smooth Soul"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ylKX7y2TLoAX0r",
+    "name": "Smooth Jazz Portugal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LYMdOHamVbRAjB",
+    "name": "TSF Rádio Notícias",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://directo.tsf.pt/tsfdirecto.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OQKBlDvLma7s4p",
+    "name": "TSF Rádio Notícias 89.5 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tsfdirecto.tsf.pt/tsfdirecto.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c65PBagMst1c0R",
+    "name": "Wave Vibes",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a6.asurahosting.com/listen/wave_vibes/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/wave_vibes/radio.mp3",
+              "streamUrl": "https://a6.asurahosting.com/listen/wave_vibes/radio.mp3",
+              "endpoint": "https://a6.asurahosting.com/api/nowplaying/wave_vibes"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F3iPdyU8eXi5cM",
+    "name": "Wonder 80's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://80.streeemer.com/listen/80s/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/80s/radio.mp3",
+              "streamUrl": "https://80.streeemer.com/listen/80s/radio.mp3",
+              "endpoint": "https://80.streeemer.com/api/nowplaying/80s"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  }
+]

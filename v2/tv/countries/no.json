@@ -1,0 +1,38 @@
+[
+  {
+    "nanoid": "gype1Rdsg8nVpE",
+    "name": "Canal Motor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://digicom.hls.iptvdc.com/canalmotor/index.m3u8"
+        },
+        {
+          "url": "https://digicom.hls.iptvdc.com/motorstv/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e3NUApkCSGAi5K",
+    "name": "TV Ostfold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamnorge.com:8088/hls/tvo.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  }
+]

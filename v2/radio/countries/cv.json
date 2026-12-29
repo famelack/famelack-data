@@ -1,0 +1,44 @@
+[
+  {
+    "nanoid": "QjLI03zjyX4q1d",
+    "name": "CaboRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/281506/stream/327253",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "cv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5wnR95aJuvanv8",
+    "name": "Radio Ribeira Brava",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ca6s5cwk1wzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ca6s5cwk1wzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "cv",
+    "isGeoBlocked": false
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "nanoid": "ob4chBiKDQ4bc2",
+    "name": "Grandes Clássicos da Música Moçambicana",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/bm29ouxe0hrtv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/bm29ouxe0hrtv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "mz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Yi8FiZe7z5i2UE",
+    "name": "LM Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge.iono.fm/xice/392_medium.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://ukwesta.streaming.broadcast.radio/lmradio"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por"
+    ],
+    "country": "mz",
+    "isGeoBlocked": false
+  }
+]

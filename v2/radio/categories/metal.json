@@ -1,0 +1,5669 @@
+[
+  {
+    "nanoid": "ZtVOmsy3dnqKS6",
+    "name": "0N Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-heavymetal.radionetz.de/0n-heavymetal.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kGOzZLzxzfhbUD",
+    "name": "0N Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-rock.radionetz.de/0n-rock.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://0n-rock.radionetz.de/status-json.xsl",
+              "mount": "/0n-rock.mp3",
+              "streamUrl": "https://0n-rock.radionetz.de/0n-rock.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "txOAy32EmyGkSK",
+    "name": "0nlineradio Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.0nlineradio.com/metal",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a2GP3RmV3zSlZp",
+    "name": "1.FM - High Voltage",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm112.1.fm/highvoltage_mobile_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZqdqHWmfVD5diW",
+    "name": "1A Radio - Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://1a-rock.radionetz.de/1a-rock.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DnIeBVnNmEMRqc",
+    "name": "24-7 Just Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://antares.dribbcast.com/proxy/s8170/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GG0YndlDkFFApC",
+    "name": "88.1 WRFL",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://wrfl.fm:8002/stream/1",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://wrfl.fm:8002/status-json.xsl",
+              "mount": "/stream/1",
+              "streamUrl": "https://wrfl.fm:8002/stream/1"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R0xulvbEPnoXMb",
+    "name": "88.6 Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge64.streamonkey.net/radio886-metal/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ytGuCfmxN1MQPK",
+    "name": "88.6 OnAir",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge07.streamonkey.net/radio886-onair/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radio886.at/streams/radio_88.6/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://edge82.streamonkey.net/radio886-onair/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4hkzhhE6uW0rq9",
+    "name": "100 Greatest Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast1.torontocast.com:4660/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fg0bQhyLB0Xkfb",
+    "name": "100 Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://100rock.stream.laut.fm/100rock",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/100rock/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sXAcD3WGnkpdFh",
+    "name": "100.5 CRUZ FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-sa1.streamon.fm/7256_64k.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://chft.streamon.fm/stream/CHFT-64k.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QtXm1WNdi44EQh",
+    "name": "181.FM 80's HairBand",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-hairband_128k.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UU3r9uwtSJOx0y",
+    "name": "181.FM 80s Hairband",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-hairband_128k.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "diYlAaXTmbQ5IY",
+    "name": "666 Forgotten Castle",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/j9tx7izezf4vv"
+        }
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "haMeuNsz9kA0zH",
+    "name": "1055 Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.1055rock.gr:31056/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VktyUI4SBDWvrx",
+    "name": "Absolut ROCK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge59.live-sm.absolutradio.de/absolut-rock/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GBlKQZeM9ga1n7",
+    "name": "AceRadio: The Hairband Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bigrradio.cdnstream1.com/5119_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "99CSVt6HBIFY4S",
+    "name": "Alive",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://alive.stream.laut.fm/alive",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/alive/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Sah5OZP6VfdK6G",
+    "name": "Altrockmetal-Radiogirls",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://altrockmetal-radiogirls.stream.laut.fm/altrockmetal-radiogirls",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/altrockmetal-radiogirls/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oKum4uYRsOjtTX",
+    "name": "Andrew Haug Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/s6a349b3a2/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s6a349b3a2/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wqvSZhq1RLKF3y",
+    "name": "Antyradio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://an.cdn.eurozet.pl/ant-web.mp3"
+        },
+        {
+          "url": "https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx"
+        },
+        {
+          "url": "https://an02.cdn.eurozet.pl/ant-web.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n9xF9Ujp7SAOrD",
+    "name": "BadRock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play-radio0.jump.bg:7028/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ixcYfvbqtPD79N",
+    "name": "Banana 101.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.amperwave.net/manifest/townsquare-wwbnfmaac-hlsc3.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aSsu6k6yPCQ9mp",
+    "name": "Bandit Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://wr03-ice.stream.khz.se/wr03_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DK0EiesqZXobZA",
+    "name": "Bandit Rock 106.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fm02-ice.stream.khz.se/fm02_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yFnIsvAvMmrm2u",
+    "name": "Bandung Death Metal Syndicate",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/t9wdzppre5zuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/t9wdzppre5zuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ka3an6OC4wJk0R",
+    "name": "BANG! Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bang.stream.laut.fm/bang",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/bang/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Iyz5WYJguHIheg",
+    "name": "BDPST ROCK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bdpstrock.hu/live_320.mp3"
+        },
+        {
+          "url": "https://bdpstrock.hu/live.mp3"
+        },
+        {
+          "url": "https://s2.audiostream.hu/bdpstrock_FLAC"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4XNOedoDUIFB7j",
+    "name": "beatdownx",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://beatdownx.stream.laut.fm/beatdownx",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/beatdownx/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1Uefwxeq3po5cK",
+    "name": "BeGoodRadio - 80s Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bigrradio.cdnstream1.com/5212_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HBs1KnmGt2lTYG",
+    "name": "Best Net Radio - 80s Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bigrradio-edge1.cdnstream.com/5146_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j5olSIP26ndZeA",
+    "name": "Best Of Rock.FM - Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bestofrockfm.stream.vip/metal/mp3-256"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zXgRjIXbceE11c",
+    "name": "Big R Radio - 80s Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bigrradio.cdnstream1.com/5186_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3A8RvbhqmLESsA",
+    "name": "Biker FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen4.myradio24.com/69846",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6DywHcW8Z7feIk",
+    "name": "Black Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://das-edge16-live365-dal02.cdnstream.com/a05584",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a05584",
+              "mount": "a05584"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jI0uTD6UjloQf8",
+    "name": "Bollocks Rock & Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s44.myradiostream.com/6588/;"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sEeW8QnRkmpTMR",
+    "name": "Born 79",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://born79.stream.laut.fm/born79",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/born79/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nPDtKP03anbdih",
+    "name": "BOT Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bot-radio.com/bot128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MkVdHOkWeMcEMI",
+    "name": "BR - The Classic Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/nbq1aq62gd0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/nbq1aq62gd0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qakjL8bFPG45Dj",
+    "name": "Braniteljski radio Nepokoreni grad",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.radio.co/se83499ee0/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/se83499ee0/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DGaj7TKD23uQzP",
+    "name": "BurnFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://burnfm.radionetz.de/burn-fm.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OZ2QifzNakfS2t",
+    "name": "Chaosradio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://chaos-radio.stream.laut.fm/chaos-radio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/chaos-radio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dfxZT4hKdEXhFz",
+    "name": "Christian Rock.Net - Hard Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://shoutcast.christianrock.net/stream/3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://shoutcast.christianrock.net/stream/4",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yro9PytlLdZvLW",
+    "name": "Classic 21 Live",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.rtbf.be/wr-c21-live-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kvtu9VGWkkYwOO",
+    "name": "Classic 21 Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.rtbf.be/c21-metal/aac-128/fl"
+        },
+        {
+          "url": "https://radios.rtbf.be/wr-c21-metal-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T4zVhnL6Sgyv0n",
+    "name": "Código Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.viphosting.cl/8012/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UX3t2hMwVoeFKw",
+    "name": "Core Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://coreradio.ru/radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3lOEmhcXYDkd41",
+    "name": "Crucial Velocity Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-sa2.cdnstream1.com/1369_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A52leFfGmBbvDU",
+    "name": "Crucial Velocity Radio - Blown",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-sa2.cdnstream1.com/1370_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uBI8hS8ZGgvpp4",
+    "name": "Dark Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor32-3.brlogic.com:8130/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EfoIXrnTjO8Mny",
+    "name": "Dark Star Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.radio.co/s21ae5f2ee/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s21ae5f2ee/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KLPhhilQziQDld",
+    "name": "Dead To Self Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://puma.streemlion.com:1580/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://puma.streemlion.com:1580/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://puma.streemlion.com:1580/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d3mLWOduVYSowJ",
+    "name": "delta radio Föhnfrisur",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://deltaradio.streamabc.net/regc-deltahardheavy-aacplus-64-4332345?sABC=6o2s4o61%230%2383629n6n541ns264q4844s04p28q68o0%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1798261601",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-delta.loverad.io/flow.json?station=43&offset=1&count=1",
+              "station": 43
+            }
+          }
+        },
+        {
+          "url": "https://streams.deltaradio.de/delta-foehnfrisur/mp3-192/mediaplayerdeltaradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-delta.loverad.io/flow.json?station=43&offset=1&count=1",
+              "station": 43
+            }
+          }
+        },
+        {
+          "url": "https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6o2s4o69%230%2383629n6n541ns264q4844s04p28q68o0%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1798261609",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-delta.loverad.io/flow.json?station=43&offset=1&count=1",
+              "station": 43
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OyRsleVN3IpTPZ",
+    "name": "Distorsión FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radioemisoras.cl/distorsion.flac"
+        },
+        {
+          "url": "https://tunein.radiomaniacos.cl/distorsion.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radioemisoras.cl/distorsion.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xagLqu889Abf9M",
+    "name": "EklectyWaves",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play.radioking.io/eklectywaves-the-sharing-radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7FgouFATDLmhwP",
+    "name": "El Fin del Silencio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor24-1.brlogic.com:7302/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "E8PV4wgfbw29qN",
+    "name": "Epic Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://securestreams6.autopo.st:2222/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FKN1wblzfQ6JfB",
+    "name": "Exclusively Black Sabbath",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/blacksabbath/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kS4AdUa8eLaAFp",
+    "name": "Exclusively Deep Purple",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/deeppurple/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pcGgTf82Af2S1y",
+    "name": "Exclusively Def Leppard",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/defleppard/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JBEaaAwfBV514c",
+    "name": "Exclusively Iron Maiden",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/ironmaiden/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EOeSpbdSrLjBn1",
+    "name": "Exclusively Metallica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/metallica/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5MiNGHhEfnjewW",
+    "name": "Exclusively Mötley Crüe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/motleycrue/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R3H5q5Sdt6vuYv",
+    "name": "Exclusively Motörhead",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/motorhead/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YZHOd2zJBpX6wx",
+    "name": "Exclusively Scorpions",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er/scorpions/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FNDgV3dhOPRTkz",
+    "name": "Fantasy-Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fantasyradio.stream.laut.fm/fantasyradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/fantasyradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mbA85EOEXEDr22",
+    "name": "Femmetal Classics Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast2.my-control-panel.com/proxy/femmetal/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oYblbDQWUHeaSi",
+    "name": "FIP Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.radiofrance.fr/fipmetal-hifi.aac"
+        },
+        {
+          "url": "https://stream.radiofrance.fr/fipmetal/fipmetal_hifi.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jeX15V2lX8yJUg",
+    "name": "Fire-Base-Sound-Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fbsr.stream.laut.fm/fbsr",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/fbsr/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ECbBRHfGNt5u7o",
+    "name": "Flatlines Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://flatlines.stream.laut.fm/flatlines",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/flatlines/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0I2No9PSRqxLhi",
+    "name": "FluxFM MetalFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/c07531b0-a882-42f2-ae6d-645435c634db/current-track"
+            }
+          }
+        },
+        {
+          "url": "https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/c07531b0-a882-42f2-ae6d-645435c634db/current-track"
+            }
+          }
+        },
+        {
+          "url": "https://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o2s50pr%230%2383629n6n541ns264q4844s04p28q68o0%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1798262990",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/c07531b0-a882-42f2-ae6d-645435c634db/current-track"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7fIcLeVZiBBc8z",
+    "name": "Fortschritt",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fortschritt.stream.laut.fm/fortschritt",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/fortschritt/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rB4tHGj4NpCbFs",
+    "name": "Full Moon Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/kx5syp3vmyduv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/kx5syp3vmyduv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZGgODs9LxM52FS",
+    "name": "Ghost Dog",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ghostdog.stream.laut.fm/ghostdog",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/ghostdog/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BnihhpCiPJDSyC",
+    "name": "GoA World",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a11.asurahosting.com:8350/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HqpSlKtIffmZ8K",
+    "name": "goROCK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.gofm.ro:2020/stream/goROCK",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tdECK2FSJuZetA",
+    "name": "Grande Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-54.zeno.fm/8h3fwqrrm9duv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/8h3fwqrrm9duv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TCpwjwCMmgthu1",
+    "name": "Hard N Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sa46.scastream.com.au/live/2hardnheavy_128.stream/playlist.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NOErS6DrevjsdH",
+    "name": "Hard Rock Heaven",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hydra.cdnstream.com/1521_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Olv8F7HowftdfP",
+    "name": "Hard Rock Nation",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.radio.co/s1f74e2763/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s1f74e2763/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AwigyK54yBtJPP",
+    "name": "Hard Rock Radio 102.7",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.hardrockradio.net/live"
+        }
+      ]
+    },
+    "languages": [
+      "bos"
+    ],
+    "country": "ba",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sKCmuzy1FahdFX",
+    "name": "Hardcoremusik",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hardcoremusik.stream.laut.fm/hardcoremusik",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/hardcoremusik/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NDWhYh24UuitSV",
+    "name": "Heavy1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/119653/stream/159127",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oYD9Ye4Th2vUE7",
+    "name": "Hotmixradio Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.hotmixradio.com/hotmix-metal-en-mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9IgGnC4sSNrnP4",
+    "name": "HuilaGeek Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-50.zeno.fm/8smiwwvtfxxvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/8smiwwvtfxxvv"
+            }
+          }
+        },
+        {
+          "url": "https://stream.zeno.fm/8smiwwvtfxxvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/8smiwwvtfxxvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JNaA8RtoS6RKPt",
+    "name": "idobi Howl",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://idobihowl.idobi.com/",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://idobihowl.idobi.com/;stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wGPu1gtjrKkuUt",
+    "name": "iRock247",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/s493283a7e/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s493283a7e/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Aj2Y0tJcTWttmh",
+    "name": "Japanradio.de",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.japanradio.de/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "jpn"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VLlkKsapHvYLs8",
+    "name": "Just Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/pdkt234k698uv.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/pdkt234k698uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7pnVSYLDonjZIL",
+    "name": "Khasandria",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://khasandria.stream.laut.fm/khasandria",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/khasandria/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rWCyt0JTCx5pK7",
+    "name": "KINK Distortion",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KINK_DISTORTIONAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KINK_DISTORTIONAAC&numberToFetch=3&eventType=track",
+              "mount": "KINK_DISTORTIONAAC"
+            }
+          }
+        },
+        {
+          "url": "https://28503.live.streamtheworld.com/KINK_DISTORTION_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KINK_DISTORTION&numberToFetch=3&eventType=track",
+              "mount": "KINK_DISTORTION"
+            }
+          }
+        },
+        {
+          "url": "https://29033.live.streamtheworld.com/KINK_DISTORTION_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KINK_DISTORTION&numberToFetch=3&eventType=track",
+              "mount": "KINK_DISTORTION"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Io3UBPLmN6xWXn",
+    "name": "KP Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.kingposs.com/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9qTMAz8zoBgMsk",
+    "name": "Labgate Hard Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s2.ssl-stream.com/radio/8210/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TVqCHiJQjGWA8g",
+    "name": "Manitu Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.streemlion.com:4515/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eQotQqaDLwq5Oq",
+    "name": "Manowar Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/Manowar-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ow17WCmNHqjTSx",
+    "name": "Maximus Rock FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maximusrockfm.stream.laut.fm/maximusrockfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/maximusrockfm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FbZ0udoR8JHveQ",
+    "name": "Megadeth Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/megadeth-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dcOKj76jpiHfWC",
+    "name": "Megarock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream3.megarockradio.net:80/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cbwgQI8QKJ08Lu",
+    "name": "Metal Devastation Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c13.radioboss.fm:18099/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3IsHop9HlVmKkv",
+    "name": "Metal Heads",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hts01.brascast.com:9194/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IP2XSgf9p6ihOQ",
+    "name": "Metal Heart Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cz.radio-streamhosting.com:8443/metalheartradio128mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://cz.radio-streamhosting.com:8443/status-json.xsl",
+              "mount": "/metalheartradio128mp3",
+              "streamUrl": "https://cz.radio-streamhosting.com:8443/metalheartradio128mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ces",
+      "eng"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gnr5mIWFMfymqg",
+    "name": "Metal Invasion Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.metal-invasion.fr/radio/8000/stream.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://radio.metal-invasion.fr/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://radio.metal-invasion.fr/radio/8000/stream.mp3"
+            }
+          }
+        },
+        {
+          "url": "https://radio.metal-invasion.fr/radio/8000/stream96",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://radio.metal-invasion.fr/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://radio.metal-invasion.fr/radio/8000/stream96"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9E4ESZrAggO3Pn",
+    "name": "Metal Lab Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-42.zeno.fm/x7e4uu23dm8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/x7e4uu23dm8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "No5NxY6nY3ZeyB",
+    "name": "Metal Only",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://metal-only.sp.radio.fm/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://nordic.streampanel.cloud/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://metalonly.sp.radio.fm/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nd3kBN59UJblmz",
+    "name": "METAL Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiotechnikum.at:80/METALRadio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://stream.radiotechnikum.at:80/status-json.xsl",
+              "mount": "/METALRadio",
+              "streamUrl": "https://stream.radiotechnikum.at:80/METALRadio"
+            }
+          }
+        },
+        {
+          "url": "https://stream.radiotechnikum.at/METALRadio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AeWA16ifI1tCmq",
+    "name": "Metal Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kathy.torontocast.com:2800/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "m6ncXxpqBdr4nT",
+    "name": "Metal Xmas",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://metal-xmas.stream.laut.fm/metal-xmas",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/metal-xmas/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R5lkOlJ3E8eYjl",
+    "name": "Metalearth",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://metalearth.stream.laut.fm/metalearth",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/metalearth/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i1ZgHU1QRgjz5R",
+    "name": "MetalFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.fluxfm.de/metalfm/mp3-128/fluxfm.de_webplayer",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/c07531b0-a882-42f2-ae6d-645435c634db/current-track"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DZw2jQzepYYM1J",
+    "name": "Metallica Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/Metallica-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "plE7XHvd2eGBzY",
+    "name": "MetalMusicRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://metalradio.net/128K.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z6veV02v79F5ne",
+    "name": "Metalománie",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice.abradio.cz/metalomanie128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jsj2JmbVHw1TSK",
+    "name": "Metalourgio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast5.asurahosting.com/proxy/metalour/stream?mp=/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fBjmTnVw4QC3Ge",
+    "name": "MetalRock.FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kathy.torontocast.com:2820/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Uytwrj2Px6Z9PN",
+    "name": "METALSCENA netRADIO",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/263218/stream/308365",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slk"
+    ],
+    "country": "sk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eCyTdB5udmhQ4y",
+    "name": "Metalzone.gr",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://neos.win:48282/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JWVOK6K6DFj0tM",
+    "name": "Mix Rock Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.myradiostream.com:4202/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YQQzQy9hDYyk4Q",
+    "name": "Monsters of Rock USSR",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-51.zeno.fm/6nbz7p2w908uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/6nbz7p2w908uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CuQorxKcCa1HYY",
+    "name": "Mosh Head Black Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/moshhead-blackmetal/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IZQgDZeL069y9q",
+    "name": "Motorbreath",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://motorbreath.stream.laut.fm/motorbreath",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/motorbreath/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hni5piTImAQa7M",
+    "name": "Motorhead Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/motorhead-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xeyYg1QP3PSzLK",
+    "name": "MyDoom666",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mydoom666.radio.fm/md666-128k",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cfkgDB35MWFdme",
+    "name": "Nevermore Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://panel.nevermorenetwork.com/listen/nevermorenetwork.com/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LPYLoPM4CP5L4C",
+    "name": "Newgrounds Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.newgroundsradio.com/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sHS9m8xx8Icy4I",
+    "name": "NIGE!",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-arn.streamguys1.com/au_030/playlist.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q35Vp2cGsAhcFZ",
+    "name": "Northern Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://dc5.serverse.com/proxy/lvzgnvcj/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xQMKceNwEo27PP",
+    "name": "Northern Metal Radio Extreme",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s2.free-shoutcast.com/stream/18092",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OS9wvxp5IWxv9G",
+    "name": "NTS The Pit",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-mixtape-geo.ntslive.net/mixtape34"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yTTIpx19dDFX9I",
+    "name": "Nu Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc9483/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OhLcw28ogo4yTZ",
+    "name": "NuMetal 1.0",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/zg3ps1ckoeiuv"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "por",
+      "spa"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zfEX3aIQpuonL4",
+    "name": "On the Rocks",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://on_the_rocks.stream.laut.fm/on_the_rocks"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hcPWuyZhK4mjOx",
+    "name": "Pain",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/Pain-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rEJt55vXWJju6R",
+    "name": "Pantera Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/Pantera-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F2cRcwswW9k3yg",
+    "name": "Philsrockstation",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://philsrockstation.stream.laut.fm/philsrockstation",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/philsrockstation/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KzmGJHXZv6aoZC",
+    "name": "Pinguin Aardschok",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.pinguinradio.com/Aardschok192.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3qMJzFevqjoRbL",
+    "name": "Power FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s39.myradiostream.com:11590/listen/;.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BT232X0I0zGpMi",
+    "name": "Prog Palace Radio - The Armory",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cheetah.streemlion.com/progpalace64",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hwTQ7V46biMVG5",
+    "name": "Prog Rock and Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://centova.radioservers.biz/proxy/progrock/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ux127ABOWepYCX",
+    "name": "Progman",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://progman.stream.laut.fm/progman",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/progman/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fzd46POMHk2Dqu",
+    "name": "Progressive Music",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://progressivemusic.stream.laut.fm/progressivemusic",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/progressivemusic/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jOvphuM0NWVzts",
+    "name": "R.SA - Rockzirkus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=6o2s4733%230%2383629n6n541ns264q4844s04p28q68o0%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1798260531",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-rsa.loverad.io/flow.json?station=29&offset=1&count=1",
+              "station": 29
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "V0wHKeUcIoHIe9",
+    "name": "RADIO 21 - Celle",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radio21.de/celle/mp3-192/web"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vyLripuVYjDR82",
+    "name": "Radio Accept",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/accept-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i6BSn3RShXwFuP",
+    "name": "Radio Astral 102.9 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.rcs.com.sv/proxy/astral/stream"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5fvvYKgcfNQz7K",
+    "name": "Rádio Beat",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast1.play.cz/beat64.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast2.play.cz/beat128aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast2.play.cz/radiobeat128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ItEeCPAS3vQVUe",
+    "name": "RADIO BOB!",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-live/aac-64/mediaplayer",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=9&offset=1&count=1",
+              "station": 9
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-live/mp3-192/streams.radiobob.de",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=9&offset=1&count=1",
+              "station": 9
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-national/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FS8EUzV7LQphpI",
+    "name": "RADIO BOB! AC/DC Collection",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-acdc/aac-64/mediaplayer",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=72&offset=1&count=1",
+              "station": 72
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-acdc/aac-64/onlineradiobox",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=72&offset=1&count=1",
+              "station": 72
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-acdc/mp3-128/streams.radiobob.de/%20",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=72&offset=1&count=1",
+              "station": 72
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ukaEgTxlDF1x87",
+    "name": "RADIO BOB! Death Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/deathmetal/mp3-128/streams.radiobob.de"
+        },
+        {
+          "url": "https://streams.radiobob.de/deathmetal/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/deathmetal/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "apMjdMXdesYGEa",
+    "name": "RADIO BOB! Harte Saite",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-hartesaite/aac-64/mediaplayer"
+        },
+        {
+          "url": "https://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6o2s5q59%230%2383629n6n541ns264q4844s04p28q68o0%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1798266201"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-hartesaite/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1sbGCRS7F7g6Bu",
+    "name": "RADIO BOB! Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-metal/aac-64/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-metal/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-metal/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OwxDkYqtPUOs06",
+    "name": "RADIO BOB! Metalcore",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/metalcore/aac-64/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/metalcore/mp3-192/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KjUFWm8j77Sl4s",
+    "name": "RADIO BOB! Metallica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/metallica/aac-64/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/metallica/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/metallica/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Yp03axQPhN4dGV",
+    "name": "RADIO BOB! Mittelalter Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/mittelalter/mp3-128/streams.radiobob.de"
+        },
+        {
+          "url": "https://streams.radiobob.de/mittelalter/mp3-192/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/mittelalter/mp3-192/streams.radiobob.de"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5RekR8JYToy7Yg",
+    "name": "RADIO BOB! Motörhead",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/motoerhead/mp3-192/homepage"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G08hTB2SfiQHtJ",
+    "name": "RADIO BOB! Nu Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/numetal/aac-64",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=745&offset=1&count=1",
+              "station": 745
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/numetal/mp3-192",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=745&offset=1&count=1",
+              "station": 745
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/numetal/mp3-192/streams.radiobob.de",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=745&offset=1&count=1",
+              "station": 745
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B8bApXf2Ad4TYl",
+    "name": "RADIO BOB! Power Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/powermetal/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EyWqYPPgcZ9iUv",
+    "name": "RADIO BOB! Rockparty",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/rockparty/aac-64/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/rockparty/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/rockparty/mp3-192/mediaplayer"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cWZ0StHdbNbFlr",
+    "name": "RADIO BOB! Symphonic Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/symphmetal/mp3-192/homepage"
+        },
+        {
+          "url": "https://streams.radiobob.de/symphmetal/mp3-192/mediaplayer"
+        },
+        {
+          "url": "https://streams.radiobob.de/symphmetal/mp3-192/streams.radiobob.de"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3rECmNacP5nMoY",
+    "name": "RADIO BOB! Wacken Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/bob-wacken/aac-64/radiosure"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-wacken/mp3-192/radiode"
+        },
+        {
+          "url": "https://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de"
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "I5XGdX9Pcy3N8f",
+    "name": "Radio Dark Pulse",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiodarkpulse.stream.laut.fm/radiodarkpulse",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/radiodarkpulse/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u8DtV2EGiMjWJQ",
+    "name": "Radio Diabolus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://dunkelhost.com:7800/isdn",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://dunkelhost.com:7800/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6MI2H2yEfPgC6D",
+    "name": "Radio Drachenblut",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-drachenblut.ch:8443/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vFhXH164z3kVVv",
+    "name": "Radio Euro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radioeuro.stream.laut.fm/radioeuro",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/radioeuro/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CfKZZTnXpTJ3Q9",
+    "name": "Rádio Fonlord",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a5.asurahosting.com:6530/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BMpzvxZVDZeuvK",
+    "name": "Radio Galaxy Rock Metal Ballads",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-52.zeno.fm/fe300c1tpuhvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/fe300c1tpuhvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MCWYIWF80myAu3",
+    "name": "Radio Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://manager7.streamradio.fr:1435/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fCh2ddxzitHrId",
+    "name": "Radio Maximum - Heavy 80s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maximum80.hostingradio.ru/max8096.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qb0VmUHFO0193s",
+    "name": "Radio Maximum - Heavy Monday",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://heavymonday.hostingradio.ru/heavymonday96.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s.fmplay.ru/3ce8899d"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AkKISo2gydIHB9",
+    "name": "Radio Maximum - Metallica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://metallica.hostingradio.ru/metallica96.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eivnqNRdqEuWGA",
+    "name": "Radio Maximum - Ozzy Osbourne",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maximum-ozzy.hostingradio.ru/ozzy96.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8jwoRZNvfndlSC",
+    "name": "Radio Maximum - Rammstein",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maximum-rammstein.hostingradio.ru/rammstein96.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zQeIPnhWo4aNw7",
+    "name": "Radio Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio3.pro-fhi.net/live/Radio%20Metal",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xGr7c7cifd63nC",
+    "name": "Radio Metal On: 80s HNH",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_80s_hnh/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_80s_hnh/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_80s_hnh.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1SnkrJYCREhPdf",
+    "name": "Radio Metal On: The Brutal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_brutal/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_brutal/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_the_brutal.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H7i2CQZB7Ofqne",
+    "name": "Radio Metal On: The Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_heavy/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_heavy/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying/radio_metal_on_the_heavy"
+            }
+          }
+        },
+        {
+          "url": "https://radiometalon.com/radio/8000/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cUcEqkl0tdnY0Y",
+    "name": "Radio Metal On: The Thrasher",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_the_thrasher/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_the_thrasher/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying/radio_metal_on_the_thrasher"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "K2t8hgBzffkuXy",
+    "name": "Radio Metal On: Toxic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radio_metal_on_toxic/radio.mp3",
+              "streamUrl": "https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3",
+              "endpoint": "https://radiometalon.com/api/nowplaying_static/radio_metal_on_toxic.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rwVxt0tVNRU91n",
+    "name": "Radio Metalkultur",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-metalkultur.stream.laut.fm/radio-metalkultur",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/radio-metalkultur/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d8vxHM4sqUn34Z",
+    "name": "Radio Regenbogen - Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.regenbogen.de/rr-metal-128-aac"
+        },
+        {
+          "url": "https://streams.regenbogen.de/rr-metal-128-mp3"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3OHf9XEIrvDemo",
+    "name": "Radio Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8"
+        },
+        {
+          "url": "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fin"
+    ],
+    "country": "fi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "h2DGQusIG52naZ",
+    "name": "Radio Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://onlineradiobox.com/json/it/radiorock/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://rrock.fluidstream.eu/radiorock.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n14XbzRl5N2abC",
+    "name": "Radio Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-bauerno.sharp-stream.com/radiorock_no_aac"
+        },
+        {
+          "url": "https://live-bauerno.sharp-stream.com/radiorock_no_mp3"
+        }
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PTBLMZ8ChCVOwx",
+    "name": "Radio ROKS",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.radioroks.ua/RadioROKS"
+        },
+        {
+          "url": "https://online.radioroks.ua/RadioROKS_HD"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "J0FTw6qRcLMWhg",
+    "name": "Radio Silens Clamor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://www.silensclamor.com/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "N1YUHRSG7xOKLS",
+    "name": "Radio StoneFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bayern.streampanel.net:10934/stream"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C6iUOCWVLPgUzJ",
+    "name": "Radio UTN 94.3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://01.solumedia.com.ar:8200/stream"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wB5vthIDjzp7Cs",
+    "name": "Radioactivo 98.5 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-56.zeno.fm/0dede0adz4zuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/0dede0adz4zuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "djNu9BYp632knW",
+    "name": "Radiónica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.rtvc.gov.co/Radio_Radionica/Radionica.stream/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z2rC8SHbJA9G3g",
+    "name": "Radyo ODTÜ Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radyoodtu.com.tr/rock",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EatJQbi6iqwIU1",
+    "name": "RauteMusik 12PUNKS.FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rautemusik-de-hz-fal-stream11.radiohost.de/12punks",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8WWJQd0XAzkaF5",
+    "name": "RauteMusik Shredded",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.rautemusik.fm/shredded/mp3-192/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1IyuRsqqsdjbdt",
+    "name": "RauteMusik Wacken Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rautemusik-de-hz-fal-stream11.radiohost.de/wackenradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "h63J6PP8SQlxUg",
+    "name": "Ritus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ritus.stream.laut.fm/ritus",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/ritus/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "D6jLsv0Iw0BifO",
+    "name": "RMF Hard & Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HzQwYa8kx0Chv0",
+    "name": "Rock 94.5 KHTQ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://18433.live.streamtheworld.com/KHTQFMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KHTQFMAAC&numberToFetch=3&eventType=track",
+              "mount": "KHTQFMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3WA5soTQ5tYIdg",
+    "name": "Rock Angels",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://azuracast.streams.ovh/radio/8030/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tGG1rn31XnwjJX",
+    "name": "ROCK ANTENNE - Hair Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s9-webradio.rockantenne.de/hair-metal/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s7-webradio.rockantenne.de/hair-metal/stream/aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.rockantenne.de/hair-metal/stream/aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CmQdZ0LRdbcUAn",
+    "name": "ROCK ANTENNE - Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3channels.webradio.rockantenne.de/heavy-metal",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s1-webradio.rockantenne.de/heavy-metal",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s5-webradio.rockantenne.de/heavy-metal",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Dz1xyn50UDp7YG",
+    "name": "ROCK ANTENNE - Modern Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rockantenne.de/modern-metal/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kEmAi8L6NNR6Zu",
+    "name": "ROCK ANTENNE Österreich",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3channels.webradio.de/rockantenne-oesterreich",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.rockantenne.at/rockantenne-oesterreich/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s2-webradio.webradio.de/rockantenne-oesterreich",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iflmbq4QGGdxbb",
+    "name": "Rock FM - Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.dar.fm/145322"
+        },
+        {
+          "url": "https://stream.regenbogen2.de/metal/mp3-128",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=90&offset=1&count=1",
+              "station": 90
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1rats6SMoQF03U",
+    "name": "Rock FM 105.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://securestream.us/radio/8050/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ni",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GaRFt2jHyZPtGs",
+    "name": "ROCK FM Classic Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bybsSV4kYeU0xy",
+    "name": "Rock FM Heavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jfm1.hostingradio.ru:14536/metal.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://jfm1.hostingradio.ru:14536/status-json.xsl",
+              "mount": "/metal.mp3",
+              "streamUrl": "https://jfm1.hostingradio.ru:14536/metal.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XKXXZSrw9zCuNE",
+    "name": "ROCK FM Metallica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.regenbogen2.de/metallica/mp3-128",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=86&offset=1&count=1",
+              "station": 86
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7BaS7sb0t54gK9",
+    "name": "Rock Lab Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-23.zeno.fm/n9kkufkbqtzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/n9kkufkbqtzuv"
+            }
+          }
+        },
+        {
+          "url": "https://stream.zeno.fm/n9kkufkbqtzuv.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/n9kkufkbqtzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5cMW4HT97aLIDG",
+    "name": "Rock no Pinheiro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hts02.brascast.com:11442/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MPniZaRkCgzYNT",
+    "name": "Rock Radioo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a10.asurahosting.com:7570/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "m2oyf8wF1rUcB3",
+    "name": "Rock The World - Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://drive.uber.radio/uber/rtwheavymetal/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x2WojaWRPQFcHF",
+    "name": "Rocker Rádió",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockerradio.online/live.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "hu",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EYREXuR2YCIw89",
+    "name": "Rockfeuer",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockfeuer.stream.laut.fm/rockfeuer",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/rockfeuer/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fH3Y2G9y0QphcN",
+    "name": "RockHeavy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockheavy.stream.laut.fm/rockheavy",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/rockheavy/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MtJQ3jS2Pxdpe9",
+    "name": "ROCKLAND.fm",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.1a-webradio.de/rockland/aac-48/radiosure-1a/stream.mp3"
+        },
+        {
+          "url": "https://stream.rockland-digital.de/rockland/mp3-128/radio-browser/stream.mp3"
+        },
+        {
+          "url": "https://stream.rockland-digital.de/rockland/mp3-192"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5E2AuY3MMAslQL",
+    "name": "Rockradio.ro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://online.webcastradio.ro/rock-u.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MkIg8NY4TH4Q7z",
+    "name": "Rockstar Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a5.asurahosting.com:7120/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://a5.asurahosting.com:7120/status-json.xsl",
+              "mount": "/radio.mp3",
+              "streamUrl": "https://a5.asurahosting.com:7120/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j33s70B7WWtU6q",
+    "name": "Rockstation",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio2.stream24.net:8130/live.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fj3bhvcpExgcIV",
+    "name": "Rosenland",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rosenland.stream.laut.fm/rosenland",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/rosenland/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aWsBIg2J5NscIM",
+    "name": "RPR1. Heavy Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rpr1.de/metal/mp3-128/radiobrowser",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=64&offset=1&count=1",
+              "station": 64
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yBXOuEuDgco43E",
+    "name": "RSTLSS",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiosolution.fr/rstlss.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "alY0FWLBGV71Dg",
+    "name": "RustRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.rustradio.co.uk:8443/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gt6ee35jTpEMRf",
+    "name": "Sabaton Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/sabaton-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AT4P0WgGZvK8eo",
+    "name": "Schwarze Szene",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://schwarzeszene.stream.laut.fm/schwarzeszene",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/schwarzeszene/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fRQKNjf29LMhpH",
+    "name": "Shockwave Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor21.brlogic.com:7128/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bTOU0PZ6aSUuoH",
+    "name": "Slipknot",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/SlipKnot-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3LJT0rrC4nyJaV",
+    "name": "SomaFM: Metal Detector",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice4.somafm.com/metal-128-mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://ice6.somafm.com/metal-128-mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://ice4.somafm.com/metal-128-aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "21sy1sxAL5yblF",
+    "name": "Spoon Radio - Hard Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://spoonradiohardrock.ice.infomaniak.ch/spoon-hardrock-hd.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x1BfmlefQ5V7u8",
+    "name": "Stahlradio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stahlradio.spcast.eu/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b3VQfxBlRvAWPg",
+    "name": "Star FM - From Hell",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.starfm.de/fromhell/mp3-192/iradio"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NF8vIY2yKcwFl5",
+    "name": "Star FM - New Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.starfm.de/newmetal/mp3-192/iradio"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0cbaidU1PvkVzy",
+    "name": "Stone Prog",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stone-prog.stream.laut.fm/stone-prog",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/stone-prog/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "krNTV4EOtD1ibC",
+    "name": "Streetfighter",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streetfighter.stream.laut.fm/streetfighter",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/streetfighter/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9EU5uz9KZllppb",
+    "name": "Studio Brussel Bruut",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.vrtcdn.be/stubru_bruut-high.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x56yv6rirdwgp4",
+    "name": "Super FM 104.8",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play.radioregional.pt:8210/stream/2/;/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mIsybCsRe19g5Q",
+    "name": "T and J's Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.tandj-homelab.dev/listen/t_and_js_radio/HQradio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/t_and_js_radio/HQradio.mp3",
+              "streamUrl": "https://radio.tandj-homelab.dev/listen/t_and_js_radio/HQradio.mp3",
+              "endpoint": "https://radio.tandj-homelab.dev/api/nowplaying/t_and_js_radio"
+            }
+          }
+        },
+        {
+          "url": "https://radio.tandj-homelab.dev/hls/t_and_js_radio/live.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vr5DFHiLODGhmZ",
+    "name": "Tangra Mega Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://restreamer.radiotangra.com/Tangra-high"
+        }
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C5geqO1RLmPZXu",
+    "name": "Telecaster",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://telecaster.stream.laut.fm/telecaster",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/telecaster/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lTN1KgNkb8WM2W",
+    "name": "The Generator FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s1.myradiostream.com/:14268/;"
+        },
+        {
+          "url": "https://s1.myradiostream.com/14268/stream/1/"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "nz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wBU4Hj0CKytPIJ",
+    "name": "The Voice Of Doom",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.galaxywebsolutions.com:9046/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://streaming.galaxywebsolutions.com:9046/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://streaming.galaxywebsolutions.com:9046/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n1j54tlWzOICB1",
+    "name": "Thrashking Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://thrashking.stream.laut.fm/thrashking",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/thrashking/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "f6xAaOqqKB8YZC",
+    "name": "Todamax",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://todamax.stream.laut.fm/todamax",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/todamax/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bfmxcNhF0p2NZP",
+    "name": "TotalRock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.citrus3.com:8056/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://s3.citrus3.com:8056/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://s3.citrus3.com:8056/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0nkItYosHzvAid",
+    "name": "Traxx FM Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://traxx019.ice.infomaniak.ch/traxx019-low.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z3NIwvfvBc9y9x",
+    "name": "True Black Metal Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://trueblackmetalradio.com:666/radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://trueblackmetalradio.com:8000/radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tKwaQfs9dlIQCC",
+    "name": "Ultra Dark Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ultradarkradio.stream.laut.fm/ultradarkradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/ultradarkradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gAVoRuIybojSWR",
+    "name": "Unholy Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c15.radioboss.fm:8089/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VK1nrFRL4XTCDR",
+    "name": "Up The Irons",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://uptheirons.stream.laut.fm/up_the_irons",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CfBL3Rt13SkCl1",
+    "name": "Vinylestimes",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/7551/stream/385141",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cLxa6qUSY7n8Hn",
+    "name": "Violent Forces Radio: 80s Thrash",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tuneintoradio1.com:8010/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2Vmesh8OWU3Rvg",
+    "name": "Violent Forces Radio: General Thrash",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tuneintoradio1.com:8000/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qyhwmx1izDLmVk",
+    "name": "Virage Radio Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eAQGYMQxtfyfZv",
+    "name": "Virgin Radio - Rockstar: AC/DC",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icy.unitedradio.it/um1026.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "35MDiP5xJeTY33",
+    "name": "Virgin Radio - Rockstar: Guns N' Roses",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icy.unitedradio.it/um1029.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KucWbIPcSe8SWp",
+    "name": "Virgin Radio Metal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://virginmetal.ice.infomaniak.ch/virgin-radio-metal.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vdmxRszvVsBILL",
+    "name": "Wacken Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://wackenradio-high.rautemusik.fm/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "71ZTqkqKLZTlql",
+    "name": "WebRádio Epigon",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice3.abradio.cz/epigon128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FqfiLJbJIK3Bje",
+    "name": "WSOU 89.5 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://d3byg0ij92yqk6.cloudfront.net/streamWSOU1.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MbM2CvY8Sayywf",
+    "name": "WSOU 89.5 FM Pirate Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://crystalout.surfernetwork.com:8001/WSOU_MP3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ey0Rt2h8uXz9XG",
+    "name": "Коррозия Металла",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pcradio.ru/korrozia_metalla-hi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BebenHzWvCtXPh",
+    "name": "Радио ULTRA",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nashe1.hostingradio.ru/ultra-256",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://nashe1.hostingradio.ru/ultra-128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://nashe1.hostingradio.ru/ultra-192.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vBsv6zorBb72P6",
+    "name": "Радио Гусь",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiogoose.ru:8000/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.radiogoose.ru/listen/radiogoose/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QUnc5IbROhxrL6",
+    "name": "Радио ГУСЬ: Рок",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiogoose.ru/listen/rock/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lTlpiDN4HncVco",
+    "name": "Радіо Ґарта",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rockradioua.online:8433/metal_256",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  }
+]

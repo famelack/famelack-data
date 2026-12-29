@@ -1,0 +1,713 @@
+[
+  {
+    "nanoid": "y1xebru7jddjfR",
+    "name": "Alfa Radio 107.9 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.sb.by/alpha",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GNAcsjmajHVMWC",
+    "name": "Aplus.FM Relax",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s.aplus.fm/aplus_relax_64",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s.aplus.fm/aplus_relax_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PBbfhLD8cXhQwY",
+    "name": "Hype FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hfm.amgradio.ru/HypeFM",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JMLRGA0sxBkNwW",
+    "name": "Love Is Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen1.myradio24.com/3355",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://myradio24.org/3355",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5w6lmN4RgvMdcS",
+    "name": "MFM 105.0",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.105fm.by/radio.105.0mfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.105fm.by/status-json.xsl",
+              "mount": "/radio.105.0mfm",
+              "streamUrl": "https://radio.105fm.by/radio.105.0mfm"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X0f866TQoOV5FQ",
+    "name": "Radio Monte Carlo Lounge",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strw3.openstream.co/344",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A86afpF5RKxWw0",
+    "name": "Radio.Uvaga.by",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://up.uvaga.by:8100/aacp64",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2snXso68FhmWrX",
+    "name": "Wargaming.FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sv.netradio.by/1/128"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S0CLLONLwn4vEA",
+    "name": "Zefir FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/zefirfm"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5Jp53wts5wCb7Q",
+    "name": "Авторадио Минск",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.humorfm.by:8443/avtoradio"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dvtjJcv8sylKyr",
+    "name": "БР Радиус FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/radiusfm_main"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z4GszbMX5bAkEI",
+    "name": "Душевное Радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/dushevnoe",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QsuZ9xZnzsKCoc",
+    "name": "Компас FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.mil.by/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gWxgvwnAJlAAXh",
+    "name": "Легенды FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livefm.legendy.by/legendy",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "bel",
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GYwYKo48h2ypuh",
+    "name": "Лидер FM 94.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.lider-fm.by/liderfm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zfcKiGk7vJcyqE",
+    "name": "Минская волна",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/mvradio"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "U2qUMjOUXOcIBe",
+    "name": "Народное Радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.novoeradio.by:444/live/narodnoeradio_aac128/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kccz3Pe2IhoEst",
+    "name": "Новое радио - Fresh",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.novoeradio.by:444/live/novoeradio_fresh_aac128/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "olSHq63Vy6NuwI",
+    "name": "Новое радио - MegaMix",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.novoeradio.by:444/live/novoeradio_megamix_aac128/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WbnIIdLkD0zbFs",
+    "name": "Новое Радио 98.4 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.novoeradio.by:444/live/novoeradio_aac128/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "bel"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gr8WJKBqZEmxjh",
+    "name": "Открытое Слово",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rt.radioslovo.net:4395/radio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://rt.radioslovo.net:4395/status-json.xsl",
+              "mount": "/radio",
+              "streamUrl": "https://rt.radioslovo.net:4395/radio"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "luX1zkyhW9P9Hs",
+    "name": "Открытое Слово Авто Радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rt.radioslovo.net:4145/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2gT63C7DD7Wsa0",
+    "name": "Открытое Слово Братские встречи",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rt.radioslovo.net:4135/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6HR38k0f3kYBqS",
+    "name": "Открытое Слово Инструментальная музыка",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rt.radioslovo.net:4275/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://rt.radioslovo.net:4275/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://rt.radioslovo.net:4275/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yD8N817DOmfwdK",
+    "name": "Радио Брест",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/trkbrest",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "bel",
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kvehuLKWyGnqpH",
+    "name": "Радио Витебск",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/vtvby",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jSISsCfjXEct60",
+    "name": "Радио Город FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/GorodFM",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bA8pgvJ6JNC9gq",
+    "name": "Радио Минск",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.mk.by:8443/radiominsk",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.mk.by:8443/status-json.xsl",
+              "mount": "/radiominsk",
+              "streamUrl": "https://radio.mk.by:8443/radiominsk"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pEqQw91pYdM6HS",
+    "name": "Радио Могилёв",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/tvrmogilev"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6wb7ZpKTzx53SO",
+    "name": "Радио Победа",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.sb.by/den_pobedy",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wJIg803a6X2ive",
+    "name": "Радио РОКС",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.roks.com:8443/live128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NNQH2xObH5QDz0",
+    "name": "Радыё Свабода",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n07.radiojar.com/zv9u3eapn3quv"
+        }
+      ]
+    },
+    "languages": [
+      "bel"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IhWFTUIUYM6aLu",
+    "name": "Радыё Сталiца",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://media2.datacenter.by/stream/stalica/stream"
+        }
+      ]
+    },
+    "languages": [
+      "bel"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3UROsuyh4zKJkx",
+    "name": "Русское радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rusradio.by:8443/live128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AWtfywR9jsaS7B",
+    "name": "Своё Радио",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.svoyoradio.by:8443/svoyoradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QYdgdQGjd3bbRK",
+    "name": "Супер ФМ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/sfm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e8WllBVxUX2GD3",
+    "name": "Центр FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.datacenter.by/stream"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "by",
+    "isGeoBlocked": false
+  }
+]

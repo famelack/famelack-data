@@ -1,0 +1,100 @@
+[
+  {
+    "nanoid": "QrdTvyOKE5K1Iq",
+    "name": "NIA Radio Lo-Fi",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.nia.nc/radio/8020/lofi-hq-stream.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://radio.nia.nc/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://radio.nia.nc/radio/8020/lofi-hq-stream.aac"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1Sf9cf3bwbH8qI",
+    "name": "NIA Radio Pacifique",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.nia.nc/radio/8000/pacific-hq-stream.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://radio.nia.nc/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://radio.nia.nc/radio/8000/pacific-hq-stream.aac"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2HKD7KKHs2FTi9",
+    "name": "Nouvelle-Calédonie La 1ère",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nouvelle-caledonie.ice.infomaniak.ch/nouvelle-caledonie-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xosSttZIAhCpiB",
+    "name": "NRJ Nouvelle-Calédonie",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://testradio01.ice.infomaniak.ch/testradio01-192.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1NJ77f7T3fEBxR",
+    "name": "Radio Rythme Bleu",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://webradio.lagoon.nc/rrb"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "nc",
+    "isGeoBlocked": false
+  }
+]

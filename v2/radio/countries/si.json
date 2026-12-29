@@ -1,0 +1,757 @@
+[
+  {
+    "nanoid": "n9ycT6OVLnDJEA",
+    "name": "Ars (Radio Slovenija 3)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/ars",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0jzk3HxiaR75mV",
+    "name": "bAm BaM RADIO",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laidbackvib.es:8888/320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EwLMIheRLEmfad",
+    "name": "Best FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/BestFM",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yeZz12x7BvNxB2",
+    "name": "Hitradio Antena Štajerska",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Antena",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YVnQBx3cDC8wPz",
+    "name": "Hitradio Center Gen X",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.nextmedia.si/hls/gex/live.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "25xvkjomUf130G",
+    "name": "Prvi (Radio Slovenija 1)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/ra1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QDH4U7P7TEPOsV",
+    "name": "Radio 1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Radio1",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://live.radio1.si/Radio80"
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NZOL7Eun68rdhn",
+    "name": "Radio 1 Maribor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio1.si/Radio1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HdLWlAkWEmbBiE",
+    "name": "Radio Capodistria",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/capo",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QgdwF9MIuibepc",
+    "name": "Radio Capris XMAS",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.exit.si/XMAS",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Uz3EknPD2g0yOL",
+    "name": "Radio City",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream1.radiocity.si/CityMp3128.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://stream1.radiocity.si/status-json.xsl",
+              "mount": "/CityMp3128.mp3",
+              "streamUrl": "https://stream1.radiocity.si/CityMp3128.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ebRbKmedNsthuw",
+    "name": "Radio Dur",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://zvok.ragla.si/gr",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xdLhzob2bKcINS",
+    "name": "Radio Frajer",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream2.nextmedia.si/hls/frj/128k/frj-128.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B6d8yVWCYHecAb",
+    "name": "Radio Koper",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/rakp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jed0yfTnsFprIZ",
+    "name": "Radio Krka",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Krka",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lC9uayxS1C0bav",
+    "name": "Radio Maribor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/rmb",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yjxFNabaWUsgFT",
+    "name": "Radio MARŠ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://frekvenca.eu:8443/radiomars.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://frekvenca.eu:8443/status-json.xsl",
+              "mount": "/radiomars.mp3",
+              "streamUrl": "https://frekvenca.eu:8443/radiomars.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7EycVvzi77mUgs",
+    "name": "Radio Maxi",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Maxi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vgk9tFtZIc1OGV",
+    "name": "Radio Nula",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm.radionula.com/classics",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kRoA0VIqkKJOKN",
+    "name": "Radio Nula Beatz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm.radionula.com/lounge",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7mWRqPY9JWX3Rg",
+    "name": "Radio Nula Organic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm.radionula.com/channel2",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8DZI2BsLrWHged",
+    "name": "Radio Ognjišče",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/ognjisce.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IG0d9AS7bx8BMM",
+    "name": "Radio Ptuj",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Ptuj",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1XgHI8yKKOdzzD",
+    "name": "Radio Robin",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Robin",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MJaA6Nh1D6cx3U",
+    "name": "Radio Roška",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/q7300aptbwzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/q7300aptbwzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "bos",
+      "hrv",
+      "slv",
+      "srp"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G7MZBgXhGgoRwg",
+    "name": "Radio Salomon",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Salomon",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2MXgqyfXCRH3CC",
+    "name": "Radio SI (Radio Slovenija International)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/rsi",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JTj1dUO89VDmtH",
+    "name": "Radio Štajerski val",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.stajerskival.si:8443/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Lf9Tmy52YvECm2",
+    "name": "Radio Študent",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kruljo.radiostudent.si:8001/hiq"
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "faPRX7JL4lrEKb",
+    "name": "Radio Terminal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://air.radioterminal.si/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q4yw2jX4wamndz",
+    "name": "Radio Timea",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://evcast.mediacp.eu:1480/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qhgQCEIf0UbURv",
+    "name": "Radio Veseljak: Petkova Pumpa",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/VeseljakPumpa",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gq9DhaC5LSPAZw",
+    "name": "Radio Zeleni val",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jurepeterka.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Y7AqJZaebYQG8b",
+    "name": "Radio Žica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.1chi.si/zica",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7WFGgTRR4jyJO6",
+    "name": "Rock Maribor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/RockMB"
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ogPRzWLmxnwcOC",
+    "name": "RTVSLO Muravidéki Magyar Rádió (MMR)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/mmr",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hun",
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NTEt2N2rNLXRVA",
+    "name": "Toti Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio.si/Toti",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "he3ir3FFJsOJab",
+    "name": "Val 202 (Radio Slovenija 2)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.rtvslo.si/val202",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://mp3.rtvslo.si/status-json.xsl",
+              "mount": "/val202",
+              "streamUrl": "https://mp3.rtvslo.si/val202"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slv"
+    ],
+    "country": "si",
+    "isGeoBlocked": false
+  }
+]

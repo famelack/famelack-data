@@ -1,0 +1,2336 @@
+[
+  {
+    "nanoid": "9Mpt2gEnP5uCwF",
+    "name": "0N Gay",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-gay.radionetz.de/0n-gay.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FA2SkcQxLcmjGN",
+    "name": "0nlineradio QUEER",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.0nlineradio.com/queer",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng",
+      "nld"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ThwdfQgXdeMi6A",
+    "name": "1.FM - Circuit Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm112.1.fm/circuitpride_mobile_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ajx9uUgFHCtmx7",
+    "name": "90mil Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://neunzugmilradio.out.airtime.pro/neunzugmilradio_a",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tYHJIM0vVXJZ5G",
+    "name": "113.FM Q Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://113fm-atunwadigital.streamguys1.com/1054"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O0nb1yAIbXMXZP",
+    "name": "889 FM Gay",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/889fmgay",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/889fmgay/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qDLjeEtGHqO2FU",
+    "name": "Air Gay Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://agraudio.fr/listen/agr/radio.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/agr/radio.aac",
+              "streamUrl": "https://agraudio.fr/listen/agr/radio.aac",
+              "endpoint": "https://agraudio.fr/api/nowplaying/agr"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4iqCwcUualdp93",
+    "name": "Alt Q Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/a03365",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a03365",
+              "mount": "a03365"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p5GsfUnKWEaTvS",
+    "name": "AmpliPHy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice42.securenetsystems.net/WERUDB",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S7pcEhroCizaps",
+    "name": "ARGay Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://argay.ddns.net/listen/argay_radio/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/argay_radio/radio.mp3",
+              "streamUrl": "https://argay.ddns.net/listen/argay_radio/radio.mp3",
+              "endpoint": "https://argay.ddns.net/api/nowplaying/argay_radio"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W4sGGUcVBR08mw",
+    "name": "Aycace LGBTI Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ybape2qbmf9uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ybape2qbmf9uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "72URnCCd7ix2W7",
+    "name": "CHANNEL Q",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.amperwave.net/manifest/audacy-knxhd2aac-hlsc.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "KONQbM7xkW6pNQ",
+    "name": "CINZ NET Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.cinz.net/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "jpn",
+      "kor"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "prXE1xyz388UEb",
+    "name": "Circuit Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ya1an6mzmwzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ya1an6mzmwzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1HjI0MlKBq37mQ",
+    "name": "Diversity FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/diversityfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/diversityfm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ieMNTLTbnSuvVg",
+    "name": "E3 Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/4e68dk5g5f8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/4e68dk5g5f8uv/now_playing/"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZZJmeCZgOufUvr",
+    "name": "Esencia Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/qaxnuxap0rquv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/qaxnuxap0rquv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LQBdxMXk3LUiUV",
+    "name": "Feierfreund 100% Gay Party",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.feierfreund.de/gayparty/mp3-128/streams.feierfreund.de/",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-feierfreund.loverad.io/flow.json?station=264&offset=1&count=1",
+              "station": 264
+            }
+          }
+        },
+        {
+          "url": "https://streams.feierfreund.de/gayparty/mp3-192/streams.feierfreund.de/",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-feierfreund.loverad.io/flow.json?station=264&offset=1&count=1",
+              "station": 264
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qC0vv5YgE9cz8r",
+    "name": "Freie Wuffel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://freie-wuffel.stream.laut.fm/freie-wuffel",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/freie-wuffel/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oRBlt4oHQbdWOT",
+    "name": "G One Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.garden/api/ara/content/listen/pahlMAe0/channel.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://www.radioking.com/play/g-one-radio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4cdF5Wl4hlDO2j",
+    "name": "Gay Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://gay-dance.stream.laut.fm/gay-dance",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gay-dance/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sdpvaNxH7xKKyh",
+    "name": "GAY FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icepool.silvacast.com/GAYFM.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IN9kIzeTiE6YGo",
+    "name": "Gay Live",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gay-live",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gay-live/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b1Uyzglx4wukHS",
+    "name": "Gay Live Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gay-live-90s",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gay-live-90s/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ilkk8unPGqlvW7",
+    "name": "Gay Live Schlager",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gay-live-schlager",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gay-live-schlager/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pG7eIXtDoKwuAB",
+    "name": "Gay SA Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://zas1.ndx.co.za:8018/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [],
+    "country": "za",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g4J1iFpmjOnpPe",
+    "name": "Gay Summer",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gaysummer",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gaysummer/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MRRsPR6ITbVQo1",
+    "name": "GayBeats",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gaybeats-fm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gaybeats-fm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hXh00b88iXIqNT",
+    "name": "Gaycelona",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/uwzqdzqh3sguv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/uwzqdzqh3sguv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "slBxo8fKOxgIRE",
+    "name": "GayChat FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gaychatfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gaychatfm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BRyvPbFVeHj3fw",
+    "name": "Gaydio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen-gaydio.sharp-stream.com/gaydionw.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "v0kDc7bIueH9sp",
+    "name": "Gaydio Brighton",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen-gaydio.sharp-stream.com/gaydiosc.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p1SUnvFUibSJRQ",
+    "name": "Gaydio London",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen-gaydio.sharp-stream.com/472_gaydio_london_128_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Dc0xynB8NdO2eu",
+    "name": "GayList",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/fupxfnf2h18uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/fupxfnf2h18uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H9fyuAgb2F74i2",
+    "name": "GAYMAS",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://escucha.calima.fm/cero2",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TdkmnyI2WEbYAH",
+    "name": "GayPHX",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.gayphx.com/listen/gayphx/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/gayphx/radio.mp3",
+              "streamUrl": "https://radio.gayphx.com/listen/gayphx/radio.mp3",
+              "endpoint": "https://radio.gayphx.com/api/nowplaying_static/gayphx.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VUziLjEFE0ARwl",
+    "name": "GearFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://gearfm.stream.laut.fm/gearfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gearfm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TsnYH5MTwTFOZl",
+    "name": "Girls and Gays FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/k0m901mxts8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/k0m901mxts8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "lav"
+    ],
+    "country": "lv",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g4tZTgNCMpKcd1",
+    "name": "GlitterBeam Italia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://quincy.torontocast.com:1740/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://quincy.torontocast.com:1740/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://quincy.torontocast.com:1740/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TyvFw9tvCvVGru",
+    "name": "GlitterBeam Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ukwesta.streaming.broadcast.radio:17810/glitterbeam",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HSPyC3EgwSukaA",
+    "name": "Global Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://media-ice.musicradio.com/Global-M-Pride",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://media-sov.musicradio.com/Global-M-Pride",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://media-ssl.musicradio.com/Global-M-Pride",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KvnIF88RWA7QgF",
+    "name": "Gorgeous Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/306r084b0gpwv"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ok4VTw4ZjPCIEd",
+    "name": "Jasmines Lesbian Lounge",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/0qsmef34echvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/0qsmef34echvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "74sHrBefGAg128",
+    "name": "JCRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jcradio.stream.laut.fm/jcradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/jcradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a8LZtlObImIm0b",
+    "name": "JOY 94.9",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.joy.org.au/proxy/joy949?mp=/live"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HIL8NpZ5WtHCUi",
+    "name": "Juice Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n06-us1.rcs.revma.com/yb1ut1uvz42vv"
+        },
+        {
+          "url": "https://stream.rcs.revma.com/yb1ut1uvz42vv"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wMCORyOcyFv5zg",
+    "name": "KAZA FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kazafm.radioca.st/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "reijdO6nOD2snO",
+    "name": "KGAY 106.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice9.securenetsystems.net/KGAY",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vfF6uBYxF9v6AL",
+    "name": "Kunterbunt FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/kunterbuntfm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/kunterbuntfm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mc8DGYNohbtgqr",
+    "name": "La Diva",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://server8.emitironline.com:18797/stream"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9hA3XcGKKD6gEC",
+    "name": "LesbianFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/lxe5v9rqc2ctv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/lxe5v9rqc2ctv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CWPxbFBLX3Nzs9",
+    "name": "LesbiSpain",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/8awqr2mybg8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/8awqr2mybg8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "a1CSvMmClgXZ6v",
+    "name": "LGBT-Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/lgbtradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/lgbtradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A20QkvJA76rMqp",
+    "name": "LGBTUruguay",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/3rt52541198uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/3rt52541198uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "uy",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j0zVIMluYDF9k3",
+    "name": "M40 Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.m40radio.fr/listen/m40-pride/m40-pride-128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XBrHllIQrPBCNP",
+    "name": "MILK FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/3t00c6w01a0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/3t00c6w01a0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KReGpWyH86SGp7",
+    "name": "Pando Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/zt3dvbqskkhvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/zt3dvbqskkhvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qvK8QMfaSejeZN",
+    "name": "Pidi Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mobile.pidiradio.nl/"
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LX5zmOIjAk9z9o",
+    "name": "Pink Radio Berlin",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiojar.com/f1tu5maaxqruv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/f1tu5maaxqruv/now_playing/"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cFjnOKR9KGxiPK",
+    "name": "PlayDance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/playdance",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/playdance/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZCRAUSfNmLLBq3",
+    "name": "Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sa47.scastream.com.au/live/pride.stream/playlist.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UyR4UEsrVHNqa5",
+    "name": "PRIDE FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/vn72q8cvkg3vv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wqBcZO2yV1p5Ih",
+    "name": "Pride FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/esswylg3exztv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/esswylg3exztv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XcORo02XCN0MSd",
+    "name": "PRIDE Music",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/e8xhdmtnhy8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/e8xhdmtnhy8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C1wYATDKWjpzsx",
+    "name": "Pride Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.radioplay.fi/fi_pride_128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fin"
+    ],
+    "country": "fi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QQYBJY8vBotgU7",
+    "name": "Pride Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc3949/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G53JilRckAkF7q",
+    "name": "Pride Radio Flashback",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc7304/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y1d6AAUHKLQiPP",
+    "name": "Pride Radio FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://richkell.radioca.st/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6jCv7kwnoenuco",
+    "name": "Pride Radio Puerto Rico",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ndbf59zdu0hvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ndbf59zdu0hvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mHd0JBheXoJfV4",
+    "name": "Pride Vibes",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.onic.ie/stream-pride-vibes"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KBJV0UFIL6MTZG",
+    "name": "PRIDE1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.pride1.de/PRIDE1_48k_Stereo.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "w77JWY47pMRo57",
+    "name": "Pride48",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.pride48.live/listen/pride48/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/pride48/radio.mp3",
+              "streamUrl": "https://radio.pride48.live/listen/pride48/radio.mp3",
+              "endpoint": "https://radio.pride48.live/api/nowplaying_static/pride48.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kSi8Q4PVoorlie",
+    "name": "Prideherzen",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/prideherzen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/prideherzen/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x2gIlI0nvZXFR1",
+    "name": "PrideNation Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/a80041",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a80041",
+              "mount": "a80041"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FbKL68gMsPRjXV",
+    "name": "PuppyGamingRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/puppygamingradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/puppygamingradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Qxf4O2RD5Ho12j",
+    "name": "Queer Live",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://queerlive.stream.laut.fm/queerlive",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/queerlive/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fdu8nhRdfvnPeu",
+    "name": "Queer Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/queerradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/queerradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S2OW7HUBqVIjCX",
+    "name": "Queer Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://solid67.streamupsolutions.com/proxy/eyprxrqz?mp=/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hSNsar8wlKD6Fc",
+    "name": "Queerbeet",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/queerbeet",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/queerbeet/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wvYy24nSWsRGgF",
+    "name": "Queercraft Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.queercraft.net/stream/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UnJzIltxraMD9g",
+    "name": "QueerFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/a52607"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1ZTlnTO7IIUXOA",
+    "name": "QueerFunk LAUT!",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/queerfunkh",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/queerfunkh/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FHv1zNXa8I6yjH",
+    "name": "QueerKlagenfurt",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/queerklagenfurt",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/queerklagenfurt/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gItZuMOsGcEemG",
+    "name": "Queerly Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.rjgmedia.co.uk/listen/queerly_radio/queerly_lofi.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/queerly_radio/queerly_lofi.aac",
+              "streamUrl": "https://radio.rjgmedia.co.uk/listen/queerly_radio/queerly_lofi.aac",
+              "endpoint": "https://radio.rjgmedia.co.uk/api/nowplaying/queerly_radio"
+            }
+          }
+        },
+        {
+          "url": "https://radio.rjgmedia.co.uk/listen/queerly_radio/queerly-hifi.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/queerly_radio/queerly-hifi.mp3",
+              "streamUrl": "https://radio.rjgmedia.co.uk/listen/queerly_radio/queerly-hifi.mp3",
+              "endpoint": "https://radio.rjgmedia.co.uk/api/nowplaying/queerly_radio"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "B10zzWuyo68zXs",
+    "name": "Radio Arco Iris TJ",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/4nuk5ea9e18uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/4nuk5ea9e18uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Xmd7WlukKlYaHi",
+    "name": "Radio Gegenpol",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gegenpol",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gegenpol/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XHPyxxluKWZSup",
+    "name": "Rádio LGBT FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/cb98b0thhf9uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/cb98b0thhf9uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "X0w1WXV8LLWpaz",
+    "name": "Rádio LGBT Mix",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.stmsrv.com:8352/;"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qCErYOLWSbccXn",
+    "name": "Rádio Orgulho",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream03.dghost.com.br:8220/stream"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AsWnrK31e4M28B",
+    "name": "Radio Power Strike",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast5.asurahosting.com/proxy/fernand9/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wrwKOjt8khbz9I",
+    "name": "Radio Q",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radioq007.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MaGo2zW0CAf9AL",
+    "name": "Radio Queer",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/sbd9a7d705/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sbd9a7d705/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8NRm0yGLplWyVc",
+    "name": "Radio Queer Uno",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.queer.uno/main.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i8MFBr2wjrEpBq",
+    "name": "Radio Stonewall",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://www.radioking.com/play/radio-stonewall",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pODfliXX0dENiQ",
+    "name": "Radio Total Hitz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/sbw3485zheruv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/sbw3485zheruv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3uDEd8zwU15HqF",
+    "name": "RTR1-Gayworld",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/rtr1-gayworld",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/rtr1-gayworld/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "peXf271KIq4iL2",
+    "name": "Somos LGBTI+ Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/mum8c9u0ng8uv"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A6MITQ54GwciSH",
+    "name": "Sueffisant Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/sueffisant",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/sueffisant/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JaNeFp2R5cxiuC",
+    "name": "sunshine live - Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.sunshine-live.de/pride/mp3-192/stream.sunshine-live.de/",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-sunshinelive.loverad.io/flow.json?station=3&offset=1&count=1",
+              "station": 3
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "av1hAL1nTgbb3Y",
+    "name": "The Current's Pride Stream",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://currentpride.stream.publicradio.org/CurrentPride.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MkztVrTF6gsK9f",
+    "name": "The Riot",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.loudspeaker.org/listen/riot/riot",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/riot/riot",
+              "streamUrl": "https://streams.loudspeaker.org/listen/riot/riot",
+              "endpoint": "https://streams.loudspeaker.org/api/nowplaying/riot"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SfkAO3F5SuEhoS",
+    "name": "Trans Radio UK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/s85ebb74c4/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s85ebb74c4/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9HlkKv3YQj6L6q",
+    "name": "TuneCast - Pride",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/or4dmixrplfvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/or4dmixrplfvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gGRRQSfc8bBpLQ",
+    "name": "United Music - Rainbow",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icy.unitedradio.it/um111.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6P5ytalcihBYqT",
+    "name": "VIP Radio Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://usa11.fastcast4u.com/proxy/vipdance/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cyNy3kLvcljDYy",
+    "name": "Voz Diversa Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/vnbg37gvk2zuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/vnbg37gvk2zuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IxjepUSqfL6AYz",
+    "name": "WKJCE TLGB Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a1.asurahosting.com/listen/wkjce_tlgb_radio_/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/wkjce_tlgb_radio_/radio.mp3",
+              "streamUrl": "https://a1.asurahosting.com/listen/wkjce_tlgb_radio_/radio.mp3",
+              "endpoint": "https://a1.asurahosting.com/api/nowplaying/wkjce_tlgb_radio_"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uCaE1KXujVpcv3",
+    "name": "YourPride!",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/yourpride",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/yourpride/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  }
+]

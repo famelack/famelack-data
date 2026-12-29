@@ -1,0 +1,119 @@
+[
+  {
+    "nanoid": "u3NX39V5BIpUly",
+    "name": "93KHJ 93.1 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice25.securenetsystems.net/KKHJ",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZFQixfwkk2FtKW",
+    "name": "Christmas 365 - Santa's Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://us3.streamingpulse.com/ssl/7038",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pazXyDQR4SXI7g",
+    "name": "FM106.1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc2677/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3",
+            "context": {
+              "suppress": [
+                "text=\"Spot Block End\" amgTrackId=\"9876543\""
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aBTneDKTaqwvnt",
+    "name": "The Beat 104.7 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice25.securenetsystems.net/KKBT",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GYfp0RYMe36wDD",
+    "name": "V103 103.1 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice26.securenetsystems.net/WVUV",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7Lx4vnZ1ifVuRb",
+    "name": "希望之声",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livecast1.soundofhope.org:2087/soh-live"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "as",
+    "isGeoBlocked": false
+  }
+]

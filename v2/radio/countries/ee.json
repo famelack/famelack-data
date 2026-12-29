@@ -1,0 +1,998 @@
+[
+  {
+    "nanoid": "LNCtg5L75GUA4z",
+    "name": "Äripäeva Raadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://liveplay.aripaev.ee/stream.mp3"
+        },
+        {
+          "url": "https://www.aripaev.ee/raadio/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tYBYocapbIXXZ5",
+    "name": "Duo Country",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P3u1QEQEymkvyq",
+    "name": "Duo Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuld.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QwUSjcft0bR3De",
+    "name": "Duo Greatest Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/hitmix.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oM7nDZqE2S5hJX",
+    "name": "Duo Party",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/duodance.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BiaRa8qNiPVSjB",
+    "name": "Duo Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/rokk.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wKKIFs1nn8gof8",
+    "name": "Estonian Party Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maggie.torontocast.com:8110/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://maggie.torontocast.com:8110/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://maggie.torontocast.com:8110/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2egTo3FnGYe7DJ",
+    "name": "Finest Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://shoutcast.finestfm.fi/stream/1/:80/;stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est",
+      "fin"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "brgACYIJILQKtc",
+    "name": "HitMix Estonia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.hitmix.ee:8443/HIT_320",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LSTl6TD6P61teS",
+    "name": "Hits Radio Estonia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://artemis.streamerr.co/listen/hitsradioestonia/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/hitsradioestonia/radio.mp3",
+              "streamUrl": "https://artemis.streamerr.co/listen/hitsradioestonia/radio.mp3",
+              "endpoint": "https://artemis.streamerr.co/api/nowplaying_static/hitsradioestonia.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tnNBlTdTKreVue",
+    "name": "Hits Show Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/7sreyeyustkuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/7sreyeyustkuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jj1xXIBtlNVKUO",
+    "name": "IDA Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://broadcast.idaidaida.net:8000/stream"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pgJFT5uLm4dw3d",
+    "name": "Kiss FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.skymedia.ee/live/KISS",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pVYxdj3ByWtvPP",
+    "name": "KlaRa Jazz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/klarajazz.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lSx2Mzb6a5xVDS",
+    "name": "KlaRa Klassika",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/klaraklassika.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "knxiGtF9tO2WLJ",
+    "name": "KlaRa Nostalgia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/klaranostalgia.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zKEDkXzy8kR9vc",
+    "name": "Klassikaraadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/klassikaraadio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9yNJzLN1vWLUft",
+    "name": "Legendaarne Raadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.skymedia.ee/live/Legendaarne",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "utg2a6C1xhdEAL",
+    "name": "MyHits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dQDSakdQqecGiH",
+    "name": "Power Hit Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice.leviracloud.eu/phr96-aac"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4ZuWax682KriD7",
+    "name": "R2 Altpop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2alternatiiv.opus"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Sla5XGWJzViS2v",
+    "name": "R2 Chill",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2chill.opus"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lk6Knq9SlIsYAu",
+    "name": "R2 Eesti",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2eestikorge.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1NfjUmiRivwv2A",
+    "name": "R2 Pop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2pop.opus"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bNwJHxrarDwv9v",
+    "name": "R2 Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2rock.opus"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Yw54ujkoMbA7N8",
+    "name": "R2p",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/r2p.opus"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ddh8NNpVheutXr",
+    "name": "Raadio 2",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/raadio2.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast.err.ee/raadio2korge.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iLzEjN5wrP9NC2",
+    "name": "Raadio 4",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/raadio4.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est",
+      "rus"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xVJ0iKIPS32M2H",
+    "name": "Raadio Elmar",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmar.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6Zv1dZeGPcwZke",
+    "name": "Raadio Kadi",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge06.cdn.bitflip.ee:8888/kadi"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "s8US1KTq9YcQxv",
+    "name": "Raadio Kidzone",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kidzone.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0dEbhiPbRt4u85",
+    "name": "Raadio Kuku",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_high.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BMBAo8wca8ycEz",
+    "name": "Raadio Tallinn",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/raadiotallinn.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AobFewmDDqjgjw",
+    "name": "Radio Azathoth Revival",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast4.asurahosting.com/proxy/aadu/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "luJxJmMPa8IE40",
+    "name": "Radio Europe Network",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.teekonda.media/europeradio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "K5HupnuPnptWba",
+    "name": "Radio HappyU",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.streemlion.com:2525/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.streemlion.com:2525/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://radio.streemlion.com:2525/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PkWQM77NQjvENH",
+    "name": "Radio Nostalgia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c16.radioboss.fm:8327/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cwNtljXt0smGCn",
+    "name": "Relax Cafe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.relaxfm.ee/cafe",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lOhmVbe4LZs40S",
+    "name": "Relax FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.relaxfm.ee/relax",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FLvYvNIgO2t0fx",
+    "name": "Relax International",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.relaxfm.ee/international",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8XyrSjyGBQNyYp",
+    "name": "Retro FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.skymedia.ee/live/RETRO_AAC",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OoBYQeOhsxFDgW",
+    "name": "Ring FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cdn.treraadio.ee/ringfm"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KRBmaznSxNDKPd",
+    "name": "Ruut FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a1.asurahosting.com/listen/ruut_fm/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/ruut_fm/radio.mp3",
+              "streamUrl": "https://a1.asurahosting.com/listen/ruut_fm/radio.mp3",
+              "endpoint": "https://a1.asurahosting.com/api/nowplaying_static/ruut_fm.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e0Fr6xGbgQJk3B",
+    "name": "Sky Plus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://skymedia-live.bitflip.ee/SKYPLUS",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.skymedia.ee/live/SKYPLUS",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ThxGIo5EOwkZvR",
+    "name": "Sky Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.skymedia.ee/live/SKY",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pjog1m4ai2yw3c",
+    "name": "Sooviraadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://media.uunox.net:8888/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hISwPTB6rsOPCm",
+    "name": "Star FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice.leviracloud.eu/star96-aac"
+        },
+        {
+          "url": "https://ice.leviracloud.eu/star320-mp3"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JNFAvywAaAjS6f",
+    "name": "Star FM Eesti",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice.leviracloud.eu/starFMEesti96-aac"
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pbUFvPX46XU0LX",
+    "name": "Tre Raadio Põhja-Eesti",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cdn.treraadio.ee/pohja-tre",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kIccpDNKEGqRvE",
+    "name": "Vikerraadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.err.ee/vikerraadio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast.err.ee/vikerraadiokorge.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3akTV8hxHKyU32",
+    "name": "Võmba FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c4.radioboss.fm:18123/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "est",
+      "fin"
+    ],
+    "country": "ee",
+    "isGeoBlocked": false
+  }
+]

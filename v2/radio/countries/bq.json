@@ -1,0 +1,88 @@
+[
+  {
+    "nanoid": "VvQAs8qLfFtI8y",
+    "name": "Alpha 93.1 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kadushi.westream.cloud:8100/xstream"
+        }
+      ]
+    },
+    "languages": [
+      "pap",
+      "spa"
+    ],
+    "country": "bq",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jeIo4emckiebjd",
+    "name": "Mega Hit FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://megahitfm.krioyohosting.com:1012/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://megahitfm.krioyohosting.com:1012/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://megahitfm.krioyohosting.com:1012/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "nld"
+    ],
+    "country": "bq",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9vVwOv1HV23Gq4",
+    "name": "Radio Karpata",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-174.zeno.fm/fpc440mz3tzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/fpc440mz3tzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld",
+      "pap"
+    ],
+    "country": "bq",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4IZ8rAQ25UaMiD",
+    "name": "Tropical Spice Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://auds1.intacs.com/tropicalspiceradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "bq",
+    "isGeoBlocked": false
+  }
+]

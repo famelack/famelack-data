@@ -1,0 +1,138 @@
+[
+  {
+    "nanoid": "N5LGbLBjKlS0b5",
+    "name": "Amaryllis E-Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.radio.co/s40c05d6b1/low",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s40c05d6b1/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sdXwb4YClDUTS9",
+    "name": "Groove100 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/0r0xa792kwzuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/0r0xa792kwzuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bfcZol1LjFvSjv",
+    "name": "Mdubs Entertainment Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ogxfqt7gumguv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ogxfqt7gumguv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AnWscCfhy1CEd9",
+    "name": "Power Global Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a10.asurahosting.com:7270/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G4hfoMpF9ZUdoB",
+    "name": "Times Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice31.securenetsystems.net/TIMESFM"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xqQ2iJ2hHa2Nz3",
+    "name": "Timveni Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://play.streamafrica.net/timveni"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "znL0vF4uu5EJGg",
+    "name": "Zodiak Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice31.securenetsystems.net/0079"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "mw",
+    "isGeoBlocked": false
+  }
+]

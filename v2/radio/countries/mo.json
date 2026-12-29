@@ -1,0 +1,99 @@
+[
+  {
+    "nanoid": "ye9rKg589PKAZJ",
+    "name": "CityFM Macau",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lhttp.qtfm.cn/live/20500153/64k.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "por",
+      "zho"
+    ],
+    "country": "mo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "srIU2b3qYA6cYu",
+    "name": "CNR 7 Greater Bay Area Voice",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://satellitepull.cnr.cn/live/wxhxzs/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "mo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nuoOGvqgTXTIDX",
+    "name": "Lotus FM Macau",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lhttp.qtfm.cn/live/20533/64k.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "zho"
+    ],
+    "country": "mo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0oqivz2nVgJ6fS",
+    "name": "Lotus Macau Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lhttp.qtfm.cn/live/20133/64k.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "zho"
+    ],
+    "country": "mo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BHsAbnQM7LxWSI",
+    "name": "Smooth FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/smooth.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://smoothfm.pt/nowplaying.xml",
+              "radio": "Smooth FM"
+            },
+            "context": {
+              "suppress": [
+                "SmoothFM ... and all that jazz!"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por",
+      "zho"
+    ],
+    "country": "mo",
+    "isGeoBlocked": false
+  }
+]

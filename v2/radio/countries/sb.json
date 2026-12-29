@@ -1,0 +1,63 @@
+[
+  {
+    "nanoid": "J6M0vFcOO8gd8A",
+    "name": "Hope FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a.tunzilla.com/http://s1.voscast.com:9978/live"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "pis"
+    ],
+    "country": "sb",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TH2VOmhw7C6SaU",
+    "name": "Hosana",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/vn1n7kb00ehvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/vn1n7kb00ehvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "pis"
+    ],
+    "country": "sb",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Rtdrqz8OVJAkRX",
+    "name": "Laef FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams3.vision.org.au/solomon.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "pis"
+    ],
+    "country": "sb",
+    "isGeoBlocked": false
+  }
+]

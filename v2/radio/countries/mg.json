@@ -1,0 +1,172 @@
+[
+  {
+    "nanoid": "H3U5AY8SwV2LJQ",
+    "name": "ESDES Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://esdesradio.netpro.tv/listen/esdes_radio/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra",
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r9uUU6rT5siHoH",
+    "name": "Hopefy Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hopefy.fanantenanahoanao.org/listen/hopefy_radio_mg/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/hopefy_radio_mg/radio.mp3",
+              "streamUrl": "https://hopefy.fanantenanahoanao.org/listen/hopefy_radio_mg/radio.mp3",
+              "endpoint": "https://hopefy.fanantenanahoanao.org/api/nowplaying_static/hopefy_radio_mg.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8pAek1EG9ue5xW",
+    "name": "MBS Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/vrwc8iesy7fuv"
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sIca09B9dfj3AB",
+    "name": "Radio Hi&Fi",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/52108/stream/89122",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Q8woKtEOa2KPur",
+    "name": "Radio Oasis",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hopefy.fanantenanahoanao.org/listen/radiooasistana/radio.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r4oxroZmIlfxNi",
+    "name": "Radio Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tanjona.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra",
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aDXrAYVoKN0wVj",
+    "name": "Radio Vazo Gasy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiovazogasy.com/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8aFZaYf31LE4yB",
+    "name": "Tiako Be",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tiakobe.ice.infomaniak.ch/tiakobe-64.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H4wmiKKgL29hXk",
+    "name": "Top Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/309053/stream/356036",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mlg"
+    ],
+    "country": "mg",
+    "isGeoBlocked": false
+  }
+]

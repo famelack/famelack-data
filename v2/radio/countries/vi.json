@@ -1,0 +1,63 @@
+[
+  {
+    "nanoid": "J6JRjdzh7tzAiL",
+    "name": "Beach Bar Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.radio.co/s23d2a636c/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s23d2a636c/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "vi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dN80BA3ynoEyrZ",
+    "name": "DaVybe 107.9 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice3.securenetsystems.net/WLDV",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "vi",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "77C2BAZgctFC2s",
+    "name": "WTJX-FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://quarrel.streamguys1.com:7405/wtjxfm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "vi",
+    "isGeoBlocked": false
+  }
+]

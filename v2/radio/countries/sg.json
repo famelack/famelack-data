@@ -1,0 +1,373 @@
+[
+  {
+    "nanoid": "OnU6CNngFJRJKk",
+    "name": "88.3Jia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5aG5PO4DLFXxLL",
+    "name": "96.3 Hao FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/HAO_963AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=HAO_963AAC&numberToFetch=3&eventType=track",
+              "mount": "HAO_963AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lok9bpHW6PkUDo",
+    "name": "973FM: Blasts That Last",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c16.radioboss.fm:8115/autodj",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://c16.radioboss.fm:8115/status-json.xsl",
+              "mount": "/autodj",
+              "streamUrl": "https://c16.radioboss.fm:8115/autodj"
+            }
+          }
+        },
+        {
+          "url": "https://c16.radioboss.fm:18115/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Dul2tKVbXXuzse",
+    "name": "AXR Manila",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rMljb7Vx1dGlqK",
+    "name": "AXR Singapore",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://22283.live.streamtheworld.com/AXR_SINGAPOREAAC.aac"
+        },
+        {
+          "url": "https://singaporestream.axr.online/"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r8BY8xreeDleHX",
+    "name": "Beam FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://beamfm.streeemer.com/listen/beam_fm/radio.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/beam_fm/radio.aac",
+              "streamUrl": "https://beamfm.streeemer.com/listen/beam_fm/radio.aac",
+              "endpoint": "https://beamfm.streeemer.com/api/nowplaying/beam_fm"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y96W4g8oiKIBCT",
+    "name": "CNA (Channel News Asia)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UQQToyRkOREm6D",
+    "name": "CNA938",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac"
+        },
+        {
+          "url": "https://28373.live.streamtheworld.com/938NOW_PREM_SC"
+        },
+        {
+          "url": "https://28383.live.streamtheworld.com/938NOW_PREM_SC"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cKsDwmsayH0ZmW",
+    "name": "Kiss92",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KISS_92AAC&numberToFetch=3&eventType=track",
+              "mount": "KISS_92AAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KISS_92&numberToFetch=3&eventType=track",
+              "mount": "KISS_92"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vmTnRt2nmMsVSM",
+    "name": "Money FM 89.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://22243.live.streamtheworld.com/MONEY_893AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=MONEY_893AAC&numberToFetch=3&eventType=track",
+              "mount": "MONEY_893AAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=MONEY_893AAC&numberToFetch=3&eventType=track",
+              "mount": "MONEY_893AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "H10XVLFs9jdJuQ",
+    "name": "Oli 968",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OLI968FM_PREM&numberToFetch=3&eventType=track",
+              "mount": "OLI968FM_PREM"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OLI968FMAAC&numberToFetch=3&eventType=track",
+              "mount": "OLI968FMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wA8Fv4r432JW7U",
+    "name": "One FM 91.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ONE_FM_913AAC&numberToFetch=3&eventType=track",
+              "mount": "ONE_FM_913AAC"
+            }
+          }
+        },
+        {
+          "url": "https://27223.live.streamtheworld.com/ONE_FM_913AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ONE_FM_913AAC&numberToFetch=3&eventType=track",
+              "mount": "ONE_FM_913AAC"
+            }
+          }
+        },
+        {
+          "url": "https://28093.live.streamtheworld.com/ONE_FM_913AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ONE_FM_913AAC&numberToFetch=3&eventType=track",
+              "mount": "ONE_FM_913AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4SWnYjTkFtnW0J",
+    "name": "Power 98 Love Songs",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qlZx3KhYvbBeaI",
+    "name": "UFM 100.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://28093.live.streamtheworld.com/UFM_1003AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=UFM_1003AAC&numberToFetch=3&eventType=track",
+              "mount": "UFM_1003AAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=UFM_1003AAC&numberToFetch=3&eventType=track",
+              "mount": "UFM_1003AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
+  }
+]

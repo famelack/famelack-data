@@ -1,0 +1,432 @@
+[
+  {
+    "nanoid": "R1JVx0tJJiJxOw",
+    "name": "Beu FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.beufm.kz/beufm",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6WHuy2TPSkuioi",
+    "name": "Classic Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-streams.kaztrk.kz/classic/classic/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "kaz"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "doV6JXS9jULLnn",
+    "name": "Europa Plus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://europaplus.hostingradio.ru:8014/europaplus320.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "54LG5z8x4xmMtj",
+    "name": "KTK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://89.218.30.37/ktklive/live.hq/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mKg6mMYpE3AukX",
+    "name": "NS-Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.ns.kz/radions"
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kyUWfLQIZkaQui",
+    "name": "Palmera Blanca radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://daystream.palmerablanca.com/daystream-128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Maw7ShFNpt6hHD",
+    "name": "Pioner FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/pionerfm"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5TdbyooVEMANNe",
+    "name": "Qazaq Radiosy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "kaz"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LjcEXSEtKU545n",
+    "name": "Radio 90s Eurodance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen1.myradio24.com/5967",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b98gyBB22twOOC",
+    "name": "Radio Alau",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://usa16.fastcast4u.com/proxy/radal/stream"
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7zQjzIFJG2tbOI",
+    "name": "Radio Azamat",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen4.myradio24.com/8162",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kzHAMoTcvE92kc",
+    "name": "Radio Bulbul",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiobulbul.stream.laut.fm/radiobulbul",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/radiobulbul/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "kaz"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GrRSCE4Nsvcb8V",
+    "name": "Radio Rauan",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen4.myradio24.com/rauan"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8rLQBKweEkcdAc",
+    "name": "Radio Sana",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen4.myradio24.com/radiosana",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vK6RbQDxbfyFW4",
+    "name": "Radio Talap",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://okeyradio.ru/okey",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A0U3KnM3eKZdC3",
+    "name": "Radio TMK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a4.radioheart.ru:9036/RH13170",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://listen.myrh.ru/radiotmk",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "tat"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XvNMPJi349PiPL",
+    "name": "Russian Dance Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lux-radio.com:8015/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HZnEuGuLxubPOz",
+    "name": "Shalqar Radiosy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio"
+        }
+      ]
+    },
+    "languages": [
+      "kaz"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yqjkJBYaXfw8ET",
+    "name": "Vashe Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/vasheradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ozzC6p8etCNExe",
+    "name": "Zhana FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/zhanafm_onair"
+        }
+      ]
+    },
+    "languages": [
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vFEeT3VUeDUoaO",
+    "name": "Zhana Lounge",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/zhanalounge"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vc6d5NkGFr2DdL",
+    "name": "Zhana MIX",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/zhanamix",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fZN7ZMKPcyGEJe",
+    "name": "Zhana Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.zhanafm.kz:8443/zhanarock"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "kaz",
+      "rus"
+    ],
+    "country": "kz",
+    "isGeoBlocked": false
+  }
+]

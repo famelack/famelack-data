@@ -1,0 +1,94 @@
+[
+  {
+    "nanoid": "Trb7pdjcdjpMyD",
+    "name": "Elgen Nutag FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://a6.asurahosting.com:7210/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mon"
+    ],
+    "country": "mn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BmSMxqEMqpVsMw",
+    "name": "Family Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c2.radioboss.fm/stream/394"
+        }
+      ]
+    },
+    "languages": [
+      "mon"
+    ],
+    "country": "mn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LObg2wVHupBVMT",
+    "name": "MGL Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.ssl-stream.com/listen/mgl_radio/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/mgl_radio/stream",
+              "streamUrl": "https://s4.ssl-stream.com/listen/mgl_radio/stream",
+              "endpoint": "https://s4.ssl-stream.com/api/nowplaying_static/mgl_radio.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mon"
+    ],
+    "country": "mn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MAOux0m2eWC9Zr",
+    "name": "MNB Mongolyn Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.mnb.mn/hls/radio1.stream.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "mon"
+    ],
+    "country": "mn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "T5VHriUMBOQLk3",
+    "name": "MNB P3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.mnb.mn/hls/radio2.stream.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "mon"
+    ],
+    "country": "mn",
+    "isGeoBlocked": false
+  }
+]

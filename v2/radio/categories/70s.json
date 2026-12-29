@@ -1,0 +1,4772 @@
+[
+  {
+    "nanoid": "lrCBP3isU3rbcL",
+    "name": "#1 HITS 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://1-hits70s.stream.laut.fm/1-hits70s",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/1-hits70s/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6KFr3pcjmTrP8V",
+    "name": "0N 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-70s.radionetz.de/0n-70s.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://0n-70s.radionetz.de/status-json.xsl",
+              "mount": "/0n-70s.aac",
+              "streamUrl": "https://0n-70s.radionetz.de/0n-70s.aac"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rdC91NV9WpPp8n",
+    "name": "0N Disco",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-disco.radionetz.de/0n-disco.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gHqVHIJbotEwcy",
+    "name": "0N Evergreens",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-evergreens.radionetz.de/0n-evergreens.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TNcp5x3I40Bts1",
+    "name": "0N Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0n-oldies.radionetz.de/0n-oldies.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://0n-oldies.radionetz.de/status-json.xsl",
+              "mount": "/0n-oldies.mp3",
+              "streamUrl": "https://0n-oldies.radionetz.de/0n-oldies.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "do9wno3VkaSueZ",
+    "name": "0nlineradio 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.0nlineradio.com/70s",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YyJnaLl2wx82Za",
+    "name": "0nlineradio Greatest Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.0nlineradio.com/greatest-hits",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jKB1lKG7Ht1Zlj",
+    "name": "0nlineradio Schlager Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.0nlineradio.com/schlager-oldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FyWV3MC24ttUQC",
+    "name": "1.FM - Absolute 70's Pop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm112.1.fm/70s_mobile_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZnHeLCdOXOzhu6",
+    "name": "1.FM - Disco Ball 70's-80's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strm112.1.fm/disco_mobile_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iwnbX1OqGRDgl3",
+    "name": "1A 70er Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.1a-webradio.de/saw-70er/aac-48/radiosure-1a/stream.mp3"
+        },
+        {
+          "url": "https://stream.1a-webradio.de/saw-70er/mp3-128/radio-browser-1A/stream.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cIb15MU1Omi8rj",
+    "name": "1A Radio - 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://1a-70er.radionetz.de/1a-70er.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pVujirhLXMHM1y",
+    "name": "1A Radio - Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://1a-oldies.radionetz.de/1a-oldies.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "r6RlpBJQjOPaYn",
+    "name": "4ever49 Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/4EVER49.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=4EVER49&numberToFetch=3&eventType=track",
+              "mount": "4EVER49"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VjQUsERTqguE1T",
+    "name": "4EverRadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ex52.voordeligstreamen.nl/8036/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9XXwh6QIXoJEpi",
+    "name": "5AU 1242 AM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AUG_5AUAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=AUG_5AUAAC&numberToFetch=3&eventType=track",
+              "mount": "AUG_5AUAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hg7RxPUAqFRpm6",
+    "name": "24-7 Decades",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://antares.dribbcast.com/proxy/s8120/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b8breBtCwNy4cp",
+    "name": "24-7 The '70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://antares.dribbcast.com/proxy/s8260/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1oj11Aik8Dn3uq",
+    "name": "24/7 Disco",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://antares.dribbcast.com/proxy/s8190/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AMECur0ucRkT8W",
+    "name": "70's Classics",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://kea.cdnstream.com/1897_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ub7H8x9OEPYyCt",
+    "name": "70's Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://quincy.torontocast.com:2500/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://quincy.torontocast.com:2500/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://quincy.torontocast.com:2500/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0iaOWVaGJ4uOwh",
+    "name": "70s Classics",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/glsntnn7et8vv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/glsntnn7et8vv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "djjLwbD1HE6vWR",
+    "name": "70s Disco Nights",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://panel.retrolandigital.com/listen/70s_disco_nights/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/70s_disco_nights/listen",
+              "streamUrl": "https://panel.retrolandigital.com/listen/70s_disco_nights/listen",
+              "endpoint": "https://panel.retrolandigital.com/api/nowplaying_static/70s_disco_nights.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7AG6teS6BcnVdN",
+    "name": "94su FM 94.1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ice42.securenetsystems.net/94SUFM",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NPK4vicG43AAJO",
+    "name": "104.6 RTL 60er & 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.104.6rtl.com/rtl-60er70er/mp3-128/radio-browser.info"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FW2QTWgwXJ7IKF",
+    "name": "181.FM Super 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.181fm.com/181-70s_128k.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8CX4CkD7RNZLYH",
+    "name": "192 Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://server-27.stream-server.nl:8192/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "U6eEXSflw97Vsm",
+    "name": "1000 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://100070er.stream.laut.fm/100070er",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/100070er/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "V72ka0VbzaAvhg",
+    "name": "1000 Goldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://1000goldies.stream.laut.fm/1000goldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ewDxMFa0q2KeSe",
+    "name": "A 100",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bestgreek.info:8104/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fll0WcqdRI59rt",
+    "name": "A-Z 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ip45.ip-164-132-158.eu/radio/8020/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O6ratG6NiWUOMG",
+    "name": "America's Greatest 70s Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hydra.cdnstream.com/1823_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FGSLg6FI0RwaBi",
+    "name": "AMV Oldies and Evergreens",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.antennemv.de/oldies/mp3-128/streams.antennemv.de"
+        },
+        {
+          "url": "https://streams.antennemv.de/oldies/mp3-192"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XkSWNzmzzfqaqK",
+    "name": "Antenne Bayern - 70er Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3-webradio.antenne.de/70er-hits/stream/aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.antenne.de/70er-hits/stream/aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ngKQSdoglwwHnK",
+    "name": "Antenne Niedersachsen - Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://antnds.streamabc.net/ands-antndsoldies-mp3-192-4005366"
+        },
+        {
+          "url": "https://stream.antenne.com/oldies/mp3-192/linux"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TxzSeLYZ6cS25I",
+    "name": "antenne SACHSEN",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge13.radio.antennesachsen.de/antsa-dresden",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://hermes.bcs-systems.de/antenne-sachsen_192k_mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://edge69.radio.antennesachsen.de/antsa-dresden",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HrcQAGJw443zNG",
+    "name": "antenne SACHSEN - Leipzig",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge01.radio.antennesachsen.de/antsa-leipzig/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://edge84.radio.antennesachsen.de/antsa-leipzig/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://web.radio.antennesachsen.de/antsa-leipzig/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oH3zjzsLMFYaOI",
+    "name": "Antenne Vorarlberg 70er Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://web.radio.antennevorarlberg.at/av-70er",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jKuBthLREVpJJV",
+    "name": "Arabella Bayern",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.stream.radioarabella.de/radioarabella-bayern/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://live.stream.radioarabella.de/radioarabella-bayern",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ikXqlghrIzXH9M",
+    "name": "At Work 104",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/b30572_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xUlAzMxy9UNv3o",
+    "name": "Aussie Pub Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sa46.scastream.com.au/live/7mushroom50_128.stream/playlist.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2LSy7mIH0kki3Z",
+    "name": "Babboleo Suono",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/sv2hu8qqv6bwv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YJye6fbrCgnRgZ",
+    "name": "Big 8 Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://la2.indexcom.com/hls/big8radio/1/64k/program.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DK8J46gvyuDbyW",
+    "name": "Big R Radio - 70s FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bigrradio-edge1.cdnstream.com/5182_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MwpaUMzklfScdv",
+    "name": "Bob Bittner's Memory Station",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://bms.x1023.fm/BMS",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "L2et8t0D9kVwmh",
+    "name": "boom 97.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://newcap.leanstream.co/CHBMFM"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MQcsF3QK2LMXyy",
+    "name": "Boomerang 1970s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://drive.uber.radio/uber/boomerang1970s/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5dfRDP265JQBMF",
+    "name": "Boss Boss Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/b26873_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lTmaxXd54jVbt7",
+    "name": "Choice Classic Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.radio.co/s66f2626b4/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s66f2626b4/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S5uo6zrNPMYbi9",
+    "name": "Classic 21 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.rtbf.be/wr-c21-70-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "unAjjDeMj3p6aP",
+    "name": "Classic FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://netradio.classicfm.dk/cla8d",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://webradio.classicfm.dk/classichorsens",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "dan"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7nCUH4oHoHfghk",
+    "name": "Classic FM Fyn",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://netradio.classicfm.dk/cla12a",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "dan"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jIMAQoJBYxVTzB",
+    "name": "Classic Hits Forest Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c2.prostream365.com:8000/live",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://c2.prostream365.com:8000/status-json.xsl",
+              "mount": "/live",
+              "streamUrl": "https://c2.prostream365.com:8000/live"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AiCotrWQjYDUfL",
+    "name": "Classic Hits Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://classichitsradio.streamingmedia.it/usa",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radiopanther.radiolebowski.com/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AHs55tojpZQ4ik",
+    "name": "Cleansing 70's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hemnos.cdnstream.com/1466_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oH36bsTWvNclsc",
+    "name": "Coast 2 Coast Radio Australia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.c2cra.online/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QvEWWKnJAiJDGC",
+    "name": "Coast FM 96.3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCC.mp3"
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCCAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eWOFThdfCsogoj",
+    "name": "Deutscher Soldatensender von 1970",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://deutschersoldatensendervon1970.stream.laut.fm/deutscher_soldatensender_von_1970",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BYHpJY908Fiias",
+    "name": "Dinamo.fm Discotheque",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://channels.dinamo.fm/discotheque-mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DSGiFCeBTFzh5H",
+    "name": "Dorozhnoe Radio - Nostalgia",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hls-01-dorognoe-nostalgia.emgsound.ru/19/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mCtoeG1ItLZIQ4",
+    "name": "Easy 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/uber/easy70/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g37cV8zznPkDTv",
+    "name": "Estéreo Clásica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.radio.co/s0c06b7076/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s0c06b7076/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ufKwNgtuYstJNZ",
+    "name": "Ethio Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/ethioldies/radio.mp3",
+              "streamUrl": "https://www.ethioldies.com/listen/ethioldies/radio.mp3",
+              "endpoint": "https://www.ethioldies.com/api/nowplaying_static/ethioldies.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "amh"
+    ],
+    "country": "et",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rCo884u4PqHiBc",
+    "name": "Exclusively Led Zeppelin",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.exclusive.radio/er-app/ledzeppelin/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://streaming.exclusive.radio/er/ledzeppelin/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iT33W6WhusjvJY",
+    "name": "Flashbass.FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://flashbass-fm.stream.laut.fm/flashbass-fm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/flashbass-fm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "98pFd5UmqcmmEH",
+    "name": "FluxFM 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fluxfm.streamabc.net/flx-70er-aacplus-64-5805170",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/1f213c96-045b-4cd0-98c5-8717a16ddbae/current-track"
+            }
+          }
+        },
+        {
+          "url": "https://streams.fluxfm.de/70er/aac-64/audio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/1f213c96-045b-4cd0-98c5-8717a16ddbae/current-track"
+            }
+          }
+        },
+        {
+          "url": "https://fluxfm.streamabc.net/flx-70er-mp3-128-3928273",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "fluxfm",
+            "params": {
+              "endpoint": "https://fluxmusic.api.radiosphere.io/channels/1f213c96-045b-4cd0-98c5-8717a16ddbae/current-track"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oYOHwEl1lCut6H",
+    "name": "Focus 103",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://f103.nl/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "A4E2hhbul7nqyy",
+    "name": "Funk U Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://furfmcou.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hNuJUdNwWZxvWV",
+    "name": "Funky Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://discofunk.streamingmedia.it/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://my.streamingmedia.it:8020/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://my.streamingmedia.it/listen/discofunk/play",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/discofunk/play",
+              "streamUrl": "https://my.streamingmedia.it/listen/discofunk/play",
+              "endpoint": "https://my.streamingmedia.it/api/nowplaying/discofunk"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tx2I85g6njL8Us",
+    "name": "Funky Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://discofunk.streamingmedia.it/usa",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://funkyradio.streamingmedia.it/audio.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://funkyradio.streamingmedia.it/play.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b1Uyzglx4wukHS",
+    "name": "Gay Live Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/gay-live-90s",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/gay-live-90s/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vGC1nFhHhG4sii",
+    "name": "Genesis Radio Birmingham",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cast5.my-control-panel.com/proxy/grb/stream"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "g5EkI0JGbS4fDi",
+    "name": "Guldkanalen 70-tal",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.dbmedia.se/gk70talMP3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "swe"
+    ],
+    "country": "se",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Nk1saDS34yjQwi",
+    "name": "harmony.fm +70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3.harmonyfm.de/hrmplus/hq70er.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "ffh",
+            "params": {
+              "endpoint": "https://www.ffh.de/update-onair-info?tx_ffhonair_pi2%5Baction%5D=getallsonginfo&tx_ffhonair_pi2%5Bcontroller%5D=Webradio&type=210",
+              "channel": "hrmplus70er"
+            },
+            "context": {
+              "suppress": [
+                "harmony +70er | harmony plus 70er"
+              ]
+            }
+          }
+        },
+        {
+          "url": "https://mp3.harmonyfm.de/hrmplus/hq70er.mp3?aw_0_req.gdpr=true",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "ffh",
+            "params": {
+              "endpoint": "https://www.ffh.de/update-onair-info?tx_ffhonair_pi2%5Baction%5D=getallsonginfo&tx_ffhonair_pi2%5Bcontroller%5D=Webradio&type=210",
+              "channel": "hrmplus70er"
+            },
+            "context": {
+              "suppress": [
+                "harmony +70er | harmony plus 70er"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7RJDWYBi91hsqB",
+    "name": "HearMe - 70s Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.hearme.fm:8240/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mylDOkpUVDugDd",
+    "name": "Heart 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://media-ssl.musicradio.com/Heart70sMP3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BsZLFS0YINRG6k",
+    "name": "Heart Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sa46.scastream.com.au/live/2hearthits_128.stream/playlist.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "61vvp92QUYkLq3",
+    "name": "Hit Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-nors.sharp-stream.com/nors2.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rOKodiCznp7q6U",
+    "name": "Hitparadio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hitparadio.stream.laut.fm/hitparadio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/hitparadio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "R02tu38Hj5aUJW",
+    "name": "Hits 70s 80s Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://azuracast.streams.gr/listen/oldieswebradio/hits70s80sradio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/oldieswebradio/hits70s80sradio.mp3",
+              "streamUrl": "https://azuracast.streams.gr/listen/oldieswebradio/hits70s80sradio.mp3",
+              "endpoint": "https://azuracast.streams.gr/api/nowplaying_static/oldieswebradio.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JRV3d8NwjgxaaA",
+    "name": "HitsRadio 977 - 70s Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/977_CLASSROCK.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=977_CLASSROCK&numberToFetch=3&eventType=track",
+              "mount": "977_CLASSROCK"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "38RFpcANcm5cQQ",
+    "name": "Hot Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream1.hippynet.co.uk/stream/hotgold/dorset",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IRvKTP1Gy4MUCO",
+    "name": "iHeart Real Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc4717/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "s5T93GtOlYTcc0",
+    "name": "iHeart70s Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc6843/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RPPgUW2oyFP88k",
+    "name": "iHeartRadio Café",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc6951/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e1VGEuT6yFXJ4U",
+    "name": "iHeartRadio Cool Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.revma.ihrhls.com/zc4439/hls.m3u8",
+          "metadata": {
+            "mode": "player",
+            "adapter": "hls-id3"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4pUpfhhGimf7WX",
+    "name": "J1 GOLD",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jenny.torontocast.com:2000/stream/J1GOLD",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "jpn"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Kh00eisEVuGd8Q",
+    "name": "Joe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl_high.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.joe.nl/joe/aachigh",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BcAUK6IHlTUnaz",
+    "name": "JOE Non-stop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.joe.nl/nonstop/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LzAQQ0duVvgFRV",
+    "name": "Jukebox",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jukebox.stream.laut.fm/jukebox",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/jukebox/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RSZHP03AyPABwd",
+    "name": "K-LOVE 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maestro.emfcdn.com/stream_for/k-love-70s/airable/aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Zk0qBnG86KG8NF",
+    "name": "Kiss FM 97.7",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/k7sx1n90g3quv"
+        },
+        {
+          "url": "https://stream.zenolive.com/1sgzkhhm8ueuv"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mJkKdtg5BM42X0",
+    "name": "KONA Stream",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://jenny.torontocast.com:9002/stereo",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3EcSYrPGKlCTZj",
+    "name": "KRR 98.7 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/2KRR.mp3"
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/2KRRAAC.aac"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pHZGpdYLPmtK4s",
+    "name": "KX Classics",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mcp-1.streampanel.nl:8020/kxclassics_mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://mcp-1.streampanel.nl:8020/status-json.xsl",
+              "mount": "/kxclassics_mp3",
+              "streamUrl": "https://mcp-1.streampanel.nl:8020/kxclassics_mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F8uzRwIrKgQcZ6",
+    "name": "La Ciudad de los Clásicos",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/ppyvnq28368uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ppyvnq28368uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cRrPEY9HlEzWjZ",
+    "name": "Las Imprescindibles",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR18_s01AAC.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TbrJ2YdFX016sQ",
+    "name": "Las Llegadoras",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR19_s01AAC.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6ZKQikiLJ4zbXx",
+    "name": "Let It Beat",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR27_s01AAC.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3jBpG8ktBE8HhE",
+    "name": "Líder 104.7 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/89mx0qh1trhvv"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o5ftooaEOzycsP",
+    "name": "LITT Live Yacht Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://das-sa39.cdnstream1.com/5605_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pZWmL6D5QZ4acj",
+    "name": "Love Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://loveradio.streamingmedia.it/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://ais-sa1.streamon.fm/7009_48k.aac"
+        },
+        {
+          "url": "https://loveradio.streamingmedia.it/usa",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vMATc1w53Mfqev",
+    "name": "M Radio Culte 60/70",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mfmwr-022.ice.infomaniak.ch/mfmwr-022.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3H7giXQRsbzWOE",
+    "name": "M80 70's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-icy.bauermedia.pt/m8070.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioinfo",
+            "params": {
+              "endpoint": "https://m80.pt/nowplaying_m80_70.xml",
+              "radio": "M80 70's"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YjjJKaJj3QozT5",
+    "name": "Majestic Jukebox Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://uk3.internet-radio.com/proxy/majesticjukebox/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XRWuKxBRkoCug7",
+    "name": "MAMBO Stream",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://air.doscast.com/proxy/narashee/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6KXQNS6eYbJDrw",
+    "name": "MDR Sachsen",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mdr-284280-0.sslcast.mdr.de/mdr/284280/0/mp3/high/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://mdr-radio-hls.akamaized.net/hls/live/2112890/mdr-284280-3-hls/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wj9QVydajxJdgA",
+    "name": "Mega FM 94.9",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamingcwsradio30.com/8262/stream"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LV5ns6tIF7vD18",
+    "name": "Metro Classic",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-nors.sharp-stream.com/nors3.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "nor"
+    ],
+    "country": "no",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "esIqEhQSdupmHz",
+    "name": "Milestone Radio UK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cupcake.citrus3.com:8380/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://cupcake.citrus3.com:8380/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://cupcake.citrus3.com:8380/stream"
+            },
+            "context": {
+              "suppress": [
+                "Milestone Radio | It's time to relax your body and mind"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HljplQcXku5n1Q",
+    "name": "MineMusic - 70er Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://70er-abc.stream.laut.fm/70er-abc",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/70er-abc/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SaseoCqzTVg59t",
+    "name": "Mix 106.5 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDFMFMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=XHDFMFMAAC&numberToFetch=3&eventType=track",
+              "mount": "XHDFMFMAAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHGVAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=XHGVAAC&numberToFetch=3&eventType=track",
+              "mount": "XHGVAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5lHa2y7XuDalDV",
+    "name": "Nation 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen-nation.sharp-stream.com/nationradio70s.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9UAMeV2ng2iG8L",
+    "name": "NBC Milano 70-80 Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nr8.newradio.it:19574/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lnPBWY8i4eaQUg",
+    "name": "Nostalgia Central",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s5.radio.co/s6211fbeed/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/s6211fbeed/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eZOyKV5vMI10rQ",
+    "name": "Nostalgie",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://frontend.streamonkey.net/nostalgie-live/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://nrj.de/nostalgielivestream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://edge83.streamonkey.net/nostalgie-live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2IcKZPwY4EJcCl",
+    "name": "Nostalgie Best of 70",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.nrjaudio.fm/ouvtu2oarp52"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i9DSR67su180eZ",
+    "name": "Nostalgie Rock 70",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.nrjaudio.fm/oug7nsrb92oc"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vFmy7iPW4MiGUa",
+    "name": "Nostalgie+",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/s9mkgtsqtg0uv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra",
+      "nld"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cPLuJRV2AJl2c2",
+    "name": "Now 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tT9ihSEfxcRXD8",
+    "name": "NSR - Das Stadt-Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://nsr-das-stadtradio.stream.laut.fm/nsr-das-stadtradio",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/nsr-das-stadtradio/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ICywLgEnBpykqQ",
+    "name": "oe24 Radio - Best of 60s and 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge65.streamonkey.net/oe24-6070er",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hXXucjqWVy5Act",
+    "name": "Oldie Antenne",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mp3channels.webradio.antenne.de/oldies-but-goldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s1-webradio.oldie-antenne.de/oldie-antenne",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s6-webradio.antenne.de/oldies-but-goldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZOk3WwQaBOoQbD",
+    "name": "Oldies 104",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-edge65-lon01.cdnstream.com/1radio_oldies_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://streaming.live365.com/b09584_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FfiucpYceTaIvM",
+    "name": "Oldiewelle Niederbayern",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rs4.stream24.net/oldie-welle.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "47WZ8xZedCcK4w",
+    "name": "OldiVille",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/my_oldies_station_today/radio.mp3",
+              "streamUrl": "https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3",
+              "endpoint": "https://radio.wowzahosting.com/api/nowplaying_static/my_oldies_station_today.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wi4K3RGn4p4zhw",
+    "name": "OnlyHit Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://gold.onlyhit.us/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yCfQPzHRqVCQv3",
+    "name": "OÜI FM Rock 70's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ouifmrock70s.ice.infomaniak.ch/ouifmseventies.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DNOxJHiSJ1nJqo",
+    "name": "Positively 1970s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.positivity.radio/pr/posi70s/icecast.audio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hfAsV0T3eesrA8",
+    "name": "R.SA - 70er Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rsa.streamabc.net/regc-rsasachsen70erold9456468-mp3-128-2357955?sABC=6o2s5qp1%230%2383629n6n541ns264q4844s04p28q68o0%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1798266305",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-rsa.loverad.io/flow.json?station=391&offset=1&count=1",
+              "station": 391
+            }
+          }
+        },
+        {
+          "url": "https://streams.rsa-sachsen.de/70er/mp3-192",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-rsa.loverad.io/flow.json?station=391&offset=1&count=1",
+              "station": 391
+            }
+          }
+        },
+        {
+          "url": "https://streams.rsa-sachsen.de/70er/mp3-192/streams.rsa-sachsen.de",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-rsa.loverad.io/flow.json?station=391&offset=1&count=1",
+              "station": 391
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PK238alkqP0Pnq",
+    "name": "Radio 2Day",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio2day.ip-streaming.net/radio2day"
+        },
+        {
+          "url": "https://radio2day.ip-streaming.net/radio2dayaacp"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yp8HiH5XpJpaee",
+    "name": "Radio 5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamer.out.gr/8006/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ell",
+      "eng"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1mxUOjbW1c38Dw",
+    "name": "Radio 10",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RADIO10&numberToFetch=3&eventType=track",
+              "mount": "RADIO10"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO10AAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RADIO10AAC&numberToFetch=3&eventType=track",
+              "mount": "RADIO10AAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=TLPSTR18&numberToFetch=3&eventType=track",
+              "mount": "TLPSTR18"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RdFxc1GrX2szqf",
+    "name": "Radio 10 60s & 70s Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=TLPSTR18&numberToFetch=3&eventType=track",
+              "mount": "TLPSTR18"
+            }
+          }
+        },
+        {
+          "url": "https://22663.live.streamtheworld.com/TLPSTR18_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=TLPSTR18&numberToFetch=3&eventType=track",
+              "mount": "TLPSTR18"
+            }
+          }
+        },
+        {
+          "url": "https://25243.live.streamtheworld.com/TLPSTR18_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=TLPSTR18&numberToFetch=3&eventType=track",
+              "mount": "TLPSTR18"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4iuY19gaNJRlJT",
+    "name": "Radio 65",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-166.zeno.fm/sf0qn4ddftktv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/sf0qn4ddftktv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KBNfjUx9xWCBYd",
+    "name": "Radio 70 80 90",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rblive.it:8020/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://rblive.it:8020/status-json.xsl",
+              "mount": "/radio.mp3",
+              "streamUrl": "https://rblive.it:8020/radio.mp3"
+            }
+          }
+        },
+        {
+          "url": "https://rblive80.it/radiobrand2/8354",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://rblive.it:8170/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://rblive.it:8170/status-json.xsl",
+              "mount": "/radio.mp3",
+              "streamUrl": "https://rblive.it:8170/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0Dxt3c8KZCFuzY",
+    "name": "Radio Arabella 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge23.streams.arabella.at/arabella-70er",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://frontend.streams.arabella.at/arabella-70er?aggregator=arabella-playlistfile",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "at",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W8QM3xbbPeZWBc",
+    "name": "RADIO BOB! 70er Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.radiobob.de/70errock/aac-64/streams.radiobob.de",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=665&offset=1&count=1",
+              "station": 665
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/70errock/mp3-192/homepage",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=665&offset=1&count=1",
+              "station": 665
+            }
+          }
+        },
+        {
+          "url": "https://streams.radiobob.de/70errock/mp3-192/streams.radiobob.de",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://iris-bob.loverad.io/flow.json?station=665&offset=1&count=1",
+              "station": 665
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EWGAj2WikD0puE",
+    "name": "Rádio Bons Tempos",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://server02.ouvir.radio.br:8050/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "G5uDhBcBxkqWlY",
+    "name": "Radio Caroline 319 Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://happy.radiomonique.nl/listen/happy_oldies/radio64.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/happy_oldies/radio64.mp3",
+              "streamUrl": "https://happy.radiomonique.nl/listen/happy_oldies/radio64.mp3",
+              "endpoint": "https://happy.radiomonique.nl/api/nowplaying_static/happy_oldies.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "37FyxULUPZdAgf",
+    "name": "Rádio Casa",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://servidor34-5.brlogic.com:7240/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tof6aUZkBP9Z0N",
+    "name": "Radio Contact",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3"
+        },
+        {
+          "url": "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-192.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4VvlfAdnitQ1Y3",
+    "name": "Radio Felicidad 1180 AM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=XEFRAMAAC&numberToFetch=3&eventType=track",
+              "mount": "XEFRAMAAC"
+            }
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEFRAMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=XEFRAMAAC&numberToFetch=3&eventType=track",
+              "mount": "XEFRAMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FqD5M1gci0lwbN",
+    "name": "radio ffn 607080",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ffn-de-hz-fal-stream03-cluster01.radiohost.de/ffn-607080radio_mp3-192",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SHJsuVktYUKqao",
+    "name": "radio ffn 708090",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ffn-de-hz-fal-stream09-cluster01.radiohost.de/ffn-708090_mp3-192",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xAV3OwvkpbWOiD",
+    "name": "Radio Gong 96.3 - 089 Kult",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiogong-channel04.cast.addradio.de/radiogong/channel04/mp3/high",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gd9aEFjZ8MKVNd",
+    "name": "Radio Happy",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.radio.co/sd9d980ff0/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sd9d980ff0/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "dan"
+    ],
+    "country": "dk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bfOqI8KRMUuuyS",
+    "name": "Radio Mi Amigo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stan319bisbis.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kChlvEHwprY1rx",
+    "name": "Radio Mi Amigo International",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lion.radioca.st/listen.pls/",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8CFzymATdZFGbv",
+    "name": "Radio Mix Retro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamingned.com:7084/stream"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bdtg8vXLFXWwnz",
+    "name": "Radio Monique 963 Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://happy.radiomonique.nl/listen/happy_oldies/radio96.acc",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/happy_oldies/radio96.acc",
+              "streamUrl": "https://happy.radiomonique.nl/listen/happy_oldies/radio96.acc",
+              "endpoint": "https://happy.radiomonique.nl/api/nowplaying_static/happy_oldies.json"
+            }
+          }
+        },
+        {
+          "url": "https://server-10.rcgoldserver.nl/listen/happy_oldies/radio320.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/happy_oldies/radio320.mp3",
+              "streamUrl": "https://server-10.rcgoldserver.nl/listen/happy_oldies/radio320.mp3",
+              "endpoint": "https://server-10.rcgoldserver.nl/api/nowplaying_static/happy_oldies.json"
+            }
+          }
+        },
+        {
+          "url": "https://happy.radiomonique.nl/listen/happy_oldies/radio192.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/happy_oldies/radio192.mp3",
+              "streamUrl": "https://happy.radiomonique.nl/listen/happy_oldies/radio192.mp3",
+              "endpoint": "https://happy.radiomonique.nl/api/nowplaying_static/happy_oldies.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wOooD0L0zjk2RF",
+    "name": "Radio Moscatel 107.1 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://axarquia.emisiononline.es/radio/8040/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://axarquia.emisiononline.es/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://axarquia.emisiononline.es/radio/8040/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Rell4AnmADwmPv",
+    "name": "Radio Music Sambre",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HNnkUI98XUKEYX",
+    "name": "Radio NORA - Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://norawebstreams-stream22.radiohost.de/nora-oldies_mp3-128",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://streams.norawebstreams.de/nora-oldies/mp3-128/homepage"
+        },
+        {
+          "url": "https://norawebstreams-stream23.radiohost.de/nora-oldies_mp3-192",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8RRz8CU6Q8UiKG",
+    "name": "Radio Paradiso NRW",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.paradiso.de/Para-NRW/aac-64/Web",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VPArtoP3Qtw1Kj",
+    "name": "Radio Plus Gent",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radiostudio.be/plus",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XG4QxKJy54xlbe",
+    "name": "Radio Regenbogen - 70er Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streams.regenbogen.de/rr-70errock-128-aac"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZfTKQQEKXllKG0",
+    "name": "Radio Regenbogen Oldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.regenbogen.de/oldies/mp3-128/radiobrowser",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=87&offset=1&count=1",
+              "station": 87
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IBDPXwpWRKtChB",
+    "name": "Radio Retro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/07brb24epkhvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/07brb24epkhvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oMieDrPLtA1VJY",
+    "name": "Radio Románticas Inolvidables",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/6m1ba7yt3vduv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/6m1ba7yt3vduv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o9EG5Ux7dJ3373",
+    "name": "radio SAW 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiosaw.de/saw-70er/mp3-192/radio-browser"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yctMzkqTzOcOkR",
+    "name": "Radio Seefunk RSF - 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://webradio.radio-seefunk.de/70er"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FYAbe6snNzUz6n",
+    "name": "Radio Selenne",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sonic.sistemahost.es/8016/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GVMLQEVXoOSf0u",
+    "name": "Radio TX",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiotx.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mUdWvddMGMuHY4",
+    "name": "Rádio Vlna: 60-70",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radiovlna.sk/gold-hi.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "slk"
+    ],
+    "country": "sk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jVgK2VRKpI9sRR",
+    "name": "Radio Zodiac",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/124966/stream/164656",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://www.radioking.com/play/radio-zodiac-ireland",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ie",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ay75hTnS2BsMMh",
+    "name": "Radio70",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio70.stream.laut.fm/radio70",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gcyZ86eQSZthMW",
+    "name": "Radio319.Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s4.yesstreaming.net:7011//stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Wm8kUmBfbALGw5",
+    "name": "RauteMusik 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://0nlineradio.radioho.st/0r-70s",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jguVtfmVO6SYEz",
+    "name": "RauteMusik Goldies",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://goldies-high.rautemusik.fm/",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://rautemusik-de-hz-fal-stream11.radiohost.de/goldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://rautemusik-de-hz-fal-stream17.radiohost.de/goldies",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Ruk5Rze9vhbyY1",
+    "name": "RDL Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-64.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8X0G12ET3qSwZr",
+    "name": "RDMIX Italian Vintage",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://maggie.torontocast.com:2020/stream/rdmixitalianvintage",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "ita"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Zigr4B3kAVF7hC",
+    "name": "Record 70s Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiorecord.hostingradio.ru/197096.aacp",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vMnuARV5mpaCbR",
+    "name": "Retro Album Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-edge07-live365-dal02.cdnstream.com/a89824",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a89824",
+              "mount": "a89824"
+            }
+          }
+        },
+        {
+          "url": "https://ais-edge104-live365-dal02.cdnstream.com/a89824",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a89824",
+              "mount": "a89824"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DTZEusmYAhK43T",
+    "name": "Retro Souvenirs",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/108/stream/61183",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bgRIX89bwEqvlS",
+    "name": "Retro Souvenirs Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/108/stream/890",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "f9zLChIccVFjYN",
+    "name": "RetroHits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s1.nexuscast.com:8038/;stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UKxgsvHjk5SFAW",
+    "name": "Rewind 103.9",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://newcap.leanstream.co/CHNOFM"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hc7hZuDVALFtmi",
+    "name": "Rhythm 101 FM Online",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/tzn3ovjs0nbvv"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LS6Ty98ICflTKO",
+    "name": "Ride Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-edge08-live365-dal02.cdnstream.com/a75084",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a75084",
+              "mount": "a75084"
+            }
+          }
+        },
+        {
+          "url": "https://streaming.live365.com/a75084",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a75084",
+              "mount": "a75084"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z0nVpLbxES8hQi",
+    "name": "Ridge Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-edge08-live365-dal02.cdnstream.com/a91300",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a91300",
+              "mount": "a91300"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "37W2ILwezNAzUq",
+    "name": "RMF 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rs203-krk-cyfronet.rmfstream.pl/70S",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4YMrXBMRsiNGsP",
+    "name": "Rock 104 Classic Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/b47785_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zSfqNWmKdM4YJ5",
+    "name": "ROCK ANTENNE - 70er Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s2-webradio.rockantenne.de/70er-rock/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://stream.rockantenne.de/70er-rock/stream/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1wGe51EyWw6WG6",
+    "name": "ROCK FM - 70er Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.regenbogen2.de/70errock/mp3-128/radiobrowser",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=14&offset=1&count=1",
+              "station": 14
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VO1G8QVsVTUtWy",
+    "name": "RPR1. 70er",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rpr1.de/70er/mp3-128/radiobrowser",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=34&offset=1&count=1",
+              "station": 34
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ddzhSxh65WN0Xh",
+    "name": "RPR1. 70er Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rpr1.de/70errock/mp3-128/radiobrowser",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "iris",
+            "params": {
+              "endpoint": "https://asw.api.iris.radiorepo.io/v2/playlist/flow.json?station=109&offset=1&count=1",
+              "station": 109
+            }
+          }
+        },
+        {
+          "url": "https://streams.rpr1.de/rpr-70errock-128-mp3"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7PF9gS0XfFIjK5",
+    "name": "RTBF Viva+",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radios.rtbf.be/vivaplus-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3uDEd8zwU15HqF",
+    "name": "RTR1-Gayworld",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.laut.fm/rtr1-gayworld",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/rtr1-gayworld/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NCNjNwhlp4XNMz",
+    "name": "Sensational 70's",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.powerhitz.com/70s",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AmruwvkPYZ4iil",
+    "name": "Solid Soul Grooves Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/u08ymmrybg8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/u08ymmrybg8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "McTBPjWkfdUO0T",
+    "name": "Soul Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.soulradio.uk/uk",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lF9vemzS7Nlf5Z",
+    "name": "Sound Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://sound.stream.laut.fm/sound",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/sound/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BynoT6kVhhcf1l",
+    "name": "Splash 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c4.auracast.net/radio/8040/radio.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SbR8z7U4PyDFwm",
+    "name": "Star Online Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://strcdn.klm99.com/8100/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "cat",
+      "rus",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qYVU3P60cCDW3l",
+    "name": "That 70's Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-sa5.cdnstream1.com/b68000_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://los.cdnstream.com/1101_128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bk3cDtcB0KDaVI",
+    "name": "The Lynx Super 70s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://70s-lynxradio.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ddEk92xiDqxtxH",
+    "name": "The Ridge",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/a91300",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a91300",
+              "mount": "a91300"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Nb9vhG5yjj2oTW",
+    "name": "theBIG1510",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.live365.com/a23482",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a23482",
+              "mount": "a23482"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZwgJ4pAfAbYRF2",
+    "name": "Time Machine Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stationwfos.whro.org/128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q03taAre48xEw5",
+    "name": "True Oldies Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-sa5.cdnstream1.com/b92108_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://streaming.live365.com/b92108_128mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3KXr268FBNmkPN",
+    "name": "Universal Stereo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XERC_FMAAC.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=XERC_FMAAC&numberToFetch=3&eventType=track",
+              "mount": "XERC_FMAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Xri0SWD4ss2WOC",
+    "name": "Venenos do Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/dy417tqqmd0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/dy417tqqmd0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NhfHaqkFB3NtFC",
+    "name": "Venenos Psicodélicos",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/c5bc53qc3k0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/c5bc53qc3k0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ntLKJnuxXtmlmi",
+    "name": "Venlo Vintage",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-10.pmteurope.com:8040/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://stream-10.pmteurope.com:8040/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://stream-10.pmteurope.com:8040/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "nl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PnNp2C7w6qYYKU",
+    "name": "VillageRadio.Net",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ais-edge09-live365-dal02.cdnstream.com/a73319",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a73319",
+              "mount": "a73319"
+            }
+          }
+        },
+        {
+          "url": "https://streaming.live365.com/a73319",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "live365",
+            "params": {
+              "endpoint": "https://api.live365.com/station/a73319",
+              "mount": "a73319"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z6lglzcUHT1N21",
+    "name": "Vinilo ¡Tu Radio Retro!",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://panel.innovatestream.pe:10924/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "i8T053icJmTMVy",
+    "name": "Vintage 100.3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audiostreaming.luz.network/stream/14/;"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fqf6szSe2k3Qir",
+    "name": "Vintage 101.3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audiostreaming.luz.network/stream/2/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GpFzOefjwUy0Ep",
+    "name": "Vintage FM 87.8",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.radio.co/sd60e90ab1/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/sd60e90ab1/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "au",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q3aWVgAtNl6j12",
+    "name": "Vinyl Maxi FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://vinyl-maxi-fm.stream.laut.fm/vinyl-maxi-fm",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "lautfm",
+            "params": {
+              "endpoint": "https://api.laut.fm/station/vinyl-maxi-fm/current_song"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uNhBrazSs8EMx2",
+    "name": "WKM Radio 91.5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mdstrm.com/audio/5df7cf305396b836ef541c12/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FfF2KBovRT2ATz",
+    "name": "Zoe FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast.movemedia.be/zoe128",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "nld"
+    ],
+    "country": "be",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "17BFXCyqRBR4p9",
+    "name": "Радио ЗВЕЗДА",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128"
+        },
+        {
+          "url": "https://zvezda-radio128.mediacdn.ru/radio/zvezda/zvezda_128"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FAKe5DqSUvy2S7",
+    "name": "Радио Юность",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  }
+]

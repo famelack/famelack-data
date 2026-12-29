@@ -1,0 +1,95 @@
+[
+  {
+    "nanoid": "et91RjdZCc2wY0",
+    "name": "Bel'Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n23a-eu.rcs.revma.com/a7qacprtpwzuv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sHElp9ZMhChryE",
+    "name": "Guadeloupe La 1ère",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://guadeloupe.ice.infomaniak.ch/guadeloupe-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QqR3W7ZDnoyIZH",
+    "name": "Radio Shatta Movement",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream-178.zeno.fm/pbnss8oxyluuv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/pbnss8oxyluuv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dvsY2nWvqrPuHK",
+    "name": "RCI Guadeloupe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.rcs.revma.com/v4hf7bwspwzuv",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "APtbusJKvosYMh",
+    "name": "Trace FM Guadeloupe",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://n06.rcs.revma.com/nv1hu7644k0uv"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "gp",
+    "isGeoBlocked": false
+  }
+]

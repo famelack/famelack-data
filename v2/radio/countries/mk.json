@@ -1,0 +1,469 @@
+[
+  {
+    "nanoid": "IHBBu4VeQUFs2u",
+    "name": "Antenna 5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fms.off.net.mk:8000/antenna5.stream"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "clwPgwr2yAwYzT",
+    "name": "Jazz FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.jazzfm.mk/listen/jazzfm/live",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/jazzfm/live",
+              "streamUrl": "https://radio.jazzfm.mk/listen/jazzfm/live",
+              "endpoint": "https://radio.jazzfm.mk/api/nowplaying_static/jazzfm.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dudeyjFGw7VQZH",
+    "name": "Just Music Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostream.neotel.mk/justmusicradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zLYbwvx7xdVnLd",
+    "name": "Kanal 77",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocnd.mms.mk/proxy/offnet/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radiocnd.mms.mk/proxy/player/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radiocnd.mms.mk/proxy/reactradio/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "W7bCwkx7XKw8wv",
+    "name": "Kanal 103",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostream.neotel.mk/kanal103",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EsQYjAaFQOJ6Ob",
+    "name": "MRT Radio Skopje",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://vod-c57.interspace.com/channel_abr/49/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4Uv0qYYKtiMffB",
+    "name": "Radio Bar",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://visual.shoutca.st:8122/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "13ehmFMWnz1TbY",
+    "name": "Radio Buba Mara",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.bubamara.com.mk/live"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fJ0rNTFGqgYqtp",
+    "name": "Radio Bum",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://iandonov.radioca.st/;stream/1"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O7VuTxRMroEHwz",
+    "name": "Radio Fortuna",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiofortuna.ipradio.mk/;*.mp3"
+        },
+        {
+          "url": "https://radiofortuna.ipradio.mk/;*.mp3%22"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hlfg18zOFXOg3K",
+    "name": "Radio Meff",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s32.myradiostream.com:16040/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "j2LwVWJPfIj4Ti",
+    "name": "Samo MK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostream.neotel.mk/samomk",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lLnJah7uuCMZD3",
+    "name": "Sky Folk",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://eu.live.skyfolk.mk/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ilzYBIW2Y7eBPr",
+    "name": "Sky Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s1.skyradio.com.mk/;*.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Fo1Tdo190wlPGm",
+    "name": "Sky Radio Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s1.skyradio.com.mk/hits.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VyIGgNZHFWqfDy",
+    "name": "Sky Radio Retro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s1.skyradio.com.mk/retro.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S0gRlTVLISIIEE",
+    "name": "Star Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/starlive.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xvXTaVzc8nuCJp",
+    "name": "Star Radio Boemi",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/boemi.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YcwwwLAZTJ1Fwb",
+    "name": "Star Radio Ex-YU Retro",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/exyuretro.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZEADPg8yVJs6u5",
+    "name": "Star Radio MK Narodna",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/mknarodna.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "u2z2cLSWhkCciO",
+    "name": "Star Radio Plus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/starplus.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mKdKRm0V1TXbws",
+    "name": "Star Radio Urban Folk",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/narodna.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nlIxIzbs2XBXSa",
+    "name": "Star Radio World Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiostar.pro/stream/worldretro.php",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ana9OaXdpkYCxR",
+    "name": "Time FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s2.free-shoutcast.com/stream/18058",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wTKPnafPAPcZBn",
+    "name": "Urban FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://securestreams4.autopo.st:1668/stream"
+        }
+      ]
+    },
+    "languages": [
+      "mkd"
+    ],
+    "country": "mk",
+    "isGeoBlocked": false
+  }
+]

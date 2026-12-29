@@ -1,0 +1,40 @@
+[
+  {
+    "nanoid": "WyyIceDLfzzEZs",
+    "name": "BFBS Falklands",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs6.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "fk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MYKaDCM9Msl0Yc",
+    "name": "Falklands Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.broadcastradio.com:8330/flklnd"
+        },
+        {
+          "url": "https://streaming.broadcastradio.com:8332/flklnd"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "fk",
+    "isGeoBlocked": false
+  }
+]

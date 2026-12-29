@@ -1,0 +1,1939 @@
+[
+  {
+    "nanoid": "MwYUDYwoIsvpZ3",
+    "name": "Banovina Turbo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.radio-banovina.hr:7010/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qakjL8bFPG45Dj",
+    "name": "Braniteljski radio Nepokoreni grad",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s3.radio.co/se83499ee0/listen",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "radioco",
+            "params": {
+              "endpoint": "https://public.radio.co/stations/se83499ee0/status"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2XDwlLNAlxaVVQ",
+    "name": "bravo! kids",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.social3.hr/listen/bravo_kids/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/bravo_kids/stream",
+              "streamUrl": "https://audio.social3.hr/listen/bravo_kids/stream",
+              "endpoint": "https://audio.social3.hr/api/nowplaying/bravo_kids"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2EiWjNfygJ4xXs",
+    "name": "Club Music Radio - 70s 80s 90s",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7003/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QmlhBgNB9pQZ5i",
+    "name": "Club Music Radio - Cro Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7006/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gwbK0rk7m5jZAb",
+    "name": "Club Music Radio - Folk",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7001/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fi4MZu5pyvWe55",
+    "name": "Club Music Radio - Italo Disco",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7005/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "31bcD0CaBPrs4x",
+    "name": "Club Music Radio - Love Song",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7004/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7wd3RXpg9wuRQf",
+    "name": "Club Music Radio - Pop & Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7002/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cDfPyh3JF2FyW7",
+    "name": "Club Music Radio - Tambura",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:7007/;stream/1",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "UdybrAcH5pnzNf",
+    "name": "CMC Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio-stream.cmc.com.hr:9011/autodj",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radio-stream.cmc.com.hr:9011/live",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YQUjX7awu0dQaL",
+    "name": "Cro International DJ Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/t47dykadrchvv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/t47dykadrchvv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tjNrtIZpluuayp",
+    "name": "DJ Grga Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com:8430/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "biCxr0OMnRzXtE",
+    "name": "Drama Radio Dubrovnik",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/626884/stream/689500",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ER4G1yjjMc8dhG",
+    "name": "FolkyTon Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:6035/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "acAcU6G1WSINJ0",
+    "name": "Gradski Radio Belišće",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mcp1.mydataknox.com:8006/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "wqjr0eTavPmdvg",
+    "name": "HRT Glas Hrvatske",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEOFCROATIAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=VOICEOFCROATIAAAC&numberToFetch=3&eventType=track",
+              "mount": "VOICEOFCROATIAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=VOICEOFCROATIAAAC&numberToFetch=3&eventType=track",
+              "mount": "VOICEOFCROATIAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://29053.live.streamtheworld.com/VOICEOFCROATIAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=VOICEOFCROATIAAAC&numberToFetch=3&eventType=track",
+              "mount": "VOICEOFCROATIAAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HB21Dq9eZ4TanC",
+    "name": "HRT Radio 1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM1AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM1AAC"
+            }
+          }
+        },
+        {
+          "url": "https://22733.live.streamtheworld.com/PROGRAM1AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM1AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM1AAC"
+            }
+          }
+        },
+        {
+          "url": "https://27783.live.streamtheworld.com/PROGRAM1AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM1AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM1AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fzD20dFIGkimcT",
+    "name": "HRT Radio 2",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM2AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM2AAC"
+            }
+          }
+        },
+        {
+          "url": "https://25453.live.streamtheworld.com/PROGRAM2AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM2AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM2AAC"
+            }
+          }
+        },
+        {
+          "url": "https://25553.live.streamtheworld.com/PROGRAM2AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM2AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM2AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Pm9rhwXxJha1D1",
+    "name": "HRT Radio 3",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM3AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM3AAC"
+            }
+          }
+        },
+        {
+          "url": "https://25453.live.streamtheworld.com/PROGRAM3AAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PROGRAM3AAC&numberToFetch=3&eventType=track",
+              "mount": "PROGRAM3AAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DqWikoS0AgvnON",
+    "name": "HRT Radio Dubrovnik",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=DUBROVNIKAAC&numberToFetch=3&eventType=track",
+              "mount": "DUBROVNIKAAC"
+            }
+          }
+        },
+        {
+          "url": "https://22653.live.streamtheworld.com/DUBROVNIKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=DUBROVNIKAAC&numberToFetch=3&eventType=track",
+              "mount": "DUBROVNIKAAC"
+            }
+          }
+        },
+        {
+          "url": "https://22733.live.streamtheworld.com/DUBROVNIKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=DUBROVNIKAAC&numberToFetch=3&eventType=track",
+              "mount": "DUBROVNIKAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0s5FNRmk07oVzh",
+    "name": "HRT Radio Knin",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KNINAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KNINAAC&numberToFetch=3&eventType=track",
+              "mount": "KNINAAC"
+            }
+          }
+        },
+        {
+          "url": "https://25603.live.streamtheworld.com/KNINAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KNINAAC&numberToFetch=3&eventType=track",
+              "mount": "KNINAAC"
+            }
+          }
+        },
+        {
+          "url": "https://27823.live.streamtheworld.com/KNINAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=KNINAAC&numberToFetch=3&eventType=track",
+              "mount": "KNINAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kUPRkHCPn8MZCW",
+    "name": "HRT Radio Osijek",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OSIJEKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OSIJEKAAC&numberToFetch=3&eventType=track",
+              "mount": "OSIJEKAAC"
+            }
+          }
+        },
+        {
+          "url": "https://21633.live.streamtheworld.com/OSIJEKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OSIJEKAAC&numberToFetch=3&eventType=track",
+              "mount": "OSIJEKAAC"
+            }
+          }
+        },
+        {
+          "url": "https://22193.live.streamtheworld.com/OSIJEKAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=OSIJEKAAC&numberToFetch=3&eventType=track",
+              "mount": "OSIJEKAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bP83t079dPGLty",
+    "name": "HRT Radio Pula",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PULAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PULAAAC&numberToFetch=3&eventType=track",
+              "mount": "PULAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://23543.live.streamtheworld.com/PULAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PULAAAC&numberToFetch=3&eventType=track",
+              "mount": "PULAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://25633.live.streamtheworld.com/PULAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=PULAAAC&numberToFetch=3&eventType=track",
+              "mount": "PULAAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XpaK5DCH51yLYM",
+    "name": "HRT Radio Rijeka",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIJEKAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RIJEKAAAC&numberToFetch=3&eventType=track",
+              "mount": "RIJEKAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://22733.live.streamtheworld.com/RIJEKAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RIJEKAAAC&numberToFetch=3&eventType=track",
+              "mount": "RIJEKAAAC"
+            }
+          }
+        },
+        {
+          "url": "https://29083.live.streamtheworld.com/RIJEKAAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=RIJEKAAAC&numberToFetch=3&eventType=track",
+              "mount": "RIJEKAAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jeWxaxy8EDd2mq",
+    "name": "HRT Radio Sljeme",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEMEAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=SLJEMEAAC&numberToFetch=3&eventType=track",
+              "mount": "SLJEMEAAC"
+            }
+          }
+        },
+        {
+          "url": "https://25643.live.streamtheworld.com/SLJEMEAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=SLJEMEAAC&numberToFetch=3&eventType=track",
+              "mount": "SLJEMEAAC"
+            },
+            "context": {
+              "suppress": [
+                "RADIO SLJEME | HRVATSKI RADIO"
+              ]
+            }
+          }
+        },
+        {
+          "url": "https://27823.live.streamtheworld.com/SLJEMEAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=SLJEMEAAC&numberToFetch=3&eventType=track",
+              "mount": "SLJEMEAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gx0AAszJmMRYG2",
+    "name": "HRT Radio Split",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SPLITAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=SPLITAAC&numberToFetch=3&eventType=track",
+              "mount": "SPLITAAC"
+            }
+          }
+        },
+        {
+          "url": "https://21633.live.streamtheworld.com/SPLITAAC_SC"
+        },
+        {
+          "url": "https://22733.live.streamtheworld.com/SPLITAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=SPLITAAC&numberToFetch=3&eventType=track",
+              "mount": "SPLITAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XZu6TbNgd8mT5R",
+    "name": "HRT Radio Zadar",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ZADARAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ZADARAAC&numberToFetch=3&eventType=track",
+              "mount": "ZADARAAC"
+            }
+          }
+        },
+        {
+          "url": "https://25553.live.streamtheworld.com/ZADARAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ZADARAAC&numberToFetch=3&eventType=track",
+              "mount": "ZADARAAC"
+            }
+          }
+        },
+        {
+          "url": "https://27863.live.streamtheworld.com/ZADARAAC_SC",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "triton",
+            "params": {
+              "endpoint": "https://np.tritondigital.com/public/nowplaying?mountName=ZADARAAC&numberToFetch=3&eventType=track",
+              "mount": "ZADARAAC"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vquEV5RSgSZ884",
+    "name": "Hrvatski Katolički Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.hkr.hr:8000/hkr.mp3"
+        },
+        {
+          "url": "https://stream.hkr.hr/hkr.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8t4jHNL3INqtZL",
+    "name": "Hrvatski Radio Vukovar",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.hrv.hr:8000/hrv"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VLlkKsapHvYLs8",
+    "name": "Just Rock Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/pdkt234k698uv.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/pdkt234k698uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Z7940CUsAH6iPG",
+    "name": "KLFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://klfmorgborg.radioca.st/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QUwrYkWv7ONruP",
+    "name": "Online Radio Kneginec",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/yetzdv442k8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/yetzdv442k8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dnYJwBeQwlHGDe",
+    "name": "Otvoreni Chill",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.otvoreni.hr/chill"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q2OgRZAbqVkwPr",
+    "name": "Otvoreni Fitness",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.otvoreni.hr/fitness"
+        },
+        {
+          "url": "https://stream2.otvoreni.hr/fitness"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hIyqZxTCL1mYHG",
+    "name": "Otvoreni Hot",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.otvoreni.hr/hot"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gDdrQVDZs6Jj9E",
+    "name": "Otvoreni Love",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.otvoreni.hr/love"
+        },
+        {
+          "url": "https://stream2.otvoreni.hr/love"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WhVIabZKklnTY0",
+    "name": "Otvoreni Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.otvoreni.hr/otvoreni"
+        },
+        {
+          "url": "https://stream.otvoreni.hr/stream48"
+        },
+        {
+          "url": "https://stream2.otvoreni.hr/otvoreni"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9sZZWOUA8MLiZ9",
+    "name": "Poslovni FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:2665/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://ec2s.crolive.com.hr:2665/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://ec2s.crolive.com.hr:2665/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kMyV8u6RAW6uXo",
+    "name": "Radio 101",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio101.hr:9531/stream.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1yibmQaKFU3fUi",
+    "name": "Radio 101 Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.radio101.hr:8010/;",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6U0lnU1QIVjZBu",
+    "name": "Radio 105 Selnica",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://azuracast.novi-net.net/radio/8050/radio105.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2P3efw9yaznrmf",
+    "name": "Radio Baranja",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.iqstreaming.com:2020/stream/radio_baranja/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "020tniZRgxq36S",
+    "name": "Radio BNM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://onlineradiobox.com/json/hr/bnm/play",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "35HxzZm2l824PF",
+    "name": "Radio Boom Hits",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/7n7hwy8s9k0uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/7n7hwy8s9k0uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ekLYpQ0Uhm7U0R",
+    "name": "Radio Centar Poreč",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radiocentar.hr:8282/mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://radiocentar.hr:8282/stream.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S1My599HPic6G6",
+    "name": "Radio Đakovo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:8305/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "balW8LZ0rfC1MF",
+    "name": "Radio Drniš",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:2415/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FUY9OkdMfDMoYz",
+    "name": "Radio Grubišno Polje",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:8215/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NbrIN14nv18eDD",
+    "name": "Radio Jaska",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://uk1.streamingpulse.com/ssl/RadioJaska",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "6XHz6K81EYgViB",
+    "name": "Radio Kaj",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "m6LIG7DWBydmIw",
+    "name": "Radio Kampus",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.alter-media.hr:7016/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "F6iaAQDMSpGwje",
+    "name": "Radio Križevci 96.6 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.iqstreaming.com:8048/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Gy63BgOsn2Kcvc",
+    "name": "Radio Krka",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cmr-hosting.com/9700/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bfJuK6DOpoNfL4",
+    "name": "Radio Maestral",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:1630/stream"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KplklZgtg6Iuvd",
+    "name": "Radio Max",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://azuracast.novi-net.net/listen/radiomax/radiomax.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radiomax/radiomax.aac",
+              "streamUrl": "https://azuracast.novi-net.net/listen/radiomax/radiomax.aac",
+              "endpoint": "https://azuracast.novi-net.net/api/nowplaying_static/radiomax.json"
+            },
+            "context": {
+              "suppress": [
+                "RadioMax"
+              ]
+            }
+          }
+        },
+        {
+          "url": "https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/radiomax/radiomax.mp3",
+              "streamUrl": "https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3",
+              "endpoint": "https://azuracast.novi-net.net/api/nowplaying/radiomax"
+            },
+            "context": {
+              "suppress": [
+                "RadioMax"
+              ]
+            }
+          }
+        },
+        {
+          "url": "https://azuracast.novi-net.net/radio/8010/radiomax.aac",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "0qMCniaeMxno4Y",
+    "name": "Radio Max 99.3 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://azuracast.novi-net.net/listen/radiomax/radiomax.aac"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PHyw35HL8fAJTJ",
+    "name": "Radio Megaton",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://chopin.bizmusic.net/radio/8030/radio.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "endpoint": "https://chopin.bizmusic.net/api/nowplaying",
+              "variant": "list",
+              "streamUrl": "https://chopin.bizmusic.net/radio/8030/radio.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VbE3cjXw4oEuYK",
+    "name": "Radio NU - Thompson 24/7",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://slusaj.hr:10446/stream",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GgBDdTEfmfuiv5",
+    "name": "Radio OK",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.iqstreaming.com:8014/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zvNAZ8mEBaolxH",
+    "name": "Radio Orahovica 95.7 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:2595/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rTsug8N6ieP4w5",
+    "name": "Radio Prolaznik",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.ssl-stream.com/prolaznik",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ffswj05Rlghaa7",
+    "name": "Radio Ritam",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:8455/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bBZSGA6ZO2vdqI",
+    "name": "Radio Rojc",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lUQveWWvwZWqCR",
+    "name": "Radio Sova",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://evcast.mediacp.eu:1960/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://evcast.mediacp.eu:1960/status-json.xsl",
+              "mount": "/stream",
+              "streamUrl": "https://evcast.mediacp.eu:1960/stream"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hHpcoeIkV8r5PH",
+    "name": "Radio Sunce",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://shoutcast.pondi.hr:8002/;*.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9huibB6VQFdQjl",
+    "name": "Radio Techno Dance",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.zeno.fm/8d2pyzm5wp8uv",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/8d2pyzm5wp8uv"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9uKFd6KpO6Bjxn",
+    "name": "Radio Tranzistor",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr/tranzistor",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iVaHFtbXZOtOkd",
+    "name": "Radio Vinkovci",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://onlineradiobox.com/json/hr/vinkovci/play"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GTKwkQ9bANoWNR",
+    "name": "Radio Zelina 92.9 FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:1690/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "qUu0n3pviA1tMH",
+    "name": "Replay News",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5uPnx6Xe0bkBG4",
+    "name": "Slavonski Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:8035/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YqmdNGhK0YeZlk",
+    "name": "Super Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mcp1.mydataknox.com:8010/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "toPhAmzyw159oT",
+    "name": "Tamburaški Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://listen.radioking.com/radio/552965/stream/612287",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "01QlQpbVZMsqQa",
+    "name": "Top Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://c5.hostingcentar.com/streams/topradio",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "l4pTK7eyhS1hrF",
+    "name": "Top Radio Gold",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.social3.hr/listen/top_radio_gold/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/top_radio_gold/stream",
+              "streamUrl": "https://audio.social3.hr/listen/top_radio_gold/stream",
+              "endpoint": "https://audio.social3.hr/api/nowplaying_static/top_radio_gold.json"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pTRNVCyw7cM9K2",
+    "name": "Top Radio Pop",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.social3.hr/listen/top_radio_pop/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/top_radio_pop/stream",
+              "streamUrl": "https://audio.social3.hr/listen/top_radio_pop/stream",
+              "endpoint": "https://audio.social3.hr/api/nowplaying/top_radio_pop"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Um5ZzS56B5LuBh",
+    "name": "Top Radio Rock",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.social3.hr/listen/top_radio_rock/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/top_radio_rock/stream",
+              "streamUrl": "https://audio.social3.hr/listen/top_radio_rock/stream",
+              "endpoint": "https://audio.social3.hr/api/nowplaying/top_radio_rock"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "P5RlaF6vrdnMFn",
+    "name": "Top Radio Yugo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://audio.social3.hr/listen/top_exyu/stream",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "azuracast",
+            "params": {
+              "mount": "/listen/top_exyu/stream",
+              "streamUrl": "https://audio.social3.hr/listen/top_exyu/stream",
+              "endpoint": "https://audio.social3.hr/api/nowplaying/top_exyu"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5GcxaL24s9OVSf",
+    "name": "Yammat FM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.yammat.fm/radio/8000/yammat.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EX4QFk00o7gekH",
+    "name": "Zagorski radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://s8.iqstreaming.com:2020/stream/zagorski/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8vVaJR0DTCuOXD",
+    "name": "ZFM",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://ec2s.crolive.com.hr:7015/stream"
+        }
+      ]
+    },
+    "languages": [
+      "hrv"
+    ],
+    "country": "hr",
+    "isGeoBlocked": false
+  }
+]
