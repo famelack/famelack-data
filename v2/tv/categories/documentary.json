@@ -37,9 +37,6 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
-        },
-        {
           "url": "https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8"
         }
       ]
@@ -350,9 +347,6 @@
           "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896029/hls/master.m3u8?ads.xumo_channelId=88896029"
         },
         {
-          "url": "https://pb-cpf6bqkmt2btj.akamaized.net/master.m3u8"
-        },
-        {
           "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007"
         }
       ]
@@ -576,22 +570,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OdnRloFb9PVDPW",
-    "name": "History Asia",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856"
-        }
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "HZEhjsWnhssch2",
     "name": "History Hit",
     "sources": {
@@ -612,22 +590,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "mlcGRJO5HKODge",
-    "name": "History Latin America Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/history/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "IweKaw5SjiSSz1",
@@ -1145,6 +1107,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "C9r0nQTewOjHW3",
+    "name": "RL PRO TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cd",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Slt5syXsekpkl9",
     "name": "RT Documentary English",
     "sources": {
@@ -1246,6 +1224,22 @@
       "streams": [
         {
           "url": "https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BTeDWeKiaGSnnq",
+    "name": "Throng Discover",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tv.tensorust.com/live/master.m3u8"
         }
       ]
     },

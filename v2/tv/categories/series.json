@@ -158,9 +158,6 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/amcseries/index.m3u8"
-        },
-        {
           "url": "https://streaming.onnethn.com/AMC/playlist.m3u8"
         }
       ]
@@ -243,6 +240,22 @@
     ],
     "country": "br",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "ejCFWcW34VR0uG",
+    "name": "AXN Asia Singapore",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.msnetworks.net/axn/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "o0UvEWQ7gtWbCm",
@@ -597,6 +610,9 @@
       "streams": [
         {
           "url": "https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8"
+        },
+        {
+          "url": "https://streaming.onnethn.com/EUROPA/playlist.m3u8"
         }
       ]
     },
@@ -612,7 +628,7 @@
     "name": "Farscape",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/tzPYV721elA"
+        "https://www.youtube-nocookie.com/embed/XHCaPNvPfhk"
       ]
     },
     "languages": [
@@ -756,23 +772,7 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/hbo2/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "qr5SJlcRAJmYsA",
-    "name": "HBO Xtreme Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8"
+          "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8"
         }
       ]
     },
@@ -819,22 +819,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "IzIeB6PQT3Mcyn",
-    "name": "HTV3",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=192"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "9IlfLSM7VoPFbk",
@@ -908,7 +892,7 @@
     "name": "Land Of The Lost",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Z3gPMwycfKw"
+        "https://www.youtube-nocookie.com/embed/MboiTHiPbKE"
       ]
     },
     "languages": [
@@ -1105,22 +1089,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "fvdk4Kaaoqz9LQ",
-    "name": "ON Cine",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=176"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0I5jwlqJM2NZmX",
     "name": "On Patrol: Live",
     "sources": {
@@ -1273,6 +1241,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "8RwRD5hQVlFKmk",
+    "name": "REDE SBC",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "BfRApM9W5b36oN",
     "name": "REV'N Action",
     "sources": {
@@ -1329,7 +1313,7 @@
     "name": "Shout! Studios: Dennis the Menace",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/tJSiI34I8gA"
+        "https://www.youtube-nocookie.com/embed/tHyq20N8JHc"
       ]
     },
     "languages": [
@@ -1441,22 +1425,6 @@
       "spa"
     ],
     "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jwks7n28SQBw5S",
-    "name": "Star Channel Latin America Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/starchannel/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1662,19 +1630,20 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NgeCHlAsCCQwzp",
-    "name": "TNT Series Latin America Panregional",
+    "nanoid": "5eoaBhubotR3xE",
+    "name": "TNT Series Latin America Mexico",
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/tntseries/index.m3u8"
+          "url": "https://streaming.onnethn.com/TNT_SERIES/index.m3u8"
         }
       ]
     },
     "languages": [
+      "eng",
       "spa"
     ],
-    "country": "us",
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -1701,7 +1670,7 @@
     "name": "TokuSHOUTsu: Kamen Rider Ryuki",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kZbiRrpvpO8"
+        "https://www.youtube-nocookie.com/embed/TRajqdX4uMY"
       ]
     },
     "languages": [
@@ -1890,6 +1859,22 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4tN5nUxcAqYPgp",
+    "name": "Zee Alwan",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "ae",
     "isGeoBlocked": false
   },
   {

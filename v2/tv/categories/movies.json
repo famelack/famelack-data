@@ -150,6 +150,9 @@
       "streams": [
         {
           "url": "https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8"
+        },
+        {
+          "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8"
         }
       ]
     },
@@ -204,22 +207,6 @@
       "spa"
     ],
     "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "P42ZZXgguOWeVe",
-    "name": "AMC Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/amc/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -576,19 +563,35 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "E69efmXbpavMgE",
-    "name": "AXN Latin America Andes",
+    "nanoid": "qS9h25t8tf42wr",
+    "name": "Aurora Media Films",
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/axn/index.m3u8"
+          "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
         }
       ]
     },
     "languages": [
       "spa"
     ],
-    "country": "us",
+    "country": "gt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ejCFWcW34VR0uG",
+    "name": "AXN Asia Singapore",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.msnetworks.net/axn/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "sg",
     "isGeoBlocked": false
   },
   {
@@ -775,6 +778,23 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "3pQTDpQw05VKHc",
+    "name": "Cine Mexicano",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "6h59DxtixgipIc",
     "name": "Cine Nanar",
     "sources": {
@@ -858,22 +878,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "L4R1E8wNZOzIjT",
-    "name": "Cinecanal Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Jr6hadSYElzOYh",
     "name": "CineLatino",
     "sources": {
@@ -910,9 +914,6 @@
     "name": "Cinemax Latin America",
     "sources": {
       "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8"
-        },
         {
           "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8"
         }
@@ -989,22 +990,6 @@
       "spa"
     ],
     "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "U6XZKfdXtpKSH7",
-    "name": "De Pelicula Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/depelicula/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -1150,7 +1135,7 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8"
+          "url": "https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8"
         }
       ]
     },
@@ -1583,7 +1568,7 @@
           "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
         },
         {
-          "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
+          "url": "https://tvsen6.aynaott.com/hKrngve2/index.m3u8"
         }
       ]
     },
@@ -1656,7 +1641,7 @@
           "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8"
         },
         {
-          "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
+          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
         }
       ]
     },
@@ -1715,7 +1700,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "fROG7Xv2Vlx2Vb",
@@ -1734,7 +1719,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "MFgXSbluyVC307",
@@ -1756,12 +1741,28 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "7Hsc69UuEllEuA",
+    "name": "Harbin Movie Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jMajOHWjzDHSSI",
     "name": "HBO 2 Latin America",
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/hbo2/index.m3u8"
+          "url": "https://streaming.onnethn.com/HBO2/playlist.m3u8"
         }
       ]
     },
@@ -1777,58 +1778,7 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"
-        },
-        {
           "url": "https://streaming.onnethn.com/HBO/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "oNYe2BSjQcCnsI",
-    "name": "HBO Signature Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qr5SJlcRAJmYsA",
-    "name": "HBO Xtreme Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "a5GAssbldyRmsm",
-    "name": "HBO+ Latin America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
         }
       ]
     },
@@ -2098,6 +2048,22 @@
       "por"
     ],
     "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sAbR7bvxYpt3dh",
+    "name": "Lollywood HD TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cd",
     "isGeoBlocked": false
   },
   {
@@ -2432,6 +2398,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "tgc5P91G3VXUrb",
+    "name": "MultiPremier",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "y7lSiRfLjJWgvc",
     "name": "Muzhskoy",
     "sources": {
@@ -2582,22 +2564,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mhvyiXoz4qgSYK",
-    "name": "ON Movies",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=181"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -2850,6 +2816,22 @@
       "tam"
     ],
     "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8RwRD5hQVlFKmk",
+    "name": "REDE SBC",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "br",
     "isGeoBlocked": false
   },
   {
@@ -3128,9 +3110,6 @@
       "streams": [
         {
           "url": "https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8"
-        },
-        {
-          "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8"
         }
       ]
     },
@@ -3227,22 +3206,6 @@
       "spa"
     ],
     "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Jwks7n28SQBw5S",
-    "name": "Star Channel Latin America Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/starchannel/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -3485,22 +3448,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iVvd7njNLy7w1d",
-    "name": "Warner Channel Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZhCUVwbnjNLKS9",
     "name": "Watch it Scream!",
     "sources": {
@@ -3643,6 +3590,22 @@
     ],
     "country": "in",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BC8lHGBUYR1VVA",
+    "name": "Zee Aflam",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "ae",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "JsbwFfNdUCfjhv",

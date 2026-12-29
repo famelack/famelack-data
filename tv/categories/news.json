@@ -61,25 +61,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "wyDPdeLY6Tg0Hc",
-    "name": "4TV News",
-    "sources": {
-      "streams": [
-        "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
-      ]
-    },
-    "languages": [
-      "urd"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "IizLYzsxKE01t8",
     "name": "5 канал",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/WJsZDC42fF4"
+        "https://www.youtube-nocookie.com/embed/3bbPiEAYPi0"
       ]
     },
     "languages": [
@@ -93,6 +79,7 @@
     "name": "6 TV Telugu",
     "sources": {
       "streams": [
+        "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
         "https://yuppparoriglin.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
       ]
     },
@@ -243,7 +230,7 @@
         "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/SrMCxUo1lrA"
+        "https://www.youtube-nocookie.com/embed/mezEebaFpS0"
       ]
     },
     "languages": [
@@ -257,8 +244,7 @@
     "name": "24 TV",
     "sources": {
       "streams": [
-        "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
-        "https://tv.ensonhaber.com/tv24/tv24.m3u8"
+        "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/qFKEi2BqHYc"
@@ -402,8 +388,7 @@
     "name": "A Haber",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/LQwQwLysG2c"
@@ -539,14 +524,15 @@
   },
   {
     "nanoid": "Zpcb6dPZj431wJ",
-    "name": "Abante TV",
+    "name": "Abante News TV",
     "sources": {
       "streams": [
         "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "fil"
     ],
     "country": "ph",
     "isGeoBlocked": false
@@ -841,8 +827,8 @@
     "sources": {
       "streams": [
         "https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8",
-        "https://fta.ektv.in/live/687/master.m3u8",
-        "https://cdn.pishow.tv/ott/live/407/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/407/master.m3u8",
+        "https://fta.ektv.in/live/687/master.m3u8"
       ]
     },
     "languages": [
@@ -983,20 +969,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "mERwdxTysvLwsP",
-    "name": "ACN TV",
-    "sources": {
-      "streams": [
-        "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "cm",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5OMRq0f5EVNrGL",
     "name": "Actualidad 360",
     "sources": {
@@ -1009,20 +981,6 @@
     ],
     "country": "es",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "dKvffVf67Ibo9n",
-    "name": "Acustik TV",
-    "sources": {
-      "streams": [
-        "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "6AYObDCpHjAFK9",
@@ -1057,7 +1015,7 @@
     "name": "adn40Mx",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PC8nOb8cTNg"
+        "https://www.youtube-nocookie.com/embed/6EDxM6A8A10"
       ]
     },
     "languages": [
@@ -1122,20 +1080,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mnVBWlVT6nGvWt",
-    "name": "Africa Independent Television",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/YAoXXLJegBg"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ng",
     "isGeoBlocked": false
   },
   {
@@ -1782,17 +1726,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bEPmjBfnKEFfXC",
-    "name": "America's Voice",
+    "nanoid": "rV3PnagTGFyPHD",
+    "name": "Alzarga TV",
     "sources": {
       "streams": [
-        "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8"
+        "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "ara"
     ],
-    "country": "us",
+    "country": "sd",
     "isGeoBlocked": false
   },
   {
@@ -1873,7 +1817,7 @@
     "name": "ANI News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Y2utL3MKNNA"
+        "https://www.youtube-nocookie.com/embed/qdIx5mP4S-Q"
       ]
     },
     "languages": [
@@ -2041,34 +1985,56 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HeXayd4ifeh0ao",
-    "name": "Arirang TV",
+    "nanoid": "QSUS0l2NjAnDsk",
+    "name": "Arirang TV Korea",
     "sources": {
       "streams": [
-        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
-        "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/hvVlyZ5GiE8"
+        "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "kor"
     ],
     "country": "kr",
     "isGeoBlocked": false
   },
   {
     "nanoid": "MLoSafen2Et7rW",
-    "name": "Arirang UN",
+    "name": "Arirang TV UN",
     "sources": {
       "streams": [
         "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HeXayd4ifeh0ao",
+    "name": "Arirang TV World",
+    "sources": {
+      "streams": [
+        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hvVlyZ5GiE8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng",
+      "ind",
+      "kor",
+      "rus",
+      "spa",
+      "zho"
     ],
     "country": "kr",
     "isGeoBlocked": false
@@ -2093,6 +2059,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/5FW9ZVMR_7M"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "snzVRw31EQRlDo",
+    "name": "ARY News",
+    "sources": {
+      "streams": [
+        "https://live.msnetworks.net/ary-news/master.m3u8"
       ]
     },
     "languages": [
@@ -2142,20 +2122,6 @@
       "ara"
     ],
     "country": "ae",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Tl12ojqlqKkMqp",
-    "name": "Asharq Radio",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
     "isGeoBlocked": false
   },
   {
@@ -2314,7 +2280,7 @@
     "name": "Awaz Tv News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-HCnCxqqBgU"
+        "https://www.youtube-nocookie.com/embed/XDPGioM4ifE"
       ]
     },
     "languages": [
@@ -2328,7 +2294,7 @@
     "name": "B SMART",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aVC3RF-PoIg"
+        "https://www.youtube-nocookie.com/embed/uaSYUdNTNhc"
       ]
     },
     "languages": [
@@ -2360,7 +2326,7 @@
         "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/mvp2P9F5Zbo"
+        "https://www.youtube-nocookie.com/embed/H4mxIkajlZA"
       ]
     },
     "languages": [
@@ -2368,6 +2334,20 @@
     ],
     "country": "az",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KhnM4S53bCT3Jr",
+    "name": "Balafon TV",
+    "sources": {
+      "streams": [
+        "https://broadcasting-channels.com:9044/hls/test.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cm",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "j2PgsomcP8w7Zc",
@@ -2397,6 +2377,20 @@
       "hin"
     ],
     "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NpgNIT1Vg8Pkxb",
+    "name": "Baraka Television",
+    "sources": {
+      "streams": [
+        "https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cd",
     "isGeoBlocked": false
   },
   {
@@ -2511,7 +2505,6 @@
     "name": "Belarus-24",
     "sources": {
       "streams": [
-        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
         "https://streaming.thestream.cyou/live/7003.m3u8"
       ]
     },
@@ -2763,6 +2756,7 @@
     "name": "Bharat Samachar",
     "sources": {
       "streams": [
+        "https://idvd.multitvsolution.com/idvo/bharatsamachar.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/fta/bharatsamachar/playlist.m3u8"
       ]
     },
@@ -2823,7 +2817,7 @@
     "name": "Big TV 24x7",
     "sources": {
       "streams": [
-        "https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=6a018358bef4d2cefe00ad63",
+        "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6a018358bef4d2cefe00ad63",
         "https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8",
         "https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8"
       ]
@@ -2868,7 +2862,7 @@
     "name": "Biznes TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/olB4TNoVeyc"
+        "https://www.youtube-nocookie.com/embed/AmWYldMblvc"
       ]
     },
     "languages": [
@@ -3083,7 +3077,7 @@
         "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IbeVlfPjNVY"
+        "https://www.youtube-nocookie.com/embed/k2-2zrEPtuE"
       ]
     },
     "languages": [
@@ -3356,9 +3350,6 @@
       "streams": [
         "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8",
         "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/x428c8NKic8"
       ]
     },
     "languages": [
@@ -3543,6 +3534,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "HWaY4PvApDJTzN",
+    "name": "CGTN Europe",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/2ySVxDtsRHA"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "sgEf7rAVkwQW3T",
     "name": "CGTN French",
     "sources": {
@@ -3582,15 +3587,26 @@
     "sources": {
       "streams": [
         "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
-        "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
-        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/c-r2jkvdRy4"
+        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
+        "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
       ]
     },
     "languages": [
       "spa"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3YLUOmUXab6qKH",
+    "name": "Changsha News Channel",
+    "sources": {
+      "streams": [
+        "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo"
+      ]
+    },
+    "languages": [
+      "zho"
     ],
     "country": "cn",
     "isGeoBlocked": false
@@ -3639,28 +3655,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RMJta2uB0RhiFk",
-    "name": "Channel One",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/WO_BFTCvgQI"
-      ]
-    },
-    "languages": [
-      "fas"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "wvAfxSiJHCHWj1",
     "name": "Channel8",
     "sources": {
       "streams": [
         "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/6QGoX8rVsVY"
       ]
     },
     "languages": [
@@ -3749,7 +3748,7 @@
     "name": "CHV Noticias",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/IlmxECfZbvk"
+        "https://www.youtube-nocookie.com/embed/5eZGpwZyJB8"
       ]
     },
     "languages": [
@@ -3777,7 +3776,7 @@
     "name": "City 41",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-KwehJjzksw"
+        "https://www.youtube-nocookie.com/embed/E9cqTX24Vjw"
       ]
     },
     "languages": [
@@ -3792,7 +3791,7 @@
     "name": "City 42",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oIws-bUt1-A"
+        "https://www.youtube-nocookie.com/embed/3WAoeuGVBFA"
       ]
     },
     "languages": [
@@ -3872,6 +3871,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "qyYilapMZm7B1R",
+    "name": "Club TV",
+    "sources": {
+      "streams": [
+        "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gS3BIgZPeKUpbg",
     "name": "CNA",
     "sources": {
@@ -3904,7 +3917,6 @@
     "name": "CNA International",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=112",
         "https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8"
       ],
       "youtube": [
@@ -3989,6 +4001,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4EvTOsIv6UsT6I",
+    "name": "CNM Noticias",
+    "sources": {
+      "streams": [
+        "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "6FLFfPAcHyrZYX",
     "name": "CNN",
     "sources": {
@@ -4011,7 +4037,7 @@
         "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oTGCEWA32lc"
+        "https://www.youtube-nocookie.com/embed/9Vvs1R9SAlM"
       ]
     },
     "languages": [
@@ -4413,6 +4439,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mxpvI5Qy87eBeF",
+    "name": "DBC News",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/VugdU1G5OiA"
+      ]
+    },
+    "languages": [
+      "ben"
+    ],
+    "country": "bd",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WpcybxbE1ymavG",
     "name": "DD Mizoram",
     "sources": {
@@ -4465,7 +4505,7 @@
     "name": "Desh TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/XndXgaOgmms"
+        "https://www.youtube-nocookie.com/embed/9FjNEp6j-nA"
       ]
     },
     "languages": [
@@ -4479,7 +4519,7 @@
     "name": "DGV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dPBenTQYRv4"
+        "https://www.youtube-nocookie.com/embed/ItXAaeZDZxU"
       ]
     },
     "languages": [
@@ -4565,8 +4605,8 @@
     "name": "Dong Nai TV 1",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=53",
-        "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
+        "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
+        "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8"
       ]
     },
     "languages": [
@@ -4609,6 +4649,7 @@
     "sources": {
       "streams": [
         "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+        "https://live.msnetworks.net/dunya-news/master.m3u8",
         "https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
       ],
       "youtube": [
@@ -4674,7 +4715,7 @@
       "streams": [
         "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
         "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-        "https://freem3u.xyz/api/live/play.m3u8?vid=109"
+        "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/LuKwFajn37U"
@@ -4764,20 +4805,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EAo4mtnCLeVYjZ",
-    "name": "E! Latin America South",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/entertainment/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "zHfJMORTmUY70P",
     "name": "Ecotel TV",
     "sources": {
@@ -4820,20 +4847,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "d1zZ7ktwxyzgCR",
-    "name": "Ekamra Bharat Odia",
-    "sources": {
-      "streams": [
-        "https://live.ekamraott.com/bharat/bharat/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ori"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Lq7ZGbUz74iICx",
     "name": "Ekattor TV",
     "sources": {
@@ -4866,7 +4879,7 @@
     "name": "EKOTÜRK TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_wRlCrYsZrs"
+        "https://www.youtube-nocookie.com/embed/GV87ZfmQD5k"
       ]
     },
     "languages": [
@@ -4922,7 +4935,7 @@
     "name": "El Once Radio",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/lh4wNpPVQe8"
+        "https://www.youtube-nocookie.com/embed/a8rqIbngmIw"
       ]
     },
     "languages": [
@@ -4936,7 +4949,7 @@
     "name": "El Once TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/eBx_6EaVSWg"
+        "https://www.youtube-nocookie.com/embed/vHwZP8TkRJ0"
       ]
     },
     "languages": [
@@ -4979,20 +4992,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/Vh8xmLBJtR8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rvSLmYJvnwZ691",
-    "name": "El Tres TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/VahcB6i7OMA"
       ]
     },
     "languages": [
@@ -5302,7 +5301,7 @@
     "name": "eXtra news",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Y0qnNZq8Abw"
+        "https://www.youtube-nocookie.com/embed/pn2s1roR1wI"
       ]
     },
     "languages": [
@@ -5477,7 +5476,7 @@
       "streams": [
         "https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8",
         "https://france24.lls.pbs.org/index.m3u8",
-        "https://freem3u.xyz/api/live/play.m3u8?vid=96"
+        "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/HvZt-nh9sGg"
@@ -5513,9 +5512,9 @@
     "name": "France 24 French",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
         "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
-        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8"
+        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8",
+        "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_900.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/a47ckXKZjxI"
@@ -5652,6 +5651,9 @@
     "nanoid": "sXurp6gUH8Pw6C",
     "name": "Geo News",
     "sources": {
+      "streams": [
+        "https://live.msnetworks.net/geo-news/master.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/t3fvgmDDmdc"
       ]
@@ -5855,8 +5857,8 @@
     "name": "Gujarat First",
     "sources": {
       "streams": [
-        "https://live1.ottlive.co.in/gujaratfirst/index.m3u8",
         "https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8",
+        "https://live1.ottlive.co.in/gujaratfirst/index.m3u8",
         "https://samitaorigin.tangotv.in/GUJARATFIRST/SAMITAORIGIN/index.m3u8"
       ]
     },
@@ -5879,20 +5881,6 @@
       "pan"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "DuAbdSsAdwmefq",
-    "name": "Guneydogu TV",
-    "sources": {
-      "streams": [
-        "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
     "isGeoBlocked": false
   },
   {
@@ -6017,11 +6005,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "f1nxbKF3lgdEIT",
+    "name": "Harbin Comprehensive News Channel",
+    "sources": {
+      "streams": [
+        "https://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "EJU67zKw2oX8W5",
     "name": "HBC Hokkaido News 24",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/wyoiftOjZ1s"
+        "https://www.youtube-nocookie.com/embed/crScpElFRTY"
       ]
     },
     "languages": [
@@ -6206,20 +6208,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tZZYFUzbbvaZ5U",
-    "name": "HTV9",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=194"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "bcWZubwXCDYGNf",
     "name": "Hum News",
     "sources": {
@@ -6252,7 +6240,7 @@
     "name": "I24 News English",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/lUk_XQtSP6U"
+        "https://www.youtube-nocookie.com/embed/KmF6YzhJfvk"
       ]
     },
     "languages": [
@@ -6382,7 +6370,7 @@
     "name": "Imagen Multicast",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/buUzU2pvaxY"
+        "https://www.youtube-nocookie.com/embed/RsJjYGJaxmg"
       ]
     },
     "languages": [
@@ -6410,7 +6398,6 @@
     "name": "Ind 24",
     "sources": {
       "streams": [
-        "https://livestream.jswk.online/ind24/live/index.m3u8",
         "https://fta.ektv.in/live/98/98_0.m3u8"
       ]
     },
@@ -6655,7 +6642,7 @@
     "name": "Indian Market Prices",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JbpUKXi-DwE"
+        "https://www.youtube-nocookie.com/embed/46oVUejEqEE"
       ]
     },
     "languages": [
@@ -6804,7 +6791,7 @@
     "name": "Jamuna TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Oy9oIHgXssI"
+        "https://www.youtube-nocookie.com/embed/oMEN4rhz-Zc"
       ]
     },
     "languages": [
@@ -6868,7 +6855,7 @@
     "name": "JapaNews24",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/fGL7aBukD3E"
+        "https://www.youtube-nocookie.com/embed/c_fFkLfM1f0"
       ]
     },
     "languages": [
@@ -6906,11 +6893,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5uGhvob0v0qr3L",
+    "name": "JoyNews",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/MHFpXY4d_LI"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "gh",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "lwmY0Z7pYKqTi3",
     "name": "JTBC News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1804rj-lPTY"
+        "https://www.youtube-nocookie.com/embed/iFQHONAvgPE"
       ]
     },
     "languages": [
@@ -6981,20 +6982,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "o8qSomL2FFW7J9",
-    "name": "Kalaignar TV News",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/2kg2m5DJtzA"
-      ]
-    },
-    "languages": [
-      "tam"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qNWptLC1PMsXZE",
     "name": "Kalinga TV",
     "sources": {
@@ -7004,7 +6991,7 @@
         "https://cdn.pishow.tv/ott/live/1470/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DufNk-3zm2g"
+        "https://www.youtube-nocookie.com/embed/2rrlJZiltVw"
       ]
     },
     "languages": [
@@ -7122,7 +7109,7 @@
     "name": "KBS News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DVxetlpBdCg"
+        "https://www.youtube-nocookie.com/embed/Rvax7jfj6lg"
       ]
     },
     "languages": [
@@ -7229,7 +7216,7 @@
     "name": "KOMPASTV JAWA TIMUR",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/B435c4cADDI"
+        "https://www.youtube-nocookie.com/embed/GUn4VTswBsY"
       ]
     },
     "languages": [
@@ -7314,27 +7301,13 @@
     "name": "KTN News Kenya",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8ptxgAEhUFM"
+        "https://www.youtube-nocookie.com/embed/jnqEb8_IH_A"
       ]
     },
     "languages": [
       "swa"
     ],
     "country": "ke",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "LzPSde42sWQjeB",
-    "name": "KTN NEWS TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/zAqCazGAimg"
-      ]
-    },
-    "languages": [
-      "snd"
-    ],
-    "country": "pk",
     "isGeoBlocked": false
   },
   {
@@ -7370,7 +7343,7 @@
     "name": "KTV 2",
     "sources": {
       "streams": [
-        "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8"
+        "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -7384,8 +7357,8 @@
     "name": "KTV News",
     "sources": {
       "streams": [
-        "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
-        "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8"
+        "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8",
+        "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -7399,7 +7372,7 @@
     "name": "KumudamNews",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/lueiIfIkYoM"
+        "https://www.youtube-nocookie.com/embed/ALGlCF40NIA"
       ]
     },
     "languages": [
@@ -7763,7 +7736,8 @@
     "name": "Local Now",
     "sources": {
       "streams": [
-        "https://localnow-vizio.amagi.tv/playlist.m3u8"
+        "https://localnow-vizio.amagi.tv/playlist.m3u8",
+        "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8"
       ]
     },
     "languages": [
@@ -7956,7 +7930,7 @@
       "streams": [
         "https://mumt04.tangotv.in/m18aqlK4MALAIMURASUSEITHIGAL/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1606/master.m3u8",
-        "https://fta.ektv.in/live/690/master.m3u8"
+        "https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -8021,7 +7995,7 @@
         "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mathrubhuminews_nim_https/110322/mathrubhuminews/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0PkesFqaA5g"
+        "https://www.youtube-nocookie.com/embed/2OnrC3kT4wQ"
       ]
     },
     "languages": [
@@ -8282,7 +8256,7 @@
     "name": "Mirame TV",
     "sources": {
       "streams": [
-        "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1"
+        "https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696"
       ]
     },
     "languages": [
@@ -8300,7 +8274,7 @@
         "https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8M6T07gN8w0"
+        "https://www.youtube-nocookie.com/embed/ClyUKDaEHdI"
       ]
     },
     "languages": [
@@ -8372,7 +8346,7 @@
     "name": "MRO",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/yGV0NrhC8Xs"
+        "https://www.youtube-nocookie.com/embed/p9wdUJmQTxA"
       ]
     },
     "languages": [
@@ -8468,20 +8442,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dm1aFguTzJoeDM",
-    "name": "NAN TV",
-    "sources": {
-      "streams": [
-        "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ben"
-    ],
-    "country": "bd",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LK6mwYjR2opZ3J",
     "name": "Nation News",
     "sources": {
@@ -8547,7 +8507,7 @@
         "https://pb-o6czxr182vtiv.akamaized.net/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/AeOUDFwDesE"
+        "https://www.youtube-nocookie.com/embed/VfsWlxA6zs0"
       ]
     },
     "languages": [
@@ -8721,7 +8681,8 @@
     "name": "News 1 India",
     "sources": {
       "streams": [
-        "https://d1msejlow1t3l4.cloudfront.net/fta/news1india/playlist.m3u8"
+        "https://d1msejlow1t3l4.cloudfront.net/fta/news1india/playlist.m3u8",
+        "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
       ]
     },
     "languages": [
@@ -9022,8 +8983,7 @@
     "name": "News Nation 81",
     "sources": {
       "streams": [
-        "https://newsnation18.akamaized.net/newsnation18/master.m3u8",
-        "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8"
+        "https://newsnation18.akamaized.net/newsnation18/master.m3u8"
       ]
     },
     "languages": [
@@ -9140,9 +9100,9 @@
     "name": "News Tamil 24x7",
     "sources": {
       "streams": [
-        "https://stream.ottlive.co.in/newstamil/index.m3u8",
-        "https://vglivessai.akamaized.net/ptnr-yupptv/title-News_Tamil/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bc657abd-5bf5-4526-9038-d42bbb9ca249/index.m3u8",
-        "https://streams.tangotv.in/NEWSTAMIL24X7/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/NEWSTAMIL24X7/ORIGIN/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1433/master.m3u8",
+        "https://stream.ottlive.co.in/newstamil/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/MnGOxpjHT1Q"
@@ -9468,6 +9428,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2kFmLsUZ8zPq3c",
+    "name": "Newsfirst Sri Lanka",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/1b1n5I0IrZw"
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jLGAHvaIG3O3uP",
     "name": "Newsmax",
     "sources": {
@@ -9591,8 +9565,7 @@
     "sources": {
       "streams": [
         "https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1049/master.m3u8",
-        "https://fta.ektv.in/live/610/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/1049/master.m3u8"
       ]
     },
     "languages": [
@@ -9834,7 +9807,7 @@
     "name": "NTA Live",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/nlN6oPuJGpI"
+        "https://www.youtube-nocookie.com/embed/Aubye9yVumA"
       ]
     },
     "languages": [
@@ -10165,8 +10138,7 @@
     "name": "Payam TV",
     "sources": {
       "streams": [
-        "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8",
-        "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8"
       ]
     },
     "languages": [
@@ -10202,21 +10174,6 @@
       "spa"
     ],
     "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "esaPDq84VF68oV",
-    "name": "Perviy Informationniy",
-    "sources": {
-      "streams": [
-        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "bel",
-      "rus"
-    ],
-    "country": "by",
     "isGeoBlocked": false
   },
   {
@@ -10405,7 +10362,6 @@
     "name": "Prime News",
     "sources": {
       "streams": [
-        "https://stream.ottlive.co.in/primenews/index.m3u8",
         "https://cdn.pishow.tv/ott/live/1027/master.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/fta/primenews/playlist.m3u8"
       ]
@@ -10530,7 +10486,7 @@
         "https://fta.ektv.in/live/182/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/LyvwBgekNdY"
+        "https://www.youtube-nocookie.com/embed/FCrgjAwdxb0"
       ]
     },
     "languages": [
@@ -10557,8 +10513,11 @@
     "nanoid": "YGg2dkwp6IjccJ",
     "name": "PTV News",
     "sources": {
+      "streams": [
+        "https://live.msnetworks.net/ptv-news/master.m3u8"
+      ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/GoqOT1FydsY"
+        "https://www.youtube-nocookie.com/embed/4o3jK8cL8TQ"
       ]
     },
     "languages": [
@@ -11008,7 +10967,7 @@
         "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/0PBSMs8LvGA"
+        "https://www.youtube-nocookie.com/embed/mu_JppzGMwk"
       ]
     },
     "languages": [
@@ -11188,20 +11147,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "dS0Hi9Oo1lT24W",
-    "name": "RKB News 24",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/-LMD8BLA8PY"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "IIBvk5wvjgjgdc",
     "name": "RNN",
     "sources": {
@@ -11355,8 +11300,8 @@
     "sources": {
       "streams": [
         "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
-        "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
-        "https://streaming.thestream.cyou/live/46.m3u8"
+        "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8",
+        "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8"
       ]
     },
     "languages": [
@@ -11604,7 +11549,7 @@
         "https://mumt01.tangotv.in/O5aw8Zn3SANDESHNEWS/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YgODrURWJFI"
+        "https://www.youtube-nocookie.com/embed/2NkcIIXr5t8"
       ]
     },
     "languages": [
@@ -11662,34 +11607,6 @@
     "sources": {
       "streams": [
         "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "AirKXuG95kE7xD",
-    "name": "SBT Rio",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/ZobWLR4KumY"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "RSNMIqz61yHtc6",
-    "name": "SBT RS",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Z-AXMTkfZbE"
       ]
     },
     "languages": [
@@ -11775,7 +11692,7 @@
     "name": "Sindh TV News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/eHK4V6f6mxQ"
+        "https://www.youtube-nocookie.com/embed/ypg_o3jfrHg"
       ]
     },
     "languages": [
@@ -11935,7 +11852,8 @@
     "name": "Sterk TV",
     "sources": {
       "streams": [
-        "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8",
+        "https://zindi.sterk.tv/live/sterk.m3u8"
       ]
     },
     "languages": [
@@ -12136,7 +12054,7 @@
     "name": "Swatantra TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/hbAoAxvWkoM"
+        "https://www.youtube-nocookie.com/embed/QBs1GTX5Ouw"
       ]
     },
     "languages": [
@@ -12410,6 +12328,7 @@
     "sources": {
       "streams": [
         "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
+        "https://streaming.onnethn.com/TELESUR/playlist.m3u8",
         "https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8"
       ]
     },
@@ -12541,7 +12460,8 @@
     "name": "Thanthi TV",
     "sources": {
       "streams": [
-        "https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8"
+        "https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1612/master.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/_Lg0IUxUMi0"
@@ -12635,7 +12555,7 @@
     "name": "Times Now Marathi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Q1SrCgicd_c"
+        "https://www.youtube-nocookie.com/embed/vv4NTZsRaTE"
       ]
     },
     "languages": [
@@ -12668,7 +12588,7 @@
     "name": "Times Now World",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/C32_b58eU0c"
+        "https://www.youtube-nocookie.com/embed/8_gBWqXLOwY"
       ]
     },
     "languages": [
@@ -12696,6 +12616,7 @@
     "name": "TNP News",
     "sources": {
       "streams": [
+        "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
         "https://stream.ottlive.co.in/tnpnews/index.m3u8"
       ]
     },
@@ -12703,20 +12624,6 @@
       "hin"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bPaKHxIHUZKrax",
-    "name": "TODAY All Day",
-    "sources": {
-      "streams": [
-        "https://d37kx062o4ii0p.cloudfront.net/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -12746,20 +12653,6 @@
       "eng"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "PMnW8x6cQgamlD",
-    "name": "Tokai TV News ONE",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/hgogqv0lZpE"
-      ]
-    },
-    "languages": [
-      "jpn"
-    ],
-    "country": "jp",
     "isGeoBlocked": false
   },
   {
@@ -12934,7 +12827,7 @@
     "name": "TrustTV News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/MCuIRo-Cbcw"
+        "https://www.youtube-nocookie.com/embed/azJjI7c8ChA"
       ]
     },
     "languages": [
@@ -12944,11 +12837,25 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "QVd5OvR0FQKjwC",
+    "name": "TSi",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/TSI/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "8x10WRiweiEa7q",
     "name": "Tu Decizi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/BaK75cvXFaw"
+        "https://www.youtube-nocookie.com/embed/jZuUyQGgcoo"
       ]
     },
     "languages": [
@@ -13012,6 +12919,20 @@
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "46bhWZVm1EdjmB",
+    "name": "TV Cartago Digital",
+    "sources": {
+      "streams": [
+        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
     "isGeoBlocked": false
   },
   {
@@ -13191,7 +13112,7 @@
       "streams": [
         "https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8",
         "https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8",
-        "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8"
+        "https://vg-tv9yupp.vgcdn.net/vglive-sk-468570/v1/019dfce4b3371ea55784752988544/019dfce515ea1ea540a871e333259/main.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/nSpwwcHVp80"
@@ -13349,20 +13270,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bVNXrSeZdFWst0",
-    "name": "TV47 Kenya",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/iDBYN6-rUDY"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ke",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "6dwKWQTFDuhIU6",
     "name": "TVBS News",
     "sources": {
@@ -13433,20 +13340,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "XOM9Q1cGWigMXK",
-    "name": "TVLibertad",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/JfK4bcrK8zQ"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Ll0cYe5an1631F",
     "name": "TVN News",
     "sources": {
@@ -13514,6 +13407,20 @@
       "ron"
     ],
     "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8fkva1GfM7tM4w",
+    "name": "TVSUDECKA PL",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xjz-yT4lQf8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
     "isGeoBlocked": false
   },
   {
@@ -13601,20 +13508,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "igJmo5J6YhgXmV",
-    "name": "Unifranz",
-    "sources": {
-      "streams": [
-        "https://edge.enhdtv.com/8192/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LKfsTrJikKaEbn",
     "name": "United Nations",
     "sources": {
@@ -13650,6 +13543,9 @@
         "https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8",
         "https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8",
         "https://amg00731-gannettcoinc-usatodaynews-vizious-vfqc9.amagi.tv/playlist/amg00731-gannettcoinc-usatodaynews-vizious/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Shd2jpqOQ3w"
       ]
     },
     "languages": [
@@ -13677,9 +13573,9 @@
     "name": "V6 News",
     "sources": {
       "streams": [
-        "https://mumbai-edge.smartplaytv.in/V6News/index.m3u8",
         "https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-        "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/V6News.m3u8"
+        "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/V6News.m3u8",
+        "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/v6news_nim_https/140622/v6news/playlist.m3u8"
       ]
     },
     "languages": [
@@ -13762,6 +13658,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "cu6RCMF1x7RHRd",
+    "name": "Vergina TV",
+    "sources": {
+      "streams": [
+        "https://verginanews.gr:8443/hls_live/stream1.m3u8"
+      ]
+    },
+    "languages": [
+      "ell"
+    ],
+    "country": "gr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Tk0mG4VFLQVdIQ",
     "name": "Vesti FM",
     "sources": {
@@ -13773,20 +13683,6 @@
       "rus"
     ],
     "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "24uXFiaEqXRMsc",
-    "name": "Vinh Long TV 5",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=91"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -13965,7 +13861,8 @@
     "name": "WELT",
     "sources": {
       "streams": [
-        "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
+        "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
       ]
     },
     "languages": [
@@ -14005,7 +13902,7 @@
       "eng"
     ],
     "country": "in",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "JAeEWj1xSUaFIP",
@@ -14210,7 +14107,7 @@
     "name": "Телеканал 24kz",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/QHPGve1Fzjo"
+        "https://www.youtube-nocookie.com/embed/BfBaVKPYiZ0"
       ]
     },
     "languages": [
@@ -14308,7 +14205,7 @@
     "name": "العربية إف إم Alarabiya FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/73r09e4BxVA"
+        "https://www.youtube-nocookie.com/embed/yyAD3LIoiVI"
       ]
     },
     "languages": [

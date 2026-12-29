@@ -325,22 +325,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aE4FdCqdzOUmGY",
-    "name": "Discovery Home & Health Latin America Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8IMTT46FrSh8vx",
     "name": "DMAX",
     "sources": {
@@ -378,7 +362,7 @@
     "name": "El Futuro En tu Mano",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PQyVv2QjzEY"
+        "https://www.youtube-nocookie.com/embed/TwWsVWjzK34"
       ]
     },
     "languages": [
@@ -513,7 +497,7 @@
     "name": "Friends of Felines Rescue Center",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/KY0gAuv8qgo"
+        "https://www.youtube-nocookie.com/embed/uGAYTluwW7Q"
       ]
     },
     "languages": [
@@ -571,6 +555,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "hz85kTa2WCLWU2",
+    "name": "Harbin Lifestyle Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "At37Dsvj2y6fRV",
     "name": "HGTV",
     "sources": {
@@ -619,12 +619,9 @@
   },
   {
     "nanoid": "liBr1gRFDG2zfv",
-    "name": "HGTV Latin America Panregional",
+    "name": "HGTV Latin America",
     "sources": {
       "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8"
-        },
         {
           "url": "https://streaming.onnethn.com/HGTV/index.m3u8"
         }
@@ -650,38 +647,6 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fuoWYW0JiwVTwp",
-    "name": "Hogar TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/hogartv/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dIjGqhlif3Gtti",
-    "name": "HTVC Travel and Life",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=133"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -780,7 +745,10 @@
     "sources": {
       "streams": [
         {
-          "url": "https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8"
+          "url": "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8"
+        },
+        {
+          "url": "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8"
         },
         {
           "url": "https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8"
@@ -847,54 +815,6 @@
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZaL0G4IX2UbO5f",
-    "name": "ON Life",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=188"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bC7FnL6dhaFoeF",
-    "name": "ON O2TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=136"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0sEcu7vpoK0Bhd",
-    "name": "ON Style TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=184"
-        }
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -1090,22 +1010,6 @@
       "spa"
     ],
     "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "b3blaDnJSOrN5V",
-    "name": "TLC Latin America Panregional",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/tlc/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {

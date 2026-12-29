@@ -10,8 +10,8 @@
       ]
     },
     "languages": [
-      "ara",
-      "eng"
+      "eng",
+      "fas"
     ],
     "country": "sa",
     "isGeoBlocked": false
@@ -124,6 +124,9 @@
     "sources": {
       "streams": [
         {
+          "url": "https://live.msnetworks.net/saudi-tv/master.m3u8"
+        },
+        {
           "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8"
         }
       ]
@@ -222,22 +225,6 @@
         },
         {
           "url": "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Tl12ojqlqKkMqp",
-    "name": "Asharq Radio",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
         }
       ]
     },
@@ -363,6 +350,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "szTcH8uBBiqxys",
+    "name": "Jeddah Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ReX8AreJwWmYHR",
     "name": "KSA Sports",
     "sources": {
@@ -391,6 +394,22 @@
     ],
     "country": "sa",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "XFAEXMLy8N316a",
+    "name": "M+",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yleIKDrRKbucGA",
@@ -539,7 +558,7 @@
     "name": "العربية إف إم Alarabiya FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/73r09e4BxVA"
+        "https://www.youtube-nocookie.com/embed/yyAD3LIoiVI"
       ]
     },
     "languages": [

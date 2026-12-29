@@ -15,26 +15,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "NNBXQyMSbrBaYX",
-    "name": "Ch4Teen Documentary",
-    "sources": {
-      "streams": [
-        "https://ch14.tv/live/ch4teendoc/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "kw",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qmnARgUFZrDat0",
     "name": "KTV 1",
     "sources": {
       "streams": [
-        "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
-        "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8"
+        "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+        "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -48,7 +34,7 @@
     "name": "KTV 2",
     "sources": {
       "streams": [
-        "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8"
+        "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -62,7 +48,7 @@
     "name": "KTV Al Qurain",
     "sources": {
       "streams": [
-        "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8"
+        "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -76,7 +62,7 @@
     "name": "KTV Arabe",
     "sources": {
       "streams": [
-        "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8"
+        "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -90,7 +76,7 @@
     "name": "KTV Ethraa",
     "sources": {
       "streams": [
-        "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8"
+        "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -104,8 +90,8 @@
     "name": "KTV News",
     "sources": {
       "streams": [
-        "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
-        "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8"
+        "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8",
+        "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8"
       ]
     },
     "languages": [
@@ -115,11 +101,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wry8kPUipkC3Ee",
+    "name": "KTV Sport",
+    "sources": {
+      "streams": [
+        "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng"
+    ],
+    "country": "kw",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "u6GFOdoySx8qXc",
     "name": "KTV Sport Plus",
     "sources": {
       "streams": [
-        "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8"
+        "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8"
       ]
     },
     "languages": [

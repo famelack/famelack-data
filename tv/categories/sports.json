@@ -102,8 +102,7 @@
     "name": "A Spor",
     "sources": {
       "streams": [
-        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
-        "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8"
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/w2UJlPU9DRo"
@@ -113,6 +112,22 @@
       "tur"
     ],
     "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KwRQX70gKu8iYQ",
+    "name": "A Sports",
+    "sources": {
+      "streams": [
+        "https://live.msnetworks.net/a-sports/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "hin",
+      "urd"
+    ],
+    "country": "pk",
     "isGeoBlocked": false
   },
   {
@@ -263,34 +278,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "YFqOd9RFAP2HGq",
-    "name": "Bahrain Sports 1",
-    "sources": {
-      "streams": [
-        "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "bh",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SBDiIYv6gMiZbW",
-    "name": "Bahrain Sports 2",
-    "sources": {
-      "streams": [
-        "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "bh",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ryl2lCtBRetuci",
     "name": "beIN SPORTS Türkiye",
     "sources": {
@@ -309,7 +296,6 @@
     "name": "Belarus-5",
     "sources": {
       "streams": [
-        "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
         "https://streaming.thestream.cyou/live/7001.m3u8"
       ]
     },
@@ -432,6 +418,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "qyYilapMZm7B1R",
+    "name": "Club TV",
+    "sources": {
+      "streams": [
+        "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ita"
+    ],
+    "country": "it",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0vPnZheEHBV86R",
     "name": "Colimdo TV",
     "sources": {
@@ -501,7 +501,7 @@
     "name": "Dong Nai TV 2",
     "sources": {
       "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=255"
+        "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8"
       ]
     },
     "languages": [
@@ -609,20 +609,6 @@
       "cat"
     ],
     "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lbyfmgKEc7ZRqZ",
-    "name": "Eurosport",
-    "sources": {
-      "streams": [
-        "https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -756,7 +742,7 @@
   },
   {
     "nanoid": "c9pnrtpK60eR4M",
-    "name": "FITE 24/7",
+    "name": "Fite",
     "sources": {
       "streams": [
         "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8",
@@ -1084,11 +1070,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "wry8kPUipkC3Ee",
+    "name": "KTV Sport",
+    "sources": {
+      "streams": [
+        "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng"
+    ],
+    "country": "kw",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "u6GFOdoySx8qXc",
     "name": "KTV Sport Plus",
     "sources": {
       "streams": [
-        "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8"
+        "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8"
       ]
     },
     "languages": [
@@ -1333,7 +1334,7 @@
     "name": "NHL AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -1404,6 +1405,7 @@
     "name": "Pac-12 Insider",
     "sources": {
       "streams": [
+        "https://pac12-roku-us.amagi.tv/playlist.m3u8",
         "https://pac12-samsungus.amagi.tv/playlist.m3u8"
       ]
     },
@@ -1527,6 +1529,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "eEl9GNsGZ69KhR",
+    "name": "PTV Sports",
+    "sources": {
+      "streams": [
+        "https://live.msnetworks.net/ptv-sports/master.m3u8"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "RlDh4IHVR4WpZw",
     "name": "QazSport",
     "sources": {
@@ -1612,20 +1628,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0LyDCyOi0Q8ryz",
-    "name": "Real Madrid TV",
-    "sources": {
-      "streams": [
-        "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
     "isGeoBlocked": false
   },
   {
@@ -1951,9 +1953,9 @@
     "name": "Swerve Combat",
     "sources": {
       "streams": [
-        "https://linear-253.frequency.stream/dist/stirr/253/hls/master/playlist.m3u8",
+        "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8",
         "https://a-cdn.klowdtv.com/live3/swervecombat_720p/playlist.m3u8",
-        "https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8"
+        "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2019,12 +2021,27 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "ezzETIBtW6YEYY",
+    "name": "Ten Sports Pakistan",
+    "sources": {
+      "streams": [
+        "https://live.msnetworks.net/ten-sports/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Li2QUIWlgtJ1VE",
     "name": "Tennis Channel",
     "sources": {
       "streams": [
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
-        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8"
+        "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8",
+        "https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2067,14 +2084,28 @@
     "nanoid": "vtSycR8Kbn52EY",
     "name": "TJK TV",
     "sources": {
-      "streams": [
-        "https://tjktv-live.tjk.org/tjktv.m3u8"
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/mlYEY1M0Zl8"
       ]
     },
     "languages": [
       "tur"
     ],
     "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8XIUg59NAWU8Uh",
+    "name": "TNT Sports Premium",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/TNT_SPORTS/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
     "isGeoBlocked": false
   },
   {
@@ -2123,6 +2154,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XOxYoEJxY8dEWb",
+    "name": "TUDN",
+    "sources": {
+      "streams": [
+        "https://streaming.onnethn.com/TUDN_HD/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ze4RtbCsxvd8VM",
     "name": "TUDN",
     "sources": {
@@ -2148,6 +2193,20 @@
       "spa"
     ],
     "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "46bhWZVm1EdjmB",
+    "name": "TV Cartago Digital",
+    "sources": {
+      "streams": [
+        "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
     "isGeoBlocked": false
   },
   {
@@ -2427,7 +2486,7 @@
     "name": "WWE",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/8J3GmIHEdAo"
+        "https://www.youtube-nocookie.com/embed/uLHoWzJemyk"
       ]
     },
     "languages": [
@@ -2441,7 +2500,7 @@
     "name": "WWE Vault",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/e4L2JCHy45Y"
+        "https://www.youtube-nocookie.com/embed/nXarldML7iw"
       ]
     },
     "languages": [

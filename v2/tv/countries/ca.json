@@ -67,6 +67,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vLJxCfSjAO72Wd",
+    "name": "Belmedia TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/I_gO-KsjkQU"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "XHxGpxMeodxqTd",
     "name": "C Malayalam TV",
     "sources": {
@@ -643,7 +657,7 @@
     "sources": {
       "streams": [
         {
-          "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8"
+          "url": "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8"
         },
         {
           "url": "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8"
@@ -820,6 +834,38 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "F9aDzRqkUxfvHV",
+    "name": "Ici Radio-Canada Télé Manitoba (CBWFT-DT)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "MxGLQzbmn1eRI9",
+    "name": "Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "lefO7v4n3VvVMP",
     "name": "Ici Radio-Canada Télé Ontario (CBLFT-DT)",
     "sources": {
@@ -842,6 +888,54 @@
       "streams": [
         {
           "url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "qpj1oGnAfj0tNs",
+    "name": "Ici Radio-Canada Télé Québec (CBVT-DT)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "v8YRKpn8C7SA8f",
+    "name": "Ici Radio-Canada Télé Saguenay/Lac-St-Jean (CKTV-DT)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "fEhQEHi1zhQ9J9",
+    "name": "Ici Radio-Canada Télé Saskatchewan (CBKFT-DT)",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8"
         }
       ]
     },
@@ -965,6 +1059,26 @@
     ],
     "country": "ca",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "I6uCCfd71b4oev",
+    "name": "Legislative Assembly of Ontario",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8"
+        },
+        {
+          "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "eng",
+      "fra"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "lQWrqWxPSBgWUI",
@@ -1191,25 +1305,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "EU0vQUFqUH2wCU",
-    "name": "Ontario Parliamentary Network",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8"
-        },
-        {
-          "url": "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "CID3rJMl0Ytixb",
     "name": "Prime Asia TV",
     "sources": {
@@ -1317,22 +1412,6 @@
     },
     "languages": [
       "pan"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Fap14DtXmRg1DV",
-    "name": "Sohail TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://iptv.sohailtv.com/sohail/playlist/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "prd"
     ],
     "country": "ca",
     "isGeoBlocked": false
@@ -2223,7 +2302,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gNAw4-Kiegw"
+        "https://www.youtube-nocookie.com/embed/RMRgPYG_5UA"
       ]
     },
     "languages": [
@@ -2237,7 +2316,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/OTnapgZiNRg"
+        "https://www.youtube-nocookie.com/embed/FoUYtjO2aHw"
       ]
     },
     "languages": [
@@ -2400,20 +2479,6 @@
     ],
     "country": "ca",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "bXKVlszQEGdoup",
-    "name": "TV Témis",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/eFxd3Qj2sUc"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "l4n46BVDM7izVj",

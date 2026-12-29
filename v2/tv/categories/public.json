@@ -204,7 +204,7 @@
         }
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HRGr6hykS14"
+        "https://www.youtube-nocookie.com/embed/_zSE_krSHIY"
       ]
     },
     "languages": [
@@ -443,7 +443,7 @@
     "sources": {
       "streams": [
         {
-          "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D"
+          "url": "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]"
         }
       ]
     },
@@ -485,7 +485,7 @@
         }
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/h1NzJdYtQNc"
+        "https://www.youtube-nocookie.com/embed/bgS8UpM92HI"
       ]
     },
     "languages": [
@@ -572,9 +572,6 @@
     "name": "TVE Internacional America",
     "sources": {
       "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/tve/index.m3u8"
-        },
         {
           "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8"
         },

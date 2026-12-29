@@ -96,23 +96,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sNGquSlhGVtZlj",
-    "name": "CCTV-4 America",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "eng",
-      "zho"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1ygWi2hNNf9GHE",
     "name": "CCTV-4 Europe",
     "sources": {
@@ -246,6 +229,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "HWaY4PvApDJTzN",
+    "name": "CGTN Europe",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/2ySVxDtsRHA"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "sgEf7rAVkwQW3T",
     "name": "CGTN French",
     "sources": {
@@ -315,18 +312,31 @@
           "url": "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8"
         },
         {
-          "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8"
+          "url": "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
         },
         {
-          "url": "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
+          "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
         }
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/c-r2jkvdRy4"
       ]
     },
     "languages": [
       "spa"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3YLUOmUXab6qKH",
+    "name": "Changsha News Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
     ],
     "country": "cn",
     "isGeoBlocked": false
@@ -482,6 +492,54 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "f1nxbKF3lgdEIT",
+    "name": "Harbin Comprehensive News Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hz85kTa2WCLWU2",
+    "name": "Harbin Lifestyle Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "7Hsc69UuEllEuA",
+    "name": "Harbin Movie Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "StXzRCGAK006to",
     "name": "Hebei TV",
     "sources": {
@@ -512,6 +570,22 @@
     ],
     "country": "cn",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oolLOK1fCeWMP1",
+    "name": "Hunan Politics & Law Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA"
+        }
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "ixOgDfLWthKimS",

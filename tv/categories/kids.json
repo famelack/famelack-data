@@ -242,20 +242,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sHhwCQ0IKHJpCf",
-    "name": "BabyTV Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/babytv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "NsRP1rTNLBH991",
     "name": "Balapan",
     "sources": {
@@ -281,6 +267,21 @@
       "kaz"
     ],
     "country": "kz",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "9rNYuwo2hNvOTo",
+    "name": "Balastan",
+    "sources": {
+      "streams": [
+        "https://stream.utrk.kg/tv/balastan/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "kir",
+      "rus"
+    ],
+    "country": "kg",
     "isGeoBlocked": false
   },
   {
@@ -613,20 +614,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "s81UpW8pa4SFiF",
-    "name": "Cartoon Network Latin America South Pacific",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ujhH0nIPBP5W03",
     "name": "Cartoon Network Türkiye",
     "sources": {
@@ -694,20 +681,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6u2dhcYYzIYgyu",
-    "name": "Cartoonito Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -880,35 +853,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "RnSo801tSLVbto",
-    "name": "Discovery Kids Latin America Panregional",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WyQIvG6nRolbpZ",
-    "name": "Disney Channel Latin America Panregional",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
-      ]
-    },
-    "languages": [
-      "por",
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "VJ5gw1qkZks4rp",
     "name": "Disney Channel: Big City Greens",
     "sources": {
@@ -983,8 +927,7 @@
     "name": "Disney Jr. Latin America South",
     "sources": {
       "streams": [
-        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
-        "https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8"
+        "https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
       ]
     },
     "languages": [
@@ -1360,20 +1303,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "gfaamDst89W7kn",
-    "name": "Horrid Henry",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Fw16joHIp8k"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qGCa4GceuRopDr",
     "name": "Iunior TV",
     "sources": {
@@ -1387,20 +1316,6 @@
       "ita"
     ],
     "country": "it",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0KHOlcS3CSZQO6",
-    "name": "JapanimTV",
-    "sources": {
-      "streams": [
-        "https://foxkidstv.be:3369/stream/play.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "be",
     "isGeoBlocked": false
   },
   {
@@ -1466,27 +1381,13 @@
     "name": "Kids Land: Urdu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/lHxe1rDy0vs"
+        "https://www.youtube-nocookie.com/embed/K8Lh8f7HyVk"
       ]
     },
     "languages": [
       "urd"
     ],
     "country": "pk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "0xr9dDKplwszmy",
-    "name": "Kids TV",
-    "sources": {
-      "streams": [
-        "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -1508,9 +1409,9 @@
     "name": "KiKA",
     "sources": {
       "streams": [
+        "https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8",
         "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
-        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
-        "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8"
+        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8"
       ]
     },
     "languages": [
@@ -1602,20 +1503,6 @@
       "heb"
     ],
     "country": "il",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aWUdvngHDj9fCb",
-    "name": "Logos TV Kids",
-    "sources": {
-      "streams": [
-        "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
     "isGeoBlocked": false
   },
   {
@@ -1715,20 +1602,6 @@
       "zho"
     ],
     "country": "tw",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lfrIvAovke3yk8",
-    "name": "Moomin Official",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/SIP5EfFAS3s"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "fi",
     "isGeoBlocked": false
   },
   {
@@ -1838,7 +1711,6 @@
     "name": "Nick Jr. Latin America",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/nickjr/index.m3u8",
         "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
       ]
     },
@@ -1891,26 +1763,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nlsdaZ2L48vHzM",
-    "name": "Nickelodeon Latin America",
-    "sources": {
-      "streams": [
-        "https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1JYYpqQgnjcE3u",
     "name": "NickOnline",
     "sources": {
       "streams": [
-        "https://x1co.com.br/hls/stream.m3u8",
-        "https://x1colegal.com/hls/stream.m3u8"
+        "https://x1co.com.br/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -1932,20 +1789,6 @@
     ],
     "country": "au",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "eyL4xvR1sE1phq",
-    "name": "Nicktoons",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/opeDwPQdqDg"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "Uf5MZTNANqgUUi",
@@ -1987,34 +1830,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "qnQjV6SrRYPjfP",
-    "name": "ON BiBi",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=178"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "n1mpNPkxhPEQcZ",
-    "name": "ON Kids",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=179"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -2176,7 +1991,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/_uNWDifZ1dg"
+        "https://www.youtube-nocookie.com/embed/M3zVcyD8UsA"
       ]
     },
     "languages": [
@@ -2288,7 +2103,7 @@
     "name": "Pororo 뽀로로",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5sWgJz3Wynw"
+        "https://www.youtube-nocookie.com/embed/C7do4e1wEPY"
       ]
     },
     "languages": [
@@ -2338,6 +2153,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GzjkBwRPP1x8dy",
+    "name": "Reino Infantil",
+    "sources": {
+      "streams": [
+        "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "mz",
     "isGeoBlocked": false
   },
   {
@@ -2533,7 +2362,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/gNAw4-Kiegw"
+        "https://www.youtube-nocookie.com/embed/RMRgPYG_5UA"
       ]
     },
     "languages": [
@@ -2547,7 +2376,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/OTnapgZiNRg"
+        "https://www.youtube-nocookie.com/embed/FoUYtjO2aHw"
       ]
     },
     "languages": [
@@ -2685,7 +2514,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "gHsgAPKQa5gckh",
@@ -2748,7 +2577,6 @@
     "name": "Tooncast Panregional",
     "sources": {
       "streams": [
-        "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8",
         "https://streaming.onnethn.com/TOONCAST/playlist.m3u8"
       ]
     },
@@ -2775,34 +2603,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "lvFwkInvbE9sJ0",
-    "name": "Totally Spies!",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/9GzDvVWQneg"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lyqsis1AvWCgnl",
-    "name": "Totally Spies!",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Kwgaf0n0Jd0"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "wnXZGbTAyHEypM",
@@ -2951,20 +2751,6 @@
     "sources": {
       "streams": [
         "https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KGfXY9EKgCoeEb",
-    "name": "Universal Jr: Curious George",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Rrfh5Aq9y40"
       ]
     },
     "languages": [
@@ -3134,7 +2920,7 @@
       "streams": [
         "https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8",
         "https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8",
-        "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8"
+        "https://streaming.onnethn.com/ZooMoo/index.m3u8"
       ]
     },
     "languages": [

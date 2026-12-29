@@ -62,14 +62,15 @@
     "sources": {
       "streams": [
         "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
-        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8"
+        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "o8Dfvg1m7ashdC",
@@ -162,28 +163,30 @@
     "name": "BR Fernsehen Nord",
     "sources": {
       "streams": [
-        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+        "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "JSLwEcr5bsmuaF",
     "name": "BR Fernsehen Sud",
     "sources": {
       "streams": [
-        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+        "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dSBUaKYtXm09an",
@@ -219,7 +222,8 @@
     "sources": {
       "streams": [
         "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
-        "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
+        "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8",
+        "https://s5.hopslan.com/ARD0/index.m3u8"
       ]
     },
     "languages": [
@@ -337,7 +341,7 @@
       "streams": [
         "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
         "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-        "https://freem3u.xyz/api/live/play.m3u8?vid=109"
+        "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/LuKwFajn37U"
@@ -601,6 +605,7 @@
     "name": "hr-fernsehen",
     "sources": {
       "streams": [
+        "https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8",
         "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
         "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8"
       ]
@@ -609,7 +614,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "00SFFti9BYGccf",
@@ -717,9 +722,9 @@
     "name": "KiKA",
     "sources": {
       "streams": [
+        "https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8",
         "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8",
-        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
-        "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8"
+        "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8"
       ]
     },
     "languages": [
@@ -775,7 +780,8 @@
     "name": "MDR Fernsehen Sachsen",
     "sources": {
       "streams": [
-        "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+        "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8",
+        "https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8"
       ]
     },
     "languages": [
@@ -789,7 +795,8 @@
     "name": "MDR Fernsehen Sachsen-Anhalt",
     "sources": {
       "streams": [
-        "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8"
+        "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8",
+        "https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8"
       ]
     },
     "languages": [
@@ -804,7 +811,8 @@
     "sources": {
       "streams": [
         "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8",
-        "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8",
+        "https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8"
       ]
     },
     "languages": [
@@ -884,6 +892,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "4YOpv1CYox1W50",
+    "name": "Naruto Germany",
+    "sources": {
+      "streams": [
+        "https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZUrwxBDVVmyicG",
     "name": "NDR Fernsehen International",
     "sources": {
@@ -910,7 +932,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "u7771iaNTRU3FW",
@@ -1194,10 +1216,25 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "DIe9dN1gJCxEdn",
+    "name": "One",
+    "sources": {
+      "streams": [
+        "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "hKXziqHmvJRVZi",
     "name": "Parlamentsfernsehen 1",
     "sources": {
       "streams": [
+        "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8",
         "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8"
       ]
     },
@@ -1282,7 +1319,8 @@
     "name": "Radio Bremen Fernsehen",
     "sources": {
       "streams": [
-        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8",
+        "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8"
       ]
     },
     "languages": [
@@ -1310,7 +1348,8 @@
     "name": "RBB Brandenburg",
     "sources": {
       "streams": [
-        "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
+        "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8",
+        "https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8"
       ]
     },
     "languages": [
@@ -1522,7 +1561,8 @@
     "name": "SAT.1 Gold",
     "sources": {
       "streams": [
-        "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+        "https://s5.hopslan.com/SAT1GOLD0/index.m3u8"
       ]
     },
     "languages": [
@@ -1648,14 +1688,15 @@
     "name": "SR Fernsehen",
     "sources": {
       "streams": [
-        "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+        "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8",
+        "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "fPZSt9vCYtA22m",
@@ -1704,7 +1745,8 @@
     "name": "SWR Fernsehen Rheinland-Pfalz",
     "sources": {
       "streams": [
-        "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+        "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8",
+        "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8"
       ]
     },
     "languages": [
@@ -1723,6 +1765,21 @@
     },
     "languages": [
       "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JC3Zk1LuuJp1Jk",
+    "name": "TELE 5",
+    "sources": {
+      "streams": [
+        "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
     ],
     "country": "de",
     "isGeoBlocked": false
@@ -2101,7 +2158,8 @@
     "name": "WELT",
     "sources": {
       "streams": [
-        "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+        "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
+        "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
       ]
     },
     "languages": [

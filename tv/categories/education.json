@@ -61,14 +61,15 @@
     "sources": {
       "streams": [
         "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
-        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8"
+        "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8",
+        "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
       ]
     },
     "languages": [
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "5ZGnLxWOqASmvp",
@@ -198,6 +199,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "fVxLAFBPcON8yi",
+    "name": "Canal Once",
+    "sources": {
+      "streams": [
+        "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jkhVUzLb6rEW8B",
     "name": "Canal Savoir",
     "sources": {
@@ -233,7 +248,7 @@
         "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/zr0RX3hDDTk"
+        "https://www.youtube-nocookie.com/embed/KzXMPExnJwo"
       ]
     },
     "languages": [
@@ -285,6 +300,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sDj67ih6xvn8ol",
+    "name": "CreaTV Channel 28",
+    "sources": {
+      "streams": [
+        "https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "bzf3dBvi0fNXti",
     "name": "CVC Education",
     "sources": {
@@ -296,21 +325,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "dsP2vFghVIv6Kj",
-    "name": "Da Vinci Asia Vietnam",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=214"
-      ]
-    },
-    "languages": [
-      "eng",
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -625,34 +639,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "o1ZCj1yQeD7Xnc",
-    "name": "EBC General Education",
-    "sources": {
-      "streams": [
-        "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8"
-      ]
-    },
-    "languages": [
-      "khm"
-    ],
-    "country": "kh",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "giP8gsCtm4HmkP",
-    "name": "EBC Lifelong Learning",
-    "sources": {
-      "streams": [
-        "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8"
-      ]
-    },
-    "languages": [
-      "khm"
-    ],
-    "country": "kh",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "IvsuFrM7fgKeFe",
     "name": "EBS 1TV",
     "sources": {
@@ -808,20 +794,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6EdtrtcTzJTHBM",
-    "name": "HTV4",
-    "sources": {
-      "streams": [
-        "https://freem3u.xyz/api/live/play.m3u8?vid=9"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -1041,6 +1013,20 @@
     "sources": {
       "streams": [
         "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZPgJUziKYvsqXI",
+    "name": "Monroe Community Media Education Channel",
+    "sources": {
+      "streams": [
+        "https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8"
       ]
     },
     "languages": [
@@ -1681,34 +1667,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uhXaKy0zwMPJAb",
-    "name": "UNIANDES TV",
-    "sources": {
-      "streams": [
-        "https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ec",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "igJmo5J6YhgXmV",
-    "name": "Unifranz",
-    "sources": {
-      "streams": [
-        "https://edge.enhdtv.com/8192/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "JvGEcuMecAcih8",
     "name": "Unison TV",
     "sources": {
@@ -1762,20 +1720,6 @@
       "spa"
     ],
     "country": "cl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "vvLSrEdftAhFqe",
-    "name": "Vyas Channel",
-    "sources": {
-      "streams": [
-        "https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {

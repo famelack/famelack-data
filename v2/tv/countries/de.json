@@ -76,6 +76,9 @@
         },
         {
           "url": "https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8"
+        },
+        {
+          "url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
         }
       ]
     },
@@ -83,7 +86,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "o8Dfvg1m7ashdC",
@@ -194,6 +197,9 @@
       "streams": [
         {
           "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+        },
+        {
+          "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8"
         }
       ]
     },
@@ -201,7 +207,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "JSLwEcr5bsmuaF",
@@ -210,6 +216,9 @@
       "streams": [
         {
           "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+        },
+        {
+          "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8"
         }
       ]
     },
@@ -217,7 +226,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "dSBUaKYtXm09an",
@@ -259,6 +268,9 @@
         },
         {
           "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8"
+        },
+        {
+          "url": "https://s5.hopslan.com/ARD0/index.m3u8"
         }
       ]
     },
@@ -396,7 +408,7 @@
           "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
         },
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=109"
+          "url": "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8"
         }
       ],
       "youtube": [
@@ -694,6 +706,9 @@
     "sources": {
       "streams": [
         {
+          "url": "https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8"
+        },
+        {
           "url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8"
         },
         {
@@ -705,7 +720,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "00SFFti9BYGccf",
@@ -826,13 +841,13 @@
     "sources": {
       "streams": [
         {
+          "url": "https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8"
+        },
+        {
           "url": "https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8"
         },
         {
           "url": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8"
-        },
-        {
-          "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8"
         }
       ]
     },
@@ -897,6 +912,9 @@
       "streams": [
         {
           "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+        },
+        {
+          "url": "https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8"
         }
       ]
     },
@@ -913,6 +931,9 @@
       "streams": [
         {
           "url": "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8"
+        },
+        {
+          "url": "https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8"
         }
       ]
     },
@@ -932,6 +953,9 @@
         },
         {
           "url": "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8"
+        },
+        {
+          "url": "https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8"
         }
       ]
     },
@@ -1022,6 +1046,22 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "4YOpv1CYox1W50",
+    "name": "Naruto Germany",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZUrwxBDVVmyicG",
     "name": "NDR Fernsehen International",
     "sources": {
@@ -1054,7 +1094,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "u7771iaNTRU3FW",
@@ -1380,10 +1420,29 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "DIe9dN1gJCxEdn",
+    "name": "One",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "hKXziqHmvJRVZi",
     "name": "Parlamentsfernsehen 1",
     "sources": {
       "streams": [
+        {
+          "url": "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8"
+        },
         {
           "url": "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8"
         }
@@ -1476,6 +1535,9 @@
       "streams": [
         {
           "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8"
+        },
+        {
+          "url": "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8"
         }
       ]
     },
@@ -1508,6 +1570,9 @@
       "streams": [
         {
           "url": "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
+        },
+        {
+          "url": "https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8"
         }
       ]
     },
@@ -1754,6 +1819,9 @@
       "streams": [
         {
           "url": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8"
+        },
+        {
+          "url": "https://s5.hopslan.com/SAT1GOLD0/index.m3u8"
         }
       ]
     },
@@ -1896,6 +1964,9 @@
       "streams": [
         {
           "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+        },
+        {
+          "url": "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8"
         }
       ]
     },
@@ -1903,7 +1974,7 @@
       "deu"
     ],
     "country": "de",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "fPZSt9vCYtA22m",
@@ -1960,6 +2031,9 @@
       "streams": [
         {
           "url": "https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8"
+        },
+        {
+          "url": "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8"
         }
       ]
     },
@@ -1981,6 +2055,23 @@
     },
     "languages": [
       "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JC3Zk1LuuJp1Jk",
+    "name": "TELE 5",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
     ],
     "country": "de",
     "isGeoBlocked": false
@@ -2419,6 +2510,9 @@
       "streams": [
         {
           "url": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+        },
+        {
+          "url": "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
         }
       ]
     },

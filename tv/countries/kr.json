@@ -36,6 +36,7 @@
       ]
     },
     "languages": [
+      "eng",
       "kor"
     ],
     "country": "kr",
@@ -56,34 +57,56 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HeXayd4ifeh0ao",
-    "name": "Arirang TV",
+    "nanoid": "QSUS0l2NjAnDsk",
+    "name": "Arirang TV Korea",
     "sources": {
       "streams": [
-        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-        "https://freem3u.xyz/api/live/play.m3u8?vid=111",
-        "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/hvVlyZ5GiE8"
+        "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "kor"
     ],
     "country": "kr",
     "isGeoBlocked": false
   },
   {
     "nanoid": "MLoSafen2Et7rW",
-    "name": "Arirang UN",
+    "name": "Arirang TV UN",
     "sources": {
       "streams": [
         "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
       ]
     },
     "languages": [
-      "eng"
+      "eng",
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HeXayd4ifeh0ao",
+    "name": "Arirang TV World",
+    "sources": {
+      "streams": [
+        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hvVlyZ5GiE8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng",
+      "ind",
+      "kor",
+      "rus",
+      "spa",
+      "zho"
     ],
     "country": "kr",
     "isGeoBlocked": false
@@ -389,6 +412,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZpIxJu3hiv2BaE",
+    "name": "HLAO-DTV",
+    "sources": {
+      "streams": [
+        "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "kor"
+    ],
+    "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "pnA1ESNuQBhdp0",
     "name": "HLAT-DTV",
     "sources": {
@@ -533,7 +570,7 @@
     "name": "JTBC News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/1804rj-lPTY"
+        "https://www.youtube-nocookie.com/embed/iFQHONAvgPE"
       ]
     },
     "languages": [
@@ -547,7 +584,7 @@
     "name": "KBS News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DVxetlpBdCg"
+        "https://www.youtube-nocookie.com/embed/Rvax7jfj6lg"
       ]
     },
     "languages": [
@@ -666,7 +703,7 @@
       "kor"
     ],
     "country": "kr",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "n4MkAIlXwdSE8X",
@@ -687,7 +724,7 @@
     "name": "Pororo 뽀로로",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5sWgJz3Wynw"
+        "https://www.youtube-nocookie.com/embed/C7do4e1wEPY"
       ]
     },
     "languages": [
@@ -715,7 +752,7 @@
     "name": "SBS",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kT-oP9SBQuQ"
+        "https://www.youtube-nocookie.com/embed/geNA5hYAGGc"
       ]
     },
     "languages": [

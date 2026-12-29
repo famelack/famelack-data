@@ -561,21 +561,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "h25WUyBe4528fW",
-    "name": "Channel S",
-    "sources": {
-      "streams": [
-        "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ben",
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "62eKndgtAr3oQz",
     "name": "Chaos on Cam",
     "sources": {
@@ -815,6 +800,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5n1sIDsJoG2CPj",
+    "name": "Der TV",
+    "sources": {
+      "streams": [
+        "https://stream.berosat.live/hls/der-tv/der-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dQ9sIG5xcxVjIW",
     "name": "Dog the Bounty Hunter UK",
     "sources": {
@@ -1028,6 +1027,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "D6bV62QbdgsCop",
+    "name": "FMTV",
+    "sources": {
+      "streams": [
+        "https://s2.tvdatta.com:3307/hybrid/play.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "xAwIJiuvV7pfvX",
     "name": "GB News",
     "sources": {
@@ -1091,12 +1104,13 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "zwddtNggcoJeiE",
-    "name": "GOD TV",
+    "nanoid": "SujmGQGFwzlzC0",
+    "name": "GOD TV Asia",
     "sources": {
       "streams": [
         "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
-        "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
+        "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8",
+        "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1106,11 +1120,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "SujmGQGFwzlzC0",
-    "name": "GOD TV Asia",
+    "nanoid": "INfPIz5ZJBlnwZ",
+    "name": "GOD TV UK & Europe",
     "sources": {
       "streams": [
-        "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8"
+        "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8"
       ]
     },
     "languages": [
@@ -1132,7 +1146,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "fROG7Xv2Vlx2Vb",
@@ -1147,7 +1161,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "8VTGeN5gQOkuFc",
@@ -1244,20 +1258,6 @@
     "sources": {
       "streams": [
         "https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gfaamDst89W7kn",
-    "name": "Horrid Henry",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Fw16joHIp8k"
       ]
     },
     "languages": [
@@ -1495,6 +1495,35 @@
     },
     "languages": [
       "hin"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "zWwfqA3p0K05mJ",
+    "name": "KICC TV",
+    "sources": {
+      "streams": [
+        "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8",
+        "https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kbIcJr1e1A5y4D",
+    "name": "KMTV",
+    "sources": {
+      "streams": [
+        "https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "uk",
     "isGeoBlocked": false
@@ -1756,9 +1785,33 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "uUyFGrfi3LrrfU",
+    "name": "MTA1 World",
+    "sources": {
+      "streams": [
+        "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8",
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8",
+        "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "ben",
+      "deu",
+      "eng",
+      "fra",
+      "urd"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "840FgWNafPoU83",
     "name": "MTA2 Europe",
     "sources": {
+      "streams": [
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/TEGnBvhnCj0"
       ]
@@ -1780,7 +1833,7 @@
     "name": "MTA3 Al-Arabia",
     "sources": {
       "streams": [
-        "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8"
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/_IZxTaXP4Xc"
@@ -1797,7 +1850,7 @@
     "name": "MTA4 Africa",
     "sources": {
       "streams": [
-        "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8"
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8"
       ]
     },
     "languages": [
@@ -1814,7 +1867,7 @@
     "name": "MTA5 Africa",
     "sources": {
       "streams": [
-        "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8"
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8"
       ]
     },
     "languages": [
@@ -1830,6 +1883,9 @@
     "nanoid": "8aepLLt93YRC0U",
     "name": "MTA6 Asia",
     "sources": {
+      "streams": [
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/e2NELtEb_nI"
       ]
@@ -1846,11 +1902,31 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "iaqZtNqjxbaRq8",
+    "name": "MTA7 Asia",
+    "sources": {
+      "streams": [
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
+      "ben",
+      "eng",
+      "hin",
+      "mal",
+      "tam",
+      "urd"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jVLg1Tk3qRtGOF",
     "name": "MTA8 America",
     "sources": {
       "streams": [
-        "https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8"
+        "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8"
       ]
     },
     "languages": [
@@ -1878,9 +1954,8 @@
     "name": "Mystery TV",
     "sources": {
       "streams": [
-        "https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8",
-        "https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8",
-        "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8"
+        "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8",
+        "https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2686,7 +2761,7 @@
       "eng"
     ],
     "country": "uk",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "Gu6p4thlluwdAL",
@@ -3144,6 +3219,7 @@
     "sources": {
       "streams": [
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },

@@ -107,6 +107,7 @@
     "name": "Al Saudiya",
     "sources": {
       "streams": [
+        "https://live.msnetworks.net/saudi-tv/master.m3u8",
         "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8"
       ]
     },
@@ -193,20 +194,6 @@
       "streams": [
         "https://live-news.asharq.com/asharq.m3u8",
         "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Tl12ojqlqKkMqp",
-    "name": "Asharq Radio",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
       ]
     },
     "languages": [
@@ -319,6 +306,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "szTcH8uBBiqxys",
+    "name": "Jeddah Radio",
+    "sources": {
+      "streams": [
+        "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ReX8AreJwWmYHR",
     "name": "KSA Sports",
     "sources": {
@@ -345,6 +346,20 @@
     ],
     "country": "sa",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "XFAEXMLy8N316a",
+    "name": "M+",
+    "sources": {
+      "streams": [
+        "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "yleIKDrRKbucGA",
@@ -477,7 +492,7 @@
     "name": "العربية إف إم Alarabiya FM",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/73r09e4BxVA"
+        "https://www.youtube-nocookie.com/embed/yyAD3LIoiVI"
       ]
     },
     "languages": [

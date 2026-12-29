@@ -118,12 +118,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Rbhi1IeYnyJ3gG",
-    "name": "Cedros TV",
+    "nanoid": "LzDCMK6w2Gbji4",
+    "name": "Canal 6",
     "sources": {
       "streams": [
         {
-          "url": "https://eu1.servers10.com:8081/cedrostv/index.m3u8"
+          "url": "https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8"
         }
       ]
     },
@@ -131,7 +131,7 @@
       "spa"
     ],
     "country": "cr",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "bK2TlT0v8UWAuh",
@@ -569,6 +569,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "FY9JMfvI9sWSMw",
+    "name": "TeleBrunca",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "0dNDSI0p6Xtcvm",
     "name": "TeleMas",
     "sources": {
@@ -623,6 +639,22 @@
       "streams": [
         {
           "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "46bhWZVm1EdjmB",
+    "name": "TV Cartago Digital",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://video2.getstreamhosting.com:19360/8110/8110.m3u8"
         }
       ]
     },

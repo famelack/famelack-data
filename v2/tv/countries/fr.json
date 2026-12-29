@@ -269,7 +269,7 @@
     "name": "B SMART",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/aVC3RF-PoIg"
+        "https://www.youtube-nocookie.com/embed/uaSYUdNTNhc"
       ]
     },
     "languages": [
@@ -582,6 +582,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "y7KOzchXFTd8Tk",
+    "name": "BIP TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://hls-biptv.archistream.live/hls/master.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9liJNhs1fNC6iE",
     "name": "Brionnais TV",
     "sources": {
@@ -620,6 +636,22 @@
       "streams": [
         {
           "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LKw5dooNM64sYJ",
+    "name": "Canal 32",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://canal32-lineaire.b-cdn.net/master.m3u8"
         }
       ]
     },
@@ -1098,7 +1130,7 @@
           "url": "https://france24.lls.pbs.org/index.m3u8"
         },
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96"
+          "url": "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8"
         }
       ],
       "youtube": [
@@ -1158,13 +1190,13 @@
     "sources": {
       "streams": [
         {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
-        },
-        {
           "url": "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8"
         },
         {
           "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8"
+        },
+        {
+          "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_900.m3u8"
         }
       ],
       "youtube": [
@@ -1682,7 +1714,7 @@
       "tur"
     ],
     "country": "fr",
-    "isGeoBlocked": true
+    "isGeoBlocked": false
   },
   {
     "nanoid": "SbCVyIRCGshv9Z",
@@ -2160,6 +2192,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "e2QKMdwgfK4Vxo",
+    "name": "Simon Super Lapin",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/E4_3zZgkQ9w"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "f1Z2REVZIJr4vr",
     "name": "Sony One Blacklist",
     "sources": {
@@ -2410,20 +2456,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lyqsis1AvWCgnl",
-    "name": "Totally Spies!",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Kwgaf0n0Jd0"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qvCfeLbkgMYghi",
     "name": "Toute l'Histoire",
     "sources": {
@@ -2608,22 +2640,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DCLTXwqB1NQz9D",
-    "name": "TV5Monde Asia",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9852"
-        }
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "2gvbHx7OrU70G2",
     "name": "TV5MONDE Chefs",
     "sources": {
@@ -2715,22 +2731,6 @@
     },
     "languages": [
       "eng",
-      "fra"
-    ],
-    "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4iaZvz0DlRN5Ya",
-    "name": "ViaMatele",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
       "fra"
     ],
     "country": "fr",

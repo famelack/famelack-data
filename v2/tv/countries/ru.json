@@ -92,6 +92,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mAl50UnEXvw3NE",
+    "name": "Afontovo",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://stream.afontovo.ru/hd.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "hCnlUCWzC85Pyo",
     "name": "AIST TV",
     "sources": {
@@ -767,6 +783,22 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "ZNnuqalDOTlBV9",
+    "name": "Channel 4",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "yVNR591w218Gmb",
     "name": "Channel 5",
     "sources": {
@@ -988,9 +1020,6 @@
     "name": "Enisey",
     "sources": {
       "streams": [
-        {
-          "url": "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8"
-        },
         {
           "url": "https://tshift-1.telecoma.tv/enisei/index.m3u8"
         }
@@ -2137,6 +2166,22 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "kJxhW4T0WgcTGG",
+    "name": "Rossiya 1 Vainah",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7cwJKMK6fPevgm",
     "name": "RT",
     "sources": {
@@ -2243,10 +2288,10 @@
           "url": "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8"
         },
         {
-          "url": "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8"
+          "url": "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8"
         },
         {
-          "url": "https://streaming.thestream.cyou/live/46.m3u8"
+          "url": "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8"
         }
       ]
     },
