@@ -23642,7 +23642,11 @@
         {
           "url": "https://stream.zeno.fm/63kdg03m2uhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/63kdg03m2uhvv"
+            }
           }
         }
       ]

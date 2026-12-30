@@ -733,7 +733,7 @@
     "name": "DANCEable Radio",
     "sources": {
       "streams": [
-        "https://s9.myradiostream.com:35944/;"
+        "https://s9.myradiostream.com:35944/stream"
       ]
     },
     "languages": [
@@ -792,6 +792,7 @@
     "name": "Disco Diamond Radio",
     "sources": {
       "streams": [
+        "https://ddr2020.radioca.st/stream",
         "https://discodiamond.radioca.st/stream"
       ]
     },
@@ -1215,20 +1216,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ntrsvVRJJHqb65",
-    "name": "Next FM",
-    "sources": {
-      "streams": [
-        "https://stream.nextfm.hu/radio/8000/nextfmhu.mp3"
-      ]
-    },
-    "languages": [
-      "hun"
-    ],
-    "country": "hu",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "9kzB7NiGb5kd6r",
     "name": "Oxygen Black Music",
     "sources": {
@@ -1472,6 +1459,7 @@
     "name": "Ozone FM",
     "sources": {
       "streams": [
+        "https://oxygenmusic.hu:8000/ozonefm_128",
         "https://oxygenmusic.hu:8443/ozonefm_320"
       ]
     },
@@ -1970,7 +1958,6 @@
     "name": "SuperDj Rádió",
     "sources": {
       "streams": [
-        "https://s03.diazol.hu:35150/live",
         "https://s03.diazol.hu:35152/stream"
       ]
     },

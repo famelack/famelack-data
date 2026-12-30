@@ -39395,7 +39395,11 @@
         {
           "url": "https://stream-57.zeno.fm/ewtv4c3htyduv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ewtv4c3htyduv"
+            }
           }
         }
       ]

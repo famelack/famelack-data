@@ -135892,7 +135892,11 @@
         {
           "url": "https://stream-57.zeno.fm/ewtv4c3htyduv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/ewtv4c3htyduv"
+            }
           }
         }
       ]
@@ -169027,7 +169031,11 @@
         {
           "url": "https://stream.zeno.fm/63kdg03m2uhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/63kdg03m2uhvv"
+            }
           }
         }
       ]
@@ -170906,7 +170914,11 @@
         {
           "url": "https://stream-57.zeno.fm/6rx2z8u2um0uv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/6rx2z8u2um0uv"
+            }
           }
         }
       ]
@@ -265481,11 +265493,23 @@
   },
   {
     "nanoid": "wDy4hCj5PP7y8X",
-    "name": "Neon Radio XL",
+    "name": "NeonRadio XL",
     "sources": {
       "streams": [
         {
           "url": "https://s12.myradiostream.com:16754/listen.m4a",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s12.myradiostream.com:16754/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s12.myradiostream.com/16754/listen.mp3",
           "metadata": {
             "mode": "worker"
           }
@@ -284492,7 +284516,11 @@
         {
           "url": "https://stream.zeno.fm/q88sscw9uwzuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/q88sscw9uwzuv"
+            }
           }
         }
       ]
@@ -285912,6 +285940,43 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vKsyLTMgrvLEBE",
+    "name": "Party Radio NetConnect",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.yabtab.com/stream.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.yabtab.com/status-json.xsl",
+              "mount": "/stream.aac",
+              "streamUrl": "https://radio.yabtab.com/stream.aac"
+            }
+          }
+        },
+        {
+          "url": "https://radio.yabtab.com/stream.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.yabtab.com/status-json.xsl",
+              "mount": "/stream.mp3",
+              "streamUrl": "https://radio.yabtab.com/stream.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
     "isGeoBlocked": false
   },
   {
@@ -308578,7 +308643,16 @@
         {
           "url": "https://n05.radiojar.com/9gayvb56ckhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/9gayvb56ckhvv/now_playing/"
+            },
+            "context": {
+              "suppress": [
+                "Radio Afghanistan International | Music"
+              ]
+            }
           }
         }
       ]
@@ -310946,7 +311020,11 @@
         {
           "url": "https://stream.zeno.fm/tu63bf6g31zuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/tu63bf6g31zuv"
+            }
           }
         }
       ]
@@ -330164,7 +330242,10 @@
     "sources": {
       "streams": [
         {
-          "url": "https://srv1.braudio.com.br/7236"
+          "url": "https://vzs1.conectmy.com.br/despertar",
+          "metadata": {
+            "mode": "worker"
+          }
         }
       ]
     },
@@ -347880,7 +347961,16 @@
         {
           "url": "https://stream.zeno.fm/jsgayqgxwdstv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/jsgayqgxwdstv"
+            },
+            "context": {
+              "suppress": [
+                "Artist - Title"
+              ]
+            }
           }
         }
       ]
@@ -476329,7 +476419,11 @@
         {
           "url": "https://stream.zeno.fm/rqeyzo6silmuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/rqeyzo6silmuv"
+            }
           }
         }
       ]

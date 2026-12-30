@@ -2661,7 +2661,11 @@
         {
           "url": "https://stream.zeno.fm/63kdg03m2uhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/63kdg03m2uhvv"
+            }
           }
         }
       ]
@@ -7131,7 +7135,10 @@
     "sources": {
       "streams": [
         {
-          "url": "https://srv1.braudio.com.br/7236"
+          "url": "https://vzs1.conectmy.com.br/despertar",
+          "metadata": {
+            "mode": "worker"
+          }
         }
       ]
     },

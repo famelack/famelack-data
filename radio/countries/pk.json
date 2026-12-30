@@ -263,20 +263,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5hRrFR1VIQgaR0",
-    "name": "Radio Pakistan FM 93 Gilgit",
-    "sources": {
-      "streams": [
-        "https://whmsonic.radio.gov.pk:8090/stream"
-      ]
-    },
-    "languages": [
-      "urd"
-    ],
-    "country": "pk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "MNrCqySYBZmzBy",
     "name": "Radio Pakistan FM 93 Karachi",
     "sources": {
@@ -314,6 +300,21 @@
     },
     "languages": [
       "pan",
+      "urd"
+    ],
+    "country": "pk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uw6GGOKmhZC7aO",
+    "name": "Radio Pakistan FM 101 Abbottabad",
+    "sources": {
+      "streams": [
+        "https://whmsonic.radio.gov.pk:8064/stream"
+      ]
+    },
+    "languages": [
+      "pus",
       "urd"
     ],
     "country": "pk",

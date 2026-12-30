@@ -231,7 +231,8 @@
     "name": "City Rádió",
     "sources": {
       "streams": [
-        "https://live.city-radio.ro:8800/;"
+        "https://live.city-radio.ro:8800/;",
+        "https://live.city-radio.ro:8800/stream"
       ]
     },
     "languages": [
@@ -1025,6 +1026,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vKsyLTMgrvLEBE",
+    "name": "Party Radio NetConnect",
+    "sources": {
+      "streams": [
+        "https://radio.yabtab.com/stream.aac",
+        "https://radio.yabtab.com/stream.mp3"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gSlEXP8HeOpJka",
     "name": "Pescobar Radio",
     "sources": {
@@ -1791,11 +1807,67 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "bvZKCc7VxMCj1S",
+    "name": "Rádió GaGa 100% Magyar",
+    "sources": {
+      "streams": [
+        "https://a2.asurahosting.com:6880/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "y1bTqGFJWMhLnC",
     "name": "Rádió GaGa Csíkszék",
     "sources": {
       "streams": [
         "https://a3.my-control-panel.com:6700/radio.mp3"
+      ]
+    },
+    "languages": [
+      "hun"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MxC6uHKWSS9t7L",
+    "name": "Rádió GaGa Dance",
+    "sources": {
+      "streams": [
+        "https://a2.asurahosting.com:7030/radio.mp3"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fClgrKhrhjwG4P",
+    "name": "Rádió GaGa Disco",
+    "sources": {
+      "streams": [
+        "https://a2.asurahosting.com:6850/radio.mp3"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "IRQXDHivzbMsB4",
+    "name": "Rádió GaGa Gold",
+    "sources": {
+      "streams": [
+        "https://a2.asurahosting.com:7020/radio.mp3"
       ]
     },
     "languages": [
@@ -2058,39 +2130,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sqQGMgp4iKA6aI",
-    "name": "Radio Manele Petrecere",
-    "sources": {
-      "streams": [
-        "https://ssl.servereradio.ro/8123/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qCbv7wn9dNt0Ex",
     "name": "Radio Marketescu House & Minimal",
     "sources": {
       "streams": [
         "https://s31.radiolize.com/radio/8020/radio.mp3"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "k50SbZWSTPT4s3",
-    "name": "Radio Marketescu Rap & Trap",
-    "sources": {
-      "streams": [
-        "https://s45.radiolize.com/radio/8060/radio.mp3"
       ]
     },
     "languages": [
@@ -2114,25 +2158,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ObJ9CstCckbi11",
-    "name": "Radio Marketescu Travel",
-    "sources": {
-      "streams": [
-        "https://s103.radiolize.com:8020/radio.mp3"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "B5mApUj33Pg5xa",
     "name": "Radio Mediaș 725",
     "sources": {
       "streams": [
-        "https://mediasfm.eushells.ro:8082/;stream.nsv"
+        "https://mediasfm.eushells.ro:8082/;stream.nsv",
+        "https://mediasfm.eushells.ro:8082/stream"
       ]
     },
     "languages": [
@@ -2383,20 +2414,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "bD306nrtbdBAy4",
-    "name": "Radio Romanian Dance",
-    "sources": {
-      "streams": [
-        "https://asculta.radioromanian.net:8100/;"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2AmMtbh08yMMnS",
     "name": "Radio Romantic",
     "sources": {
@@ -2501,62 +2518,6 @@
       "streams": [
         "https://stream.zeno.fm/87sktrysmuqtv",
         "https://stream.zeno.fm/zt84vax7ptzuv"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "19rHyJ5kzIgXtL",
-    "name": "Radio Stil România Dance",
-    "sources": {
-      "streams": [
-        "https://dance.radiostill.ro/8166/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4ZQH7KPvXwp9Tx",
-    "name": "Radio Stil România Manele",
-    "sources": {
-      "streams": [
-        "https://mp3.radiostill.ro:8888/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iRDcbillLVi3vu",
-    "name": "Radio Stil România Popular",
-    "sources": {
-      "streams": [
-        "https://popular.radiostill.ro/8176/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "UBhGWeJrQ0ZooH",
-    "name": "Radio Sud Craiova",
-    "sources": {
-      "streams": [
-        "https://radiosud.ro/stream"
       ]
     },
     "languages": [
@@ -3200,20 +3161,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "hL5LG5Xesn0BK5",
-    "name": "Realitatea FM",
-    "sources": {
-      "streams": [
-        "https://shout.realitatea.net:8001/rfmweb"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "eGwDvl3nPB8KxS",
     "name": "Régió Rádió",
     "sources": {
@@ -3656,21 +3603,6 @@
     "sources": {
       "streams": [
         "https://asculta.superfmradio.ro/9720/stream"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9s55Nu3sZ1jJiV",
-    "name": "Supersonic Radio",
-    "sources": {
-      "streams": [
-        "https://radiotrucker.com/en/play/supersonic-radio",
-        "https://s5.radio.co/s08e5c5875/listen"
       ]
     },
     "languages": [

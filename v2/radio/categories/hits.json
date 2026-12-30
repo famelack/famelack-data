@@ -56652,6 +56652,43 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vKsyLTMgrvLEBE",
+    "name": "Party Radio NetConnect",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://radio.yabtab.com/stream.aac",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.yabtab.com/status-json.xsl",
+              "mount": "/stream.aac",
+              "streamUrl": "https://radio.yabtab.com/stream.aac"
+            }
+          }
+        },
+        {
+          "url": "https://radio.yabtab.com/stream.mp3",
+          "metadata": {
+            "mode": "direct",
+            "adapter": "icecast",
+            "params": {
+              "endpoint": "https://radio.yabtab.com/status-json.xsl",
+              "mount": "/stream.mp3",
+              "streamUrl": "https://radio.yabtab.com/stream.mp3"
+            }
+          }
+        }
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OOdS39SObxFDYS",
     "name": "PartyFM",
     "sources": {

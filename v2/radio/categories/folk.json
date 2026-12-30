@@ -8624,7 +8624,11 @@
         {
           "url": "https://stream.zeno.fm/tu63bf6g31zuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/tu63bf6g31zuv"
+            }
           }
         }
       ]

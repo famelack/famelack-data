@@ -327,24 +327,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6QlTsvXOAp9pDo",
-    "name": "Radio Chaouen",
-    "sources": {
-      "streams": [
-        "https://streaming.radionomy.com/JamendoLounge"
-      ]
-    },
-    "languages": [
-      "ell",
-      "eng",
-      "fra",
-      "kur",
-      "swa"
-    ],
-    "country": "ma",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ZWEBKvQb1Zm6Z8",
     "name": "Radio Manarat",
     "sources": {
@@ -486,6 +468,34 @@
       "ara",
       "eng",
       "fra"
+    ],
+    "country": "ma",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EcUegg0GrhFVj7",
+    "name": "Yabiladi Azawan Amazigh",
+    "sources": {
+      "streams": [
+        "https://radio.yabiladi.com:9002/;stream.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ma",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HFoxCqsu245eF6",
+    "name": "Yabiladi Chaabi Maroc",
+    "sources": {
+      "streams": [
+        "https://radio.yabiladi.com:8102/;stream.mp3"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "ma",
     "isGeoBlocked": false

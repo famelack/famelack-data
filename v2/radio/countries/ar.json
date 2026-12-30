@@ -3031,7 +3031,11 @@
         {
           "url": "https://stream.zeno.fm/q88sscw9uwzuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/q88sscw9uwzuv"
+            }
           }
         }
       ]

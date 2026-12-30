@@ -19819,6 +19819,38 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "uRihRdB0bOnj1d",
+    "name": "Fahada FM Sinhala",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "sin"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gROh9Ec1J6yccd",
+    "name": "Fahada FM Tamil",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://fahada-tv.aktharcrash.workers.dev/fahada-fm.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "lk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "c8T2y2eUZE20gH",
     "name": "Fairbanks Open Radio 90.9 FM",
     "sources": {
@@ -23330,7 +23362,11 @@
         {
           "url": "https://stream-57.zeno.fm/6rx2z8u2um0uv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/6rx2z8u2um0uv"
+            }
           }
         }
       ]
@@ -44750,7 +44786,16 @@
         {
           "url": "https://n05.radiojar.com/9gayvb56ckhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/9gayvb56ckhvv/now_playing/"
+            },
+            "context": {
+              "suppress": [
+                "Radio Afghanistan International | Music"
+              ]
+            }
           }
         }
       ]
@@ -52049,7 +52094,16 @@
         {
           "url": "https://stream.zeno.fm/jsgayqgxwdstv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/jsgayqgxwdstv"
+            },
+            "context": {
+              "suppress": [
+                "Artist - Title"
+              ]
+            }
           }
         }
       ]

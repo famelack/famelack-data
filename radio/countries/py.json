@@ -59,20 +59,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "x3eagf0RwiNumt",
-    "name": "FM Popular 103.1",
-    "sources": {
-      "streams": [
-        "https://rds3.desdeparaguay.net/transpopular/transpopular/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Uzvhi2mHEX4GyU",
     "name": "Go Radio",
     "sources": {
@@ -93,20 +79,6 @@
       "streams": [
         "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8becf",
         "https://rds3.desdeparaguay.net/transpalma/transpalma/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "H7WMwpQR6UaMvr",
-    "name": "Radio 780 AM",
-    "sources": {
-      "streams": [
-        "https://rds3.desdeparaguay.net/mov780/mov780.stream/media_w1683876153_4245.aac"
       ]
     },
     "languages": [
@@ -158,12 +130,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BJRsGuXBvxeXUn",
+    "name": "Radio Aranduka 87.9 FM",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8",
+        "https://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "gI5zcm2dLzpzhM",
     "name": "Radio Aspen 102.7 FM",
     "sources": {
       "streams": [
         "https://copaco.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8",
-        "https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8",
         "https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8"
       ]
     },
@@ -207,6 +193,20 @@
     "sources": {
       "streams": [
         "https://stream.zeno.fm/hvnh6d5uebruv"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "CZugHQCCCSnMWO",
+    "name": "Radio Mix 90.1 FM",
+    "sources": {
+      "streams": [
+        "https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8"
       ]
     },
     "languages": [

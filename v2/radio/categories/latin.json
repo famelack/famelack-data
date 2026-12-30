@@ -14824,11 +14824,23 @@
   },
   {
     "nanoid": "wDy4hCj5PP7y8X",
-    "name": "Neon Radio XL",
+    "name": "NeonRadio XL",
     "sources": {
       "streams": [
         {
           "url": "https://s12.myradiostream.com:16754/listen.m4a",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s12.myradiostream.com:16754/listen.mp3",
+          "metadata": {
+            "mode": "worker"
+          }
+        },
+        {
+          "url": "https://s12.myradiostream.com/16754/listen.mp3",
           "metadata": {
             "mode": "worker"
           }

@@ -13463,7 +13463,16 @@
         {
           "url": "https://n05.radiojar.com/9gayvb56ckhvv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "radiojar",
+            "params": {
+              "endpoint": "https://www.radiojar.com/api/stations/9gayvb56ckhvv/now_playing/"
+            },
+            "context": {
+              "suppress": [
+                "Radio Afghanistan International | Music"
+              ]
+            }
           }
         }
       ]

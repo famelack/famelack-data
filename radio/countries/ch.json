@@ -1263,8 +1263,8 @@
     "name": "GOAT Radio",
     "sources": {
       "streams": [
-        "https://www.digris.ch/stream/897a2939-b6db-42c6-8760-28908bcf8b25",
-        "https://20min.dmd2streaming.com/20minuten_radio_64.aac"
+        "https://20min.dmd2streaming.com/20minuten_radio_64.aac",
+        "https://www.digris.ch/stream/897a2939-b6db-42c6-8760-28908bcf8b25"
       ]
     },
     "languages": [
@@ -2928,6 +2928,20 @@
     "sources": {
       "streams": [
         "https://mp3.radiox.ch/standard.ogg"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "ch",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nO1Weev0gCW1cb",
+    "name": "Radio Zürich Nord",
+    "sources": {
+      "streams": [
+        "https://bayern.streampanel.cloud:11145/stream"
       ]
     },
     "languages": [

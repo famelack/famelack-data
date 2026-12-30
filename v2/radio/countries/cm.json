@@ -988,7 +988,16 @@
         {
           "url": "https://stream.zeno.fm/jsgayqgxwdstv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/jsgayqgxwdstv"
+            },
+            "context": {
+              "suppress": [
+                "Artist - Title"
+              ]
+            }
           }
         }
       ]

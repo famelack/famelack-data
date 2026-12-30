@@ -507,7 +507,11 @@
         {
           "url": "https://stream-57.zeno.fm/6rx2z8u2um0uv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/6rx2z8u2um0uv"
+            }
           }
         }
       ]

@@ -2319,7 +2319,11 @@
         {
           "url": "https://stream.zeno.fm/rqeyzo6silmuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/rqeyzo6silmuv"
+            }
           }
         }
       ]

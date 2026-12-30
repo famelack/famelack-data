@@ -17438,7 +17438,10 @@
     "sources": {
       "streams": [
         {
-          "url": "https://srv1.braudio.com.br/7236"
+          "url": "https://vzs1.conectmy.com.br/despertar",
+          "metadata": {
+            "mode": "worker"
+          }
         }
       ]
     },
@@ -18800,7 +18803,16 @@
         {
           "url": "https://stream.zeno.fm/jsgayqgxwdstv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/jsgayqgxwdstv"
+            },
+            "context": {
+              "suppress": [
+                "Artist - Title"
+              ]
+            }
           }
         }
       ]
@@ -26092,7 +26104,11 @@
         {
           "url": "https://stream.zeno.fm/rqeyzo6silmuv",
           "metadata": {
-            "mode": "worker"
+            "mode": "direct",
+            "adapter": "zeno",
+            "params": {
+              "endpoint": "https://api.zeno.fm/mounts/metadata/subscribe/rqeyzo6silmuv"
+            }
           }
         }
       ]
