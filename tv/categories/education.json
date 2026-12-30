@@ -72,20 +72,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "5ZGnLxWOqASmvp",
-    "name": "Asharq Discovery",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "pVooxzCC6qiR4C",
     "name": "BATV Educational Channel",
     "sources": {
@@ -639,6 +625,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "o1ZCj1yQeD7Xnc",
+    "name": "EBC General Education",
+    "sources": {
+      "streams": [
+        "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "giP8gsCtm4HmkP",
+    "name": "EBC Lifelong Learning",
+    "sources": {
+      "streams": [
+        "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "IvsuFrM7fgKeFe",
     "name": "EBS 1TV",
     "sources": {
@@ -929,20 +943,6 @@
     "sources": {
       "streams": [
         "https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ttd3hwX2ADeiyl",
-    "name": "LA36",
-    "sources": {
-      "streams": [
-        "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8"
       ]
     },
     "languages": [
@@ -1457,20 +1457,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "x4lyf4pNwLJhfT",
-    "name": "The Indonesia Channel",
-    "sources": {
-      "streams": [
-        "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BTeDWeKiaGSnnq",
     "name": "Throng Discover",
     "sources": {
@@ -1667,6 +1653,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "igJmo5J6YhgXmV",
+    "name": "Unifranz",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/8192/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "JvGEcuMecAcih8",
     "name": "Unison TV",
     "sources": {
@@ -1720,6 +1720,20 @@
       "spa"
     ],
     "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vvLSrEdftAhFqe",
+    "name": "Vyas Channel",
+    "sources": {
+      "streams": [
+        "https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "in",
     "isGeoBlocked": false
   },
   {

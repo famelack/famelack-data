@@ -35,22 +35,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "sPGmyALtlBkjD3",
-    "name": "Ameritrade",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://tdameritrade-vizio.amagi.tv/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8W6k7lrcWYDap4",
     "name": "apart TV",
     "sources": {
@@ -87,9 +71,6 @@
       "streams": [
         {
           "url": "https://live-news.asharq.com/asharq.m3u8"
-        },
-        {
-          "url": "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8"
         }
       ]
     },
@@ -116,20 +97,6 @@
       "fra"
     ],
     "country": "fr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KsjaxPP1L7V1lh",
-    "name": "Biznes TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/AmWYldMblvc"
-      ]
-    },
-    "languages": [
-      "aze"
-    ],
-    "country": "az",
     "isGeoBlocked": false
   },
   {
@@ -547,6 +514,22 @@
       "ron"
     ],
     "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hNA8RP7NoiPpEi",
+    "name": "Le Nouveau Manager TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://lnmlive.com/live/lnmtv.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "bj",
     "isGeoBlocked": false
   },
   {

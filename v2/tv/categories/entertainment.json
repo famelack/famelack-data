@@ -480,22 +480,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2dDtYKwPPHApXm",
-    "name": "AlternaTV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://tv.alterna.ar/web/live.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8jiJPk9xiCpTar",
     "name": "Amarin TV",
     "sources": {
@@ -859,6 +843,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "E04RKOUYWLxfud",
+    "name": "Bob Ross",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/RGDwTMn019w"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "AdIl1CSIOqCaJ6",
     "name": "Bol Entertainment",
     "sources": {
@@ -888,23 +886,6 @@
       "hin"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "82MILM604jQBn0",
-    "name": "Bonce TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://seswa.bonce.tv/hls/bonceswa.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "nld",
-      "pap"
-    ],
-    "country": "cw",
     "isGeoBlocked": false
   },
   {
@@ -1097,22 +1078,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "d978UybcYA16ux",
-    "name": "Canal N",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "br",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "QA1x5OQRH7UVPJ",
     "name": "Canal Nets",
     "sources": {
@@ -1193,22 +1158,6 @@
       "spa"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "A9tPf7Rzt5ngpc",
-    "name": "Canica TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
     "isGeoBlocked": false
   },
   {
@@ -1426,9 +1375,6 @@
       "streams": [
         {
           "url": "https://tshift-1.telecoma.tv/8channel/index.m3u8"
-        },
-        {
-          "url": "https://v4.proofix.ru/8tv-russia/index.m3u8"
         }
       ]
     },
@@ -1537,7 +1483,7 @@
   },
   {
     "nanoid": "PGCEtKFHRk5CDn",
-    "name": "Circle",
+    "name": "Circle Country",
     "sources": {
       "streams": [
         {
@@ -1556,22 +1502,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "qiqjHQNcBXUBt4",
-    "name": "City Channel HD",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://live.skystream.in/live/citytv2924/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "mal"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "iebP1nhV4yvezc",
@@ -1603,6 +1533,22 @@
       "spa"
     ],
     "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "uvRyQ6IoXEUJJX",
+    "name": "Claro Vision TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
     "isGeoBlocked": false
   },
   {
@@ -1706,13 +1652,13 @@
     "sources": {
       "streams": [
         {
+          "url": "https://fta.ektv.in/live/18/master.m3u8"
+        },
+        {
           "url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u8"
         },
         {
           "url": "https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8"
-        },
-        {
-          "url": "https://fta.ektv.in/live/18/master.m3u8"
         }
       ]
     },
@@ -1969,22 +1915,6 @@
       "mal"
     ],
     "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "KutUbScYEcqvqz",
-    "name": "Durian TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://duriantvph.itunerworldwide.workers.dev/master.live.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tgl"
-    ],
-    "country": "ph",
     "isGeoBlocked": false
   },
   {
@@ -2487,6 +2417,22 @@
       "eng"
     ],
     "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "swg1noloxNDS5D",
+    "name": "Ficom Channel",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
     "isGeoBlocked": false
   },
   {
@@ -3053,6 +2999,9 @@
     "sources": {
       "streams": [
         {
+          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8"
+        },
+        {
           "url": "https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8"
         }
       ]
@@ -3061,22 +3010,6 @@
       "urd"
     ],
     "country": "pk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "5ylmup4ChZMQ5g",
-    "name": "Hype TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://hypetvphbydtmmbs.itunerworldwide.workers.dev/master.live.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tgl"
-    ],
-    "country": "ph",
     "isGeoBlocked": false
   },
   {
@@ -3286,7 +3219,7 @@
     "name": "Jaya Tv Live",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/HvTU7wAZuY8"
+        "https://www.youtube-nocookie.com/embed/oYa8TJVAnow"
       ]
     },
     "languages": [
@@ -4120,13 +4053,13 @@
     "sources": {
       "streams": [
         {
+          "url": "https://fta.ektv.in/live/23/master.m3u8"
+        },
+        {
           "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8"
         },
         {
           "url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8"
-        },
-        {
-          "url": "https://fta.ektv.in/live/23/master.m3u8"
         }
       ]
     },
@@ -4175,22 +4108,6 @@
       "streams": [
         {
           "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ve",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tbGxevqWx6uLGr",
-    "name": "Maxima TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://maximatv.net/hls/stream.m3u8"
         }
       ]
     },
@@ -4389,10 +4306,10 @@
     "sources": {
       "streams": [
         {
-          "url": "https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8"
+          "url": "https://fta.ektv.in/live/351/master.m3u8"
         },
         {
-          "url": "https://fta.ektv.in/live/351/master.m3u8"
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8"
         },
         {
           "url": "https://streams.tangotv.in/MHONEDILSE/ORIGIN/index.m3u8"
@@ -4543,10 +4460,13 @@
     "sources": {
       "streams": [
         {
-          "url": "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8"
+          "url": "https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8"
         },
         {
           "url": "https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8"
+        },
+        {
+          "url": "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8"
         }
       ]
     },
@@ -4899,6 +4819,22 @@
       "fra"
     ],
     "country": "tg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VI1f12kgFZ6WBR",
+    "name": "Oasis TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
     "isGeoBlocked": false
   },
   {
@@ -5940,13 +5876,13 @@
     "sources": {
       "streams": [
         {
+          "url": "https://fta.ektv.in/live/274/master.m3u8"
+        },
+        {
           "url": "https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8"
         },
         {
           "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8"
-        },
-        {
-          "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8"
         }
       ]
     },
@@ -6260,38 +6196,6 @@
       "ell"
     ],
     "country": "gr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wTn8t48jb6lXBN",
-    "name": "Star Television",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://startelevisionph.itunerworldwide.workers.dev/master.live.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tgl"
-    ],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "25KpPpidlrPZ8K",
-    "name": "Star TV Philippines",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://startvphilippines.itunerworldwide.workers.dev/master.live.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tgl"
-    ],
-    "country": "ph",
     "isGeoBlocked": false
   },
   {
@@ -7255,6 +7159,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "igJmo5J6YhgXmV",
+    "name": "Unifranz",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://edge.enhdtv.com/8192/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2uGXU96QMW7Acl",
     "name": "Univers TV",
     "sources": {
@@ -7565,6 +7485,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "3sCHCCSjqRabC1",
+    "name": "Willax Televisión",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/X79ntj-3eDM"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "D9R8Q9k4OT66XF",
     "name": "Wipeout Xtra",
     "sources": {
@@ -7666,6 +7600,9 @@
         },
         {
           "url": "https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8"
+        },
+        {
+          "url": "https://younghollywood-vizio.amagi.tv/playlist.m3u8"
         }
       ]
     },

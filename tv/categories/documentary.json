@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2dDtYKwPPHApXm",
-    "name": "AlternaTV",
-    "sources": {
-      "streams": [
-        "https://tv.alterna.ar/web/live.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ToqlJvEl39Hjn4",
     "name": "Animal Planet Latin America",
     "sources": {
@@ -40,34 +26,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "5ZGnLxWOqASmvp",
-    "name": "Asharq Discovery",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eNsC6GxX1XiJq8",
-    "name": "Asharq Documentary",
-    "sources": {
-      "streams": [
-        "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "54R2DRyAaS8Mcs",
@@ -484,9 +442,9 @@
     "name": "History Hit",
     "sources": {
       "streams": [
-        "https://lds-timeline-plex.amagi.tv/playlist.m3u8",
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8",
-        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8"
+        "https://ldsaaaaaa-timeline-samsungau-awedz.amagi.tv/playlist/ldsAAAAAA-timeline-samsungau/playlist.m3u8",
+        "https://timeline-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -968,6 +926,18 @@
       "rus"
     ],
     "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZvBhDNg8lMIuPr",
+    "name": "SAF-AI TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/05a98HlMAU4"
+      ]
+    },
+    "languages": [],
+    "country": "ro",
     "isGeoBlocked": false
   },
   {

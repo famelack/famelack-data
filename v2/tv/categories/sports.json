@@ -324,6 +324,38 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "YFqOd9RFAP2HGq",
+    "name": "Bahrain Sports 1",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "bh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SBDiIYv6gMiZbW",
+    "name": "Bahrain Sports 2",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "bh",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ryl2lCtBRetuci",
     "name": "beIN SPORTS Türkiye",
     "sources": {
@@ -1642,9 +1674,6 @@
     "sources": {
       "streams": [
         {
-          "url": "https://pac12-roku-us.amagi.tv/playlist.m3u8"
-        },
-        {
           "url": "https://pac12-samsungus.amagi.tv/playlist.m3u8"
         }
       ]
@@ -1752,7 +1781,7 @@
       "eng"
     ],
     "country": "ph",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "ZSj74UmnkvuvdN",
@@ -1768,7 +1797,7 @@
       "eng"
     ],
     "country": "ph",
-    "isGeoBlocked": false
+    "isGeoBlocked": true
   },
   {
     "nanoid": "A7KiTJBJvkHgIp",
@@ -2453,20 +2482,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "vtSycR8Kbn52EY",
-    "name": "TJK TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/mlYEY1M0Zl8"
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "8XIUg59NAWU8Uh",
     "name": "TNT Sports Premium",
     "sources": {
@@ -2730,22 +2745,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "EKNDDi7VGJbPZ6",
-    "name": "TyC Sports",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
     "isGeoBlocked": false
   },
   {
