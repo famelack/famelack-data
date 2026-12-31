@@ -514,6 +514,7 @@
     "name": "Carousel",
     "sources": {
       "streams": [
+        "https://stream.russian-tv.com/stream?channel=karusel",
         "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8"
       ]
@@ -751,6 +752,20 @@
       "spa"
     ],
     "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "xd4eD43c9R6WmY",
+    "name": "Christian Youth Channel CYC",
+    "sources": {
+      "streams": [
+        "https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1718,6 +1733,21 @@
       "por"
     ],
     "country": "br",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "MuLLCQujp8SxCW",
+    "name": "Nickelodeon",
+    "sources": {
+      "streams": [
+        "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
     "isGeoBlocked": false
   },
   {
