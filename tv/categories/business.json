@@ -63,7 +63,22 @@
     "name": "Asharq News",
     "sources": {
       "streams": [
+        "https://live-news-v2.asharq.com/asharq.m3u8",
         "https://live-news.asharq.com/asharq.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Tl12ojqlqKkMqp",
+    "name": "Asharq Radio",
+    "sources": {
+      "streams": [
+        "https://live-radio.asharq.com/asharq.m3u8"
       ]
     },
     "languages": [
@@ -85,6 +100,23 @@
       "fra"
     ],
     "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KsjaxPP1L7V1lh",
+    "name": "Biznes TV",
+    "sources": {
+      "streams": [
+        "https://biznestv.az/hls/live.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hkWunRdYuaA"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
     "isGeoBlocked": false
   },
   {
@@ -454,20 +486,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hNA8RP7NoiPpEi",
-    "name": "Le Nouveau Manager TV",
-    "sources": {
-      "streams": [
-        "https://lnmlive.com/live/lnmtv.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "bj",
     "isGeoBlocked": false
   },
   {

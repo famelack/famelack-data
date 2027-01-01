@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "DhFWPxFh4aKhyC",
-    "name": "Avivamiento TV",
-    "sources": {
-      "streams": [
-        "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "KstfcDMjN0CcgR",
     "name": "Bendicion Channel",
     "sources": {
@@ -88,7 +74,8 @@
     "name": "BUM Television",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/visiondorada.m3u8"
+        "https://movil.ejeserver.com/live/visiondorada.m3u8",
+        "https://video.ejeserver.com/live/visiondorada.m3u8"
       ]
     },
     "languages": [
@@ -130,7 +117,8 @@
     "name": "Canal 8 TV+",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/canal8tv.m3u8"
+        "https://movil.ejeserver.com/live/canal8tv.m3u8",
+        "https://video.ejeserver.com/live/canal8tv.m3u8"
       ]
     },
     "languages": [
@@ -210,11 +198,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "nygDUxp3RgEFzv",
+    "name": "Canal Mas Television",
+    "sources": {
+      "streams": [
+        "https://movil.ejeserver.com/live/teledoradahd.m3u8",
+        "https://video.ejeserver.com/live/teledoradahd.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "QA1x5OQRH7UVPJ",
     "name": "Canal Nets",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/nets.m3u8"
+        "https://movil.ejeserver.com/live/nets.m3u8",
+        "https://video.ejeserver.com/live/nets.m3u8"
       ]
     },
     "languages": [
@@ -298,7 +302,7 @@
     "name": "CityTv",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4goyIJW3Yb0"
+        "https://www.youtube-nocookie.com/embed/HRGYgdnSeHk"
       ]
     },
     "languages": [
@@ -327,7 +331,8 @@
     "name": "CNC Bugavision",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/cncbuga.m3u8"
+        "https://movil.ejeserver.com/live/cncbuga.m3u8",
+        "https://video.ejeserver.com/live/cncbuga.m3u8"
       ]
     },
     "languages": [
@@ -355,7 +360,8 @@
     "name": "CNC Santander de Quilichao",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/cncsantander.m3u8"
+        "https://movil.ejeserver.com/live/cncsantander.m3u8",
+        "https://video.ejeserver.com/live/cncsantander.m3u8"
       ]
     },
     "languages": [
@@ -481,10 +487,26 @@
     "name": "MasMusica FM",
     "sources": {
       "streams": [
-        "https://movil.ejeserver.com/live/masmusica.m3u8"
+        "https://movil.ejeserver.com/live/masmusica.m3u8",
+        "https://video.ejeserver.com/live/masmusica.m3u8"
       ]
     },
     "languages": [
+      "spa"
+    ],
+    "country": "co",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Lzh8NoZwGUGsG2",
+    "name": "MCI Television",
+    "sources": {
+      "streams": [
+        "https://video.ejeserver.com/live/mcitelevision.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
       "spa"
     ],
     "country": "co",
@@ -848,20 +870,6 @@
     "sources": {
       "streams": [
         "https://eu1.servers10.com:8081/teleandes/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "co",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aJPAtWT0lETbk1",
-    "name": "Telebolivar",
-    "sources": {
-      "streams": [
-        "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8"
       ]
     },
     "languages": [

@@ -106,6 +106,9 @@
         },
         {
           "url": "https://cdn.pishow.tv/ott/live/1257/master.m3u8"
+        },
+        {
+          "url": "https://fta.ektv.in/live/771/master.m3u8"
         }
       ]
     },
@@ -516,6 +519,22 @@
       "kor"
     ],
     "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2dDtYKwPPHApXm",
+    "name": "AlternaTV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tv.alterna.ar/web/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -1109,6 +1128,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9QIFKg7aQ0UqIc",
+    "name": "City Eden Play",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://cityeden.catcast.tv/content/34100/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "S1ZYN7hADGka8A",
     "name": "City TV",
     "sources": {
@@ -1561,6 +1596,22 @@
       "ben"
     ],
     "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RszKNvM58V3E5m",
+    "name": "Dismar Radio TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "py",
     "isGeoBlocked": false
   },
   {
@@ -3486,6 +3537,9 @@
       "streams": [
         {
           "url": "https://movil.ejeserver.com/live/masmusica.m3u8"
+        },
+        {
+          "url": "https://video.ejeserver.com/live/masmusica.m3u8"
         }
       ]
     },
@@ -3623,22 +3677,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "8JZH2jVeoWilfK",
-    "name": "Melody FM",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "jo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "5gU0KM4Sn73Y6s",
     "name": "Messatida TV",
     "sources": {
@@ -3707,6 +3745,9 @@
     "name": "mfm",
     "sources": {
       "streams": [
+        {
+          "url": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8"
+        },
         {
           "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8"
         }
@@ -4065,22 +4106,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "LPJDqWkJ3mRR4C",
-    "name": "Nidae AlIslam Radio",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jayXIuE2ZTPuwx",
     "name": "Now 70s",
     "sources": {
@@ -4426,6 +4451,9 @@
     "name": "One TV",
     "sources": {
       "streams": [
+        {
+          "url": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8"
+        },
         {
           "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8"
         }
@@ -5256,22 +5284,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "79RGODupZW3p8n",
-    "name": "Radio Carnaval TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://eu1.servers10.com:8081/8116/index.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BnzbysvLZ1mHZ2",
     "name": "Radio Clasica TV",
     "sources": {
@@ -5712,22 +5724,6 @@
       "streams": [
         {
           "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "okDHJ83ZlAyFOY",
-    "name": "Radio Romania Oltenia-Craiova",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
         }
       ]
     },
@@ -8158,22 +8154,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PqhSs4QgiYSTPX",
-    "name": "TV Exitos",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "U0xG42x0mE1GTr",
     "name": "TV Peruanisima",
     "sources": {
@@ -8263,20 +8243,6 @@
       "spa"
     ],
     "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "njbWsA8ODBjdM0",
-    "name": "Urbana Play 104.3 FM",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/YZ9McjQQJTA"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -8645,22 +8611,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "KTfqjR2nJysy7l",
-    "name": "VM Latino",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lyisHWGyNS2hyW",
     "name": "VoiceOver Radio TV",
     "sources": {
@@ -8898,6 +8848,22 @@
       "sqi"
     ],
     "country": "rs",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bT3Q0cJiDVoIml",
+    "name": "ZikaTV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://tv.zikamansle.fr/flux-direct/live.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
     "isGeoBlocked": false
   },
   {

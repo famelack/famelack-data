@@ -16,6 +16,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "yvnNcHzCVW1CCG",
+    "name": "Al Jadeed",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "lb",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "h1ncAaz3z6G5rC",
     "name": "Al Mayadeen TV",
     "sources": {
@@ -136,6 +152,9 @@
     "sources": {
       "streams": [
         {
+          "url": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8"
+        },
+        {
           "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8"
         }
       ]
@@ -151,6 +170,9 @@
     "name": "MTV Lebanon",
     "sources": {
       "streams": [
+        {
+          "url": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/mtv/playlist.m3u8"
+        },
         {
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8"
         }
@@ -232,6 +254,9 @@
     "sources": {
       "streams": [
         {
+          "url": "https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8"
+        },
+        {
           "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8"
         }
       ]
@@ -265,22 +290,6 @@
       "streams": [
         {
           "url": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "lb",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "rcAVPicFrfGwrS",
-    "name": "Red TV Lebanon",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8"
         }
       ]
     },

@@ -184,12 +184,63 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "5ZGnLxWOqASmvp",
+    "name": "Asharq Discovery",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-discovery.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eNsC6GxX1XiJq8",
+    "name": "Asharq Documentary",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-documentary.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "3IPx7Vn2DfdZ1y",
     "name": "Asharq News",
     "sources": {
       "streams": [
         {
+          "url": "https://live-news-v2.asharq.com/asharq.m3u8"
+        },
+        {
           "url": "https://live-news.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Tl12ojqlqKkMqp",
+    "name": "Asharq Radio",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-radio.asharq.com/asharq.m3u8"
         }
       ]
     },
@@ -393,22 +444,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "LPJDqWkJ3mRR4C",
-    "name": "Nidae AlIslam Radio",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "sa",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "3tweZkdXXLPOu1",
     "name": "Panorama FM",
     "sources": {
@@ -487,6 +522,23 @@
     ],
     "country": "sa",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "kKNFwuPo4kghho",
+    "name": "Saudi Thaqafiya TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://live-thaqafeyah.asharq.com/asharq.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ara",
+      "eng"
+    ],
+    "country": "sa",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "V7Gca2UgeJjvCP",
