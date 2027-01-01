@@ -32,22 +32,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "9UqseJeoJNwuVC",
-    "name": "Antena Monden",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "F1gJBTGOmz90yb",
     "name": "Antiques Road Trip",
     "sources": {
@@ -106,6 +90,9 @@
     "name": "Ayush TV",
     "sources": {
       "streams": [
+        {
+          "url": "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8"
+        },
         {
           "url": "https://cdn.pishow.tv/ott/live/221/master.m3u8"
         },

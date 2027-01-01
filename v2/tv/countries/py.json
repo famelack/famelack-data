@@ -176,12 +176,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FuiSRD0mYmX331",
-    "name": "Farra Play",
+    "nanoid": "OETM24DdxaHZfM",
+    "name": "Invasiva TV",
     "sources": {
       "streams": [
         {
-          "url": "https://stream.farra.com.py/live/farra_low.m3u8"
+          "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8"
         }
       ]
     },
@@ -275,22 +275,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HxsHxTV92v3WvN",
-    "name": "Oviedo TV",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "py",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "DTGn1oGPUrbYoj",
     "name": "Paraguay TV",
     "sources": {
@@ -302,6 +286,22 @@
     },
     "languages": [
       "gug",
+      "spa"
+    ],
+    "country": "py",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2BUOGme9iVm1bq",
+    "name": "Popu TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://copacogen.desdeparaguay.net/universotv/universotv_py_alta/playlist.m3u8?admin=nacion"
+        }
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "py",

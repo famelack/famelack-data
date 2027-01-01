@@ -25,6 +25,9 @@
       "streams": [
         {
           "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8"
+        },
+        {
+          "url": "https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8"
         }
       ]
     },
@@ -1565,6 +1568,22 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "0xr9dDKplwszmy",
+    "name": "Kids TV",
+    "sources": {
+      "streams": [
+        {
+          "url": "https://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+        }
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "X98dZJpeNVSZmP",
     "name": "KidsFlix",
     "sources": {
@@ -2276,7 +2295,7 @@
     "name": "Peppa Pig Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/oa27bmCp8EQ"
+        "https://www.youtube-nocookie.com/embed/vO3Es9Mu1mM"
       ]
     },
     "languages": [
@@ -2695,7 +2714,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RMRgPYG_5UA"
+        "https://www.youtube-nocookie.com/embed/JLD33Fk-ATM"
       ]
     },
     "languages": [
@@ -2709,7 +2728,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/FoUYtjO2aHw"
+        "https://www.youtube-nocookie.com/embed/SPrl78B_lhQ"
       ]
     },
     "languages": [
@@ -3025,22 +3044,6 @@
       "ron"
     ],
     "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "YCPZsdEDhEaJOB",
-    "name": "TRT Cocuk",
-    "sources": {
-      "streams": [
-        {
-          "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
-        }
-      ]
-    },
-    "languages": [
-      "tur"
-    ],
-    "country": "tr",
     "isGeoBlocked": false
   },
   {

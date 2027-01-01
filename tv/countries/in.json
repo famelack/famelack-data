@@ -882,7 +882,7 @@
     "name": "ANI News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/vmsO1mOLiV4"
+        "https://www.youtube-nocookie.com/embed/Lxjs2quf9WQ"
       ]
     },
     "languages": [
@@ -1184,6 +1184,7 @@
     "name": "Ayush TV",
     "sources": {
       "streams": [
+        "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
         "https://cdn.pishow.tv/ott/live/221/master.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8"
       ]
@@ -1307,20 +1308,6 @@
     "sources": {
       "streams": [
         "https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8"
-      ]
-    },
-    "languages": [
-      "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Wcb7TBAbBXeWFR",
-    "name": "Bharat AtoZ",
-    "sources": {
-      "streams": [
-        "https://live.ekamraott.com/4tv/bharata2z/index.m3u8"
       ]
     },
     "languages": [
@@ -2128,8 +2115,7 @@
     "name": "DD Himachal Pradesh",
     "sources": {
       "streams": [
-        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8",
-        "https://fta.ektv.in/live/575/master.m3u8"
+        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8"
       ]
     },
     "languages": [
@@ -2332,7 +2318,6 @@
     "name": "DD Odia",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/384/master.m3u8",
         "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8",
         "https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8"
       ]
@@ -2430,8 +2415,7 @@
     "sources": {
       "streams": [
         "https://cdn.pishow.tv/ott/live/1737/master.m3u8",
-        "https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8",
-        "https://fta.ektv.in/live/679/master.m3u8"
+        "https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8"
       ]
     },
     "languages": [
@@ -2936,7 +2920,7 @@
         "https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/X7UeHeqDHIo"
+        "https://www.youtube-nocookie.com/embed/c4cz8z7Q3vI"
       ]
     },
     "languages": [
@@ -3292,7 +3276,8 @@
     "name": "Gulistan News",
     "sources": {
       "streams": [
-        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8"
+        "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8",
+        "https://fta.ektv.in/live/427/master.m3u8"
       ]
     },
     "languages": [
@@ -3757,7 +3742,8 @@
     "name": "India News",
     "sources": {
       "streams": [
-        "https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8"
+        "https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8",
+        "https://fta.ektv.in/live/297/master.m3u8"
       ]
     },
     "languages": [
@@ -3771,7 +3757,8 @@
     "name": "India News Gujarati",
     "sources": {
       "streams": [
-        "https://cdn.pishow.tv/ott/live/339/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/339/master.m3u8",
+        "https://fta.ektv.in/live/653/master.m3u8"
       ]
     },
     "languages": [
@@ -3784,6 +3771,9 @@
     "nanoid": "AmvZ9VDsPZS9HG",
     "name": "India News Haryana",
     "sources": {
+      "streams": [
+        "https://fta.ektv.in/live/590/master.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/2MqzWzkTjnc"
       ]
@@ -3795,11 +3785,56 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ftYF89xgkKYXlC",
+    "name": "India News Madhya Pradesh/Chhattisgarh",
+    "sources": {
+      "streams": [
+        "https://fta.ektv.in/live/600/master.m3u8"
+      ]
+    },
+    "languages": [
+      "hin"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4bvbJwszZX8ReT",
+    "name": "India News Punjab/Himachal",
+    "sources": {
+      "streams": [
+        "https://fta.ektv.in/live/642/master.m3u8"
+      ]
+    },
+    "languages": [
+      "pan"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "fFlhPreDmUClVI",
     "name": "India News Rajasthan",
     "sources": {
+      "streams": [
+        "https://fta.ektv.in/live/601/master.m3u8"
+      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/faMTyEWAUro"
+      ]
+    },
+    "languages": [
+      "hin"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DEK4mBClY3BopN",
+    "name": "India News Uttar Pradesh",
+    "sources": {
+      "streams": [
+        "https://fta.ektv.in/live/304/master.m3u8"
       ]
     },
     "languages": [
@@ -3892,7 +3927,7 @@
     "name": "Indian Market Prices",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/KHeqS6bNANw"
+        "https://www.youtube-nocookie.com/embed/T49msMRH6Tk"
       ]
     },
     "languages": [
@@ -4342,20 +4377,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "o8qSomL2FFW7J9",
-    "name": "Kalaignar TV News",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/2kg2m5DJtzA"
-      ]
-    },
-    "languages": [
-      "tam"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "qNWptLC1PMsXZE",
     "name": "Kalinga TV",
     "sources": {
@@ -4527,8 +4548,7 @@
     "name": "Kerala Vision",
     "sources": {
       "streams": [
-        "https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/243/master.m3u8"
+        "https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -4861,8 +4881,8 @@
     "sources": {
       "streams": [
         "https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8",
-        "https://fta.ektv.in/live/689/master.m3u8",
-        "https://cdn.pishow.tv/ott/live/401/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/401/master.m3u8",
+        "https://yuppnimrestreammum.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
       ]
     },
     "languages": [
@@ -5008,7 +5028,7 @@
       "streams": [
         "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
         "https://streams.tangotv.in/MANORAMANEWSNORTH/ORIGIN/index.m3u8",
-        "https://segment.yuppcdn.net/240122/manoramanews/playlist.m3u8"
+        "https://cdn.pishow.tv/ott/live/463/master.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/tgBTspqA5nY"
@@ -5387,8 +5407,8 @@
     "name": "MH One Shraddha",
     "sources": {
       "streams": [
-        "https://fta.ektv.in/live/344/master.m3u8",
         "https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8",
+        "https://fta.ektv.in/live/344/master.m3u8",
         "https://livestream.jswk.online/mhoneshraddha/live/index.m3u8"
       ]
     },
@@ -5976,9 +5996,6 @@
     "nanoid": "dhsVFIk6WtkUvB",
     "name": "News J",
     "sources": {
-      "streams": [
-        "https://cdn.pishow.tv/ott/live/1279/master.m3u8"
-      ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/rh5GWW147oU"
       ]
@@ -6041,8 +6058,7 @@
     "sources": {
       "streams": [
         "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8",
-        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1629/master.m3u8"
+        "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8"
       ],
       "youtube": [
         "https://www.youtube-nocookie.com/embed/XLfMktL92J0"
@@ -6498,7 +6514,9 @@
     "name": "NewsX",
     "sources": {
       "streams": [
-        "https://mumt01.tangotv.in/O5aw8Zn3NEWSX/index.m3u8"
+        "https://mumt01.tangotv.in/O5aw8Zn3NEWSX/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/1765/master.m3u8",
+        "https://fta.ektv.in/live/603/master.m3u8"
       ]
     },
     "languages": [
@@ -6527,7 +6545,8 @@
     "sources": {
       "streams": [
         "https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/1049/master.m3u8"
+        "https://cdn.pishow.tv/ott/live/1049/master.m3u8",
+        "https://fta.ektv.in/live/610/master.m3u8"
       ]
     },
     "languages": [
@@ -7307,7 +7326,7 @@
         "https://fta.ektv.in/live/182/master.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RmakMRjoco0"
+        "https://www.youtube-nocookie.com/embed/YWtbaYau3SU"
       ]
     },
     "languages": [
@@ -7431,7 +7450,7 @@
         "https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/VAhWdU6Hh8o"
+        "https://www.youtube-nocookie.com/embed/aGCOtNYoqmY"
       ]
     },
     "languages": [
@@ -7500,20 +7519,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Lj0jcKEiUbdUoD",
-    "name": "Punjabi Music HD",
-    "sources": {
-      "streams": [
-        "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8"
-      ]
-    },
-    "languages": [
-      "pan"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "puttCC33EGjZMn",
     "name": "Punjabi Shorts",
     "sources": {
@@ -7521,20 +7526,6 @@
         "https://gtc.ottlive.co.in/punjabshort/index.m3u8",
         "https://punjabishorts.akamaized.net/punjabshort/index.m3u8",
         "https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8"
-      ]
-    },
-    "languages": [
-      "pan"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bgKDA0WTNFHCAZ",
-    "name": "Punjabi TV",
-    "sources": {
-      "streams": [
-        "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8"
       ]
     },
     "languages": [
@@ -8504,20 +8495,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Yme29jpxoYRhDO",
-    "name": "Shekinah News Live",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/qSe17NspUxs"
-      ]
-    },
-    "languages": [
-      "mal"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "MbzQS4V6JfVF6Y",
     "name": "Shekinah TV",
     "sources": {
@@ -8590,20 +8567,6 @@
     },
     "languages": [
       "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iWWi0T97H3myax",
-    "name": "Shree Hazur Sahibji",
-    "sources": {
-      "streams": [
-        "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8"
-      ]
-    },
-    "languages": [
-      "pan"
     ],
     "country": "in",
     "isGeoBlocked": false
@@ -8989,6 +8952,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "41uGNC4xOLrwVn",
+    "name": "Suriya TV",
+    "sources": {
+      "streams": [
+        "https://stream.ottlive.co.in/suryatvtamil/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9XCIxSDz7ScIo3",
     "name": "Suriyan TV",
     "sources": {
@@ -9160,20 +9137,6 @@
     },
     "languages": [
       "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "yGRYyOr59MxncZ",
-    "name": "Swatantra TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/k-zPR1zzXf4"
-      ]
-    },
-    "languages": [
-      "tel"
     ],
     "country": "in",
     "isGeoBlocked": false
@@ -9407,7 +9370,7 @@
     "name": "Times Now Marathi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/5NHW1u-bz1I"
+        "https://www.youtube-nocookie.com/embed/CsPgUMol7ls"
       ]
     },
     "languages": [
@@ -9951,20 +9914,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "uB9b1yC5eoa9ay",
-    "name": "VBC News",
-    "sources": {
-      "streams": [
-        "https://live.skystream.in/live/vbcthdpza/index.m3u8"
-      ]
-    },
-    "languages": [
-      "mal"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "882oQzFer2XWM9",
     "name": "Vedic",
     "sources": {
@@ -10046,7 +9995,7 @@
     "name": "Vistara News",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/k_eOGLoljlc"
+        "https://www.youtube-nocookie.com/embed/nL2CkITQmWs"
       ]
     },
     "languages": [

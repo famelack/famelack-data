@@ -4,7 +4,8 @@
     "name": "4 Fun Kids",
     "sources": {
       "streams": [
-        "https://stream.4fun.tv:8889/hls/4fk.m3u8"
+        "https://stream.4fun.tv:8889/hls/4fk.m3u8",
+        "https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8"
       ]
     },
     "languages": [
@@ -257,6 +258,20 @@
     "sources": {
       "streams": [
         "https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_GrjngoWesterny/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "pol"
+    ],
+    "country": "pl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DN6TpQ0x9cD41t",
+    "name": "HORYZONT TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/1eptRPUitEk"
       ]
     },
     "languages": [
@@ -709,20 +724,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/gGx8duUytTE"
-      ]
-    },
-    "languages": [
-      "pol"
-    ],
-    "country": "pl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9s6DDTJkNu9V38",
-    "name": "Telewizja Zabrze",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/z6SWNeoBHuU"
       ]
     },
     "languages": [
